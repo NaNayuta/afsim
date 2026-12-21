@@ -1,0 +1,46 @@
+# =============================================================================
+# Tier A 关键平台 - 静态占位类型（P1 平台编成对齐）
+# 坐标全部来自 CMO 解包文件 AR_scenario_decoded.xml 的真实经纬度。
+# 这些类型只有物理特征与图标，不挂传感器/武器/处理器/策略，
+# 因此不参与探测链、不参与交战、不影响四格计分——只用于布阵还原与 Mystic 回放。
+# 特征复用本机 IADS/hellfire 演示的真实签名定义（VEHICLE / FIGHTER）。
+# =============================================================================
+
+include_once platforms/common.txt
+include_once signatures/fighter_sigs.txt
+
+# 水面舰艇（CVN-78 福特号 / LPH-2 硫磺岛号）
+platform_type TIER_A_SHIP WSF_PLATFORM
+   icon Ship
+   category TIER_A_STATIC
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+end_platform_type
+
+# 固定翼飞机（F-16A / RQ-170）
+platform_type TIER_A_AIRCRAFT WSF_PLATFORM
+   icon Generic_Fighter
+   category TIER_A_STATIC
+   infrared_signature FIGHTER_INFRARED_SIG
+   optical_signature  FIGHTER_OPTICAL_SIG
+   radar_signature    FIGHTER_RADAR_SIG
+end_platform_type
+
+# 地面雷达站 / 岸防导弹 / 防空排（Buk-M2E / C-802）
+platform_type TIER_A_GROUND WSF_PLATFORM
+   icon Ground_Vehicle
+   category TIER_A_STATIC
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+end_platform_type
+
+# 潜艇（S-32 Caribe）
+platform_type TIER_A_SUB WSF_PLATFORM
+   icon Submarine
+   category TIER_A_STATIC
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+end_platform_type

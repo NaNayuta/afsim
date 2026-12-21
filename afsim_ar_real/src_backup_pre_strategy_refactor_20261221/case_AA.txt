@@ -1,0 +1,24 @@
+# =============================================================================
+# 2×2 实验 - case AA：蓝方裸策略 / 红方裸策略（基线 A）
+# 策略解耦：本文件只决定 include 哪一对策略文件，其余全部共用。
+# =============================================================================
+define_path_variable CASE case_AA
+log_file output/$(CASE).log
+
+# 固定随机数种子（random_seed：AFSIM 全局伪随机数发生器种子，决定武器毁伤判定的抽取顺序）
+# 复用 min_proto 与决策记录 8.6 约定的 6453，保证四格除策略外完全同构、可复跑对比
+random_seed 6453
+
+include setup.txt
+
+# ---- 策略选择（本 case：双方裸） ----
+include_once strategies/blue_naked.txt
+include_once strategies/red_naked.txt
+
+# ---- 共用场景骨架 ----
+include scenarios/laydown.txt
+
+
+event_output file output/$(CASE).evt end_event_output
+event_pipe file output/$(CASE).aer end_event_pipe
+end_time 30 min

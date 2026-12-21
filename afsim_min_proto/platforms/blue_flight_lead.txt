@@ -1,0 +1,280 @@
+# ****************************************************************************
+# CUI//REL TO USA ONLY
+#
+# The Advanced Framework for Simulation, Integration, and Modeling (AFSIM)
+#
+# The use, dissemination or disclosure of data in this file is subject to
+# limitation or restriction. See accompanying README and LICENSE for details.
+# ****************************************************************************
+
+# ---------------------------------------------------------------------------
+# 蓝方专用指挥机类型 (BLUE_FLIGHT_LEAD) —— 由 afsim-strategy-codegen 渲染生成
+#
+# 策略: 威胁优先-一对一-弹药感知动态名额
+# 决策: 蓝方各编队长机独立决策，只改"谁打谁"，不动武器/气动/传感器/编组。
+# IR 版本: 1.0
+# ---------------------------------------------------------------------------
+
+platform_type BLUE_FLIGHT_LEAD FLIGHT_LEAD
+
+   delete processor task_mgr
+   processor task_mgr WSF_QUANTUM_TASKER_PROCESSOR
+
+      update_interval 2.0 sec
+
+      script_variables
+         bool mSelfCreateTasks = true;
+
+         # 交战窗口(m): 只为进入此距离内的敌方航迹生成任务
+         double mEngageWindow = 60000.0;
+
+         # 单个编队长机同时下发的交战任务上限
+         int mMaxTasksPerLead = 4;
+
+         # 目标名 -> 主责僚机平台索引 的映射(用于去冲突)
+         Map<string,int> mPrimaryAsset = Map<string,int>();
+
+         Map<string,int> mKnownTargetTypes = Map<string,int>();
+         mKnownTargetTypes["COMBINED_PLATFORM"] = 1;
+         mKnownTargetTypes["RED_COMBINED_PLATFORM"] = 1;
+         mKnownTargetTypes["RED_COMBINED_PLATFORM_B"] = 1;
+      end_script_variables
+
+      script Array<WsfQuantumTask> BlueLeadTaskGeneration(Array<WsfLocalTrack> aTracks, Array<WsfAssetPerception> aAssets)
+         Array<WsfQuantumTask> tasks = Array<WsfQuantumTask>();
+         # 每周期清空上一周期的"目标->主责僚机"映射，防止陈旧指派
+         mPrimaryAsset = Map<string,int>();
+
+         if (mSelfCreateTasks != true)
+         {
+            return tasks;
+         }
+
+         int numAsset = aAssets.Size();
+         if (numAsset <= 0)
+         {
+            return tasks;
+         }
+
+         # ---- 第一步: 收集候选目标, 计算其到各僚机的斜距 ------------------
+         Array<WsfLocalTrack> cand  = Array<WsfLocalTrack>();
+         Array<double>       cMinD = Array<double>();
+         Array<Array<double>> cDist = Array<Array<double>>();
+
+         for (int i=0; i<aTracks.Size(); i=i+1)
+         {
+            WsfLocalTrack lt = aTracks.Get(i);
+            if (!lt.IsValid())
+            {
+               continue;
+            }
+            # 友方过滤必须排在类型白名单之前
+            if (lt.SideValid() && lt.Side() == PLATFORM.Side())
+            {
+               continue;
+            }
+            if (mKnownTargetTypes.Size() > 0 && !mKnownTargetTypes.Exists(lt.TargetType()))
+            {
+               continue;
+            }
+            if (lt.TrackQuality() < 0.49)
+            {
+               continue;
+            }
+
+            Array<double> dRow = Array<double>();
+            double minD = 1.0e12;
+            bool anyAsset = false;
+            # 资产范围: 全部僚机(aAssets)，不得按弹药裁剪
+            for (int j=0; j<numAsset; j=j+1)
+            {
+               WsfAssetPerception ap = aAssets.Get(j);
+               double d = 1.0e12;
+               WsfPlatform p = WsfSimulation.FindPlatform(ap.Index());
+               if (p.IsValid())
+               {
+                  d = p.SlantRangeTo(lt);
+                  anyAsset = true;
+               }
+               dRow.PushBack(d);
+               if (d < minD)
+               {
+                  minD = d;
+               }
+            }
+            if (!anyAsset)
+            {
+               continue;
+            }
+            if (minD > mEngageWindow)
+            {
+               continue;
+            }
+
+            cand.PushBack(lt);
+            cMinD.PushBack(minD);
+            cDist.PushBack(dRow);
+         }
+
+         int numCand = cand.Size();
+         if (numCand <= 0)
+         {
+            return tasks;
+         }
+
+         # ---- 第二步: 按"最近蓝机距离"升序排序(威胁最急的排前面) ----------
+         Array<int> order = Array<int>();
+         for (int i=0; i<numCand; i=i+1)
+         {
+            order.PushBack(i);
+         }
+         for (int i=0; i<numCand; i=i+1)
+         {
+            int best = i;
+            for (int j=i+1; j<numCand; j=j+1)
+            {
+               if (cMinD.Get(order.Get(j)) < cMinD.Get(order.Get(best)))
+               {
+                  best = j;
+               }
+            }
+            int tmp = order.Get(i);
+            order.Set(i, order.Get(best));
+            order.Set(best, tmp);
+         }
+
+         # ---- 第三步: 弹药感知的动态任务数上限 ----------------------------
+         # stats: 每架僚机是否仍有中距雷达弹(MEDIUM_RANGE_RADAR_MISSILE)
+         Array<int> assetArmed = Array<int>();
+         int numArmed = 0;
+         for (int j=0; j<numAsset; j=j+1)
+         {
+            WsfAssetPerception ap = aAssets.Get(j);
+            int armed = 0;
+            for (int w=0; w<ap.SystemCount(); w=w+1)
+            {
+               if (ap.SystemKind(w) == "weapon" &&
+                   ap.SystemQuantityRemaining(w) >= 1 &&
+                   ap.SystemType(w) == "MEDIUM_RANGE_RADAR_MISSILE")
+               {
+                  armed = 1;
+                  break;
+               }
+            }
+            assetArmed.PushBack(armed);
+            numArmed = numArmed + armed;
+         }
+         int maxTasks = mMaxTasksPerLead;
+         if (numArmed > 0 && numArmed < maxTasks)
+         {
+            maxTasks = numArmed;
+         }
+
+         # ---- 第四步: 两遍贪心指派 ----------------------------------------
+         # pass 0: 只在有 MRM 的僚机中挑; pass 1: 允许剩余僚机接单(近距自卫)
+         Array<int> assetUsed = Array<int>();
+         for (int j=0; j<numAsset; j=j+1)
+         {
+            assetUsed.PushBack(0);
+         }
+
+         for (int k=0; k<numCand && tasks.Size() < maxTasks; k=k+1)
+         {
+            int ci = order.Get(k);
+            WsfLocalTrack lt = cand.Get(ci);
+            Array<double> dRow = cDist.Get(ci);
+
+            int chosen = -1;
+            double chosenD = 1.0e12;
+            for (int pass=0; pass<2; pass=pass+1)
+            {
+               for (int j=0; j<numAsset; j=j+1)
+               {
+                  if (assetUsed.Get(j) == 1)
+                  {
+                     continue;
+                  }
+                  if (pass == 0 && assetArmed.Get(j) != 1)
+                  {
+                     continue;
+                  }
+                  if (dRow.Get(j) < chosenD)
+                  {
+                     chosenD = dRow.Get(j);
+                     chosen = j;
+                  }
+               }
+               if (chosen >= 0)
+               {
+                  break;
+               }
+            }
+            if (chosen < 0)
+            {
+               continue;
+            }
+
+            WsfQuantumTask task = WsfQuantumTask.Construct(1.0, "WEAPON", lt);
+            task.SetTaskType("WEAPON");
+            tasks.PushBack(task);
+            assetUsed.Set(chosen, 1);
+            mPrimaryAsset[lt.TargetName()] = aAssets.Get(chosen).Index();
+         }
+
+         return tasks;
+      end_script
+
+      script double BlueLeadEvaluation(WsfQuantumTask aTask, WsfAssetPerception aAsset)
+         WsfTrack track = PLATFORM.MasterTrackList().FindTrack(aTask.TrackId());
+
+         if (aTask.TaskType() != "WEAPON" || !track.IsValid())
+         {
+            return 0;
+         }
+
+         bool hasWeapon = false;
+         for (int i=0; i<aAsset.SystemCount(); i=i+1)
+         {
+            if (aAsset.SystemKind(i) == "weapon" && aAsset.SystemQuantityRemaining(i) >= 1)
+            {
+               hasWeapon = true;
+               break;
+            }
+         }
+         if (!hasWeapon)
+         {
+            return 0;
+         }
+
+         double d = track.SlantRangeTo(aAsset.Location());
+         if (d > mEngageWindow)
+         {
+            return 0;
+         }
+
+         # 去冲突: 只有主责僚机获得非零价值
+         string tname = track.TargetName();
+         if (mPrimaryAsset.Exists(tname))
+         {
+            int primary = mPrimaryAsset.Get(tname);
+            if (primary != aAsset.Index())
+            {
+               return 0;
+            }
+         }
+
+         # 价值函数: 1000000.0 / (d + 1000.0)
+         return 1000000.0 / (d + 1000.0);
+      end_script
+
+      reallocation_strategy  dynamic
+      generator              custom          BlueLeadTaskGeneration
+      evaluator              custom          BlueLeadEvaluation
+      allocator              optimal_profit   type   WEAPON
+      allocator_extra_assets optimal_profit
+
+      asset_representation   platform
+
+   end_processor
+
+end_platform_type

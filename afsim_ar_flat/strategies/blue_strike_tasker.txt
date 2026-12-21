@@ -1,0 +1,76 @@
+# =============================================================================
+# 蓝方【完整策略】武器投放处理器
+# 基于本机 demos/alternate_locations/processors/ucav_weapon_release.txt 改写。
+# 逻辑：对 MasterTrackList 中每个红方目标，进入 LAR 射程内投放 GPS 炸弹，
+#       每个目标只投一次。通过 platform 上的 track（已知坐标）驱动。
+# 这是"按剧情骨架自研"的 SEAD/打击策略，非从 CMO 原样迁移（美方在原想定
+# 是玩家实时指挥，没有可执行策略代码）。
+# =============================================================================
+
+processor AR_BLUE_STRIKE_TASKER WSF_SCRIPT_PROCESSOR
+   script_variables
+      string wpn = "blue_gps_bomb_2";
+      Array<bool> tgt_engaged = Array<bool>();
+      string LARmeters = "lar_meters";
+      # 投放距离窗口：GPS 炸弹无终端制导，投弹点太远则飞行时间长、落点漂移累积脱靶。
+      # 只在目标进入更近距离才投弹（仍受武器 LAR 上限约束）。
+      double drop_range = 9000.0;
+   end_script_variables
+
+   on_initialize2
+      for (int i = 0; i < PLATFORM.MasterTrackList().Count(); i = i + 1)
+      {
+         tgt_engaged.PushBack(false);
+      }
+   end_on_initialize2
+
+   # 静态精确目标白名单：只打 laydown 里定义了精确坐标 track 的平台，
+   # 不打 ESM 在远距离探测的动态 track（坐标过期会脱靶）。
+   script bool isStaticTarget(WsfTrack t)
+      if (!t.IsValid()) return false;
+      string nm = t.TargetName();
+      if (nm == "sam_bn_1" || nm == "sam_bn_2" || nm == "hvt_kingmaker") return true;
+      return false;
+   end_script
+
+   script bool fireAt(WsfTrack tTrack)
+      bool shot = false;
+      WsfWeapon tempWeapon = PLATFORM.Weapon(wpn);
+      if (tempWeapon.IsValid())
+      {
+         double tempRange = tempWeapon.AuxDataDouble(LARmeters);
+         double dropMax = tempRange;
+         if (drop_range < dropMax) dropMax = drop_range;
+         if (PLATFORM.GroundRangeTo(tTrack) < dropMax)
+         {
+            shot = tempWeapon.FireSalvo(tTrack, 1);
+         }
+      }
+      if (shot)
+      {
+         writeln(PLATFORM.Name(), " STRIKE fired ", wpn, " at ", tTrack.TargetName(), " t=", TIME_NOW);
+      }
+      return shot;
+   end_script
+
+   update_interval 3 sec
+   on_update
+      int n = PLATFORM.MasterTrackList().Count();
+      # 数组随航迹数增长（PushBack 是本版本支持的追加方法）
+      while (tgt_engaged.Size() < n)
+      {
+         tgt_engaged.PushBack(false);
+      }
+      for (int i = 0; i < n; i = i + 1)
+      {
+         if (!tgt_engaged[i])
+         {
+            WsfTrack tempTrack = PLATFORM.MasterTrackList().TrackEntry(i);
+            if (isStaticTarget(tempTrack) && fireAt(tempTrack))
+            {
+               tgt_engaged[i] = true;
+            }
+         }
+      }
+   end_on_update
+end_processor

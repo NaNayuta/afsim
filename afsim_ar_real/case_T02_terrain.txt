@@ -1,0 +1,25 @@
+# =============================================================================
+# 阶段 2 隔离验证：case_AA（双方裸策略）+ terrain 块
+# 仅验证"地形挂入完整场景能否加载、事件与平台高度是否变化"。
+# 本文件不改 case_AA.txt / setup.txt，输出落在 output/phase2/。
+# =============================================================================
+define_path_variable CASE case_T02_terrain
+log_file output/phase2/$(CASE).log
+random_seed 6453
+
+terrain
+   geotiff terrain/theater_dem_s16.tif
+end_terrain
+
+include setup.txt
+
+# ---- 策略选择（与 case_AA 相同：双方裸） ----
+include_once strategies/blue_naked.txt
+include_once strategies/red_naked.txt
+
+# ---- 共用场景骨架 ----
+include scenarios/laydown.txt
+
+event_output file output/phase2/$(CASE).evt end_event_output
+event_pipe file output/phase2/$(CASE).aer end_event_pipe
+end_time 30 min

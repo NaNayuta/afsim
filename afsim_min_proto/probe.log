@@ -1,0 +1,70 @@
+mission:
+    WSF Version: 2.9.0 02-25-2022
+    Built: Feb 25 2022 08:12:40
+Plugin API version info:
+    Version: 2.9
+    Compiler: win_1916_64bit_release-hwe
+Plugins Loaded:
+    wsf_alternate_locations.dll, wsf_coverage.dll, wsf_iads_c2.dll, wsf_prompt.dll, wsf_scenario_analyzer.dll, wsf_scenario_analyzer_iads_c2.dll, wsf_air_combat.dll, wsf_annotation.dll, wsf_argo8.dll, wsf_brawler.dll, wsf_fires.dll, wsf_multiresolution.dll, wsf_oms_uci.dll, wsf_p6dof.dll, wsf_six_dof.dll, wsf_sosm.dll
+Extensions Included: 
+    sensor_plot_lib, wsf_cyber, wsf_grammar_check, wsf_l16, wsf_mil, wsf_mil_parser, wsf_mtt, wsf_nx, wsf_parser, wsf_ripr, wsf_space, wsf_weapon_server, wsf_simdis
+
+Loading simulation input.
+***** WARNING: Not using SWEEP_MACHS values. Only UNSWEPT configuration used.
+***** WARNING: Not using GTIDLE table. No gross thrust effects.
+***** WARNING: Not using GTMIL table. No gross thrust effects.
+***** WARNING: Not using GTHRMX table. No gross thrust effects.
+***** WARNING: MIDSWEEP mode is unsupported, only use UNSWEPT.
+***** WARNING: FULLSWEEP mode is unsupported, only use UNSWEPT.
+***** WARNING: Not using SWEEP_MACHS values. Only UNSWEPT configuration used.
+***** WARNING: Not using GTIDLE table. No gross thrust effects.
+***** WARNING: Not using GTMIL table. No gross thrust effects.
+***** WARNING: Not using GTHRMX table. No gross thrust effects.
+***** WARNING: Not using SWEEP_MACHS values. Only UNSWEPT configuration used.
+***** WARNING: Not using GTIDLE table. No gross thrust effects.
+***** WARNING: Not using GTMIL table. No gross thrust effects.
+***** WARNING: Not using GTHRMX table. No gross thrust effects.
+Loading simulation input complete.
+    Elapsed Wall Clock Time: 0.10698
+    Elapsed Processor Time : 0.09375
+Initializing simulation.
+Initializing simulation complete.
+    Elapsed Wall Clock Time: 0.0311859
+    Elapsed Processor Time : 0.03125
+Starting simulation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon CIVILIAN_1_mrm_1 GUIDER = CIVILIAN_1
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon RADAR_GENERIC_2_mrm_1 GUIDER = RADAR_GENERIC_2
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon RADAR_GENERIC_1_mrm_1 GUIDER = RADAR_GENERIC_1
+ Weapon HVT_KINGMAKER_mrm_1 GUIDER = HVT_KINGMAKER
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon SAM_S300VM_2_mrm_1 GUIDER = SAM_S300VM_2
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon red_16_mrm_1 GUIDER = red_16
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon red_8_mrm_1 GUIDER = red_8
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon red_12_mrm_1 GUIDER = red_12
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon SAM_S300VM_1_mrm_1 GUIDER = SAM_S300VM_1
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon red_10_mrm_1 GUIDER = red_10
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon blue_5_mrm_1 GUIDER = blue_5
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+ Weapon red_11_mrm_1 GUIDER = red_11

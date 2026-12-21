@@ -1,0 +1,23 @@
+# =============================================================================
+# 2×2 实验 - case BB：蓝方完整策略 / 红方完整策略（交互项 = BB - AB - BA + AA）
+# =============================================================================
+define_path_variable CASE case_BB
+log_file output/$(CASE).log
+
+# 固定随机数种子（random_seed：AFSIM 全局伪随机数发生器种子，决定武器毁伤判定的抽取顺序）
+# 复用 min_proto 与决策记录 8.6 约定的 6453，保证四格除策略外完全同构、可复跑对比
+random_seed 6453
+
+# 双方完整策略 = 裸态基线 + 两个增量文件（蓝、红各一）。
+# 增量文件须在 setup.txt 之前 include（其 $define 宏供公共类型定义消费）。
+include_once strategies/blue_strategy.txt
+include_once strategies/red_strategy.txt
+
+include setup.txt
+
+include scenarios/laydown.txt
+
+
+event_output file output/$(CASE).evt end_event_output
+event_pipe file output/$(CASE).aer end_event_pipe
+end_time 30 min

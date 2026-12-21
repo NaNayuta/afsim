@@ -1,0 +1,21 @@
+# =============================================================================
+# 2×2 实验 - case AB：蓝方完整策略 / 红方裸策略（蓝方净贡献 B = AB - AA）
+# =============================================================================
+define_path_variable CASE case_AB
+log_file output/$(CASE).log
+
+# 固定随机数种子（random_seed：AFSIM 全局伪随机数发生器种子，决定武器毁伤判定的抽取顺序）
+# 复用 min_proto 与决策记录 8.6 约定的 6453，保证四格除策略外完全同构、可复跑对比
+random_seed 6453
+
+include setup.txt
+
+# 蓝方完整策略 = 裸态基线 + 一个增量文件；红方不引入增量，保持裸态。
+include_once strategies/blue_strategy.txt
+
+include scenarios/laydown.txt
+
+
+event_output file output/$(CASE).evt end_event_output
+event_pipe file output/$(CASE).aer end_event_pipe
+end_time 30 min

@@ -1,0 +1,232 @@
+# =============================================================================
+# 真实场景布阵 - 绝对决心 / 加拉加斯
+# 坐标来自 CMO 原想定 AR_scenario_decoded.xml 的真实经纬度：
+#   S-300VM 营  10.447N/-66.705W、10.318N/-66.872W
+#   Buk-M2E     10.444N/-66.795W、10.438N/-67.014W
+#   Pechora-2M  10.557N/-67.119W
+#   C-802 岸防  10.61N/-66.7~67.4W
+#   硫磺岛号    13.467N/-66.450W（美军突入出发方向）
+# 平台类型全部来自本机 IADS/hellfire 演示的真实定义。
+# 策略类型 AR_RED_SAM_BN / AR_BLUE_STRIKE 由入口 include 的策略文件决定。
+# =============================================================================
+
+# ---------------- 委方 IADS 指挥所 ----------------
+platform red_iads_cmdr IADS_CMDR
+   side red
+   position 10:30:00.0n 66:45:00.0w altitude 0.0 m agl
+end_platform
+
+# ---------------- 常开预警雷达（红方探测源，L1 裸策略也保留）----------------
+platform red_ew_radar EW_RADAR
+   side red
+   commander red_iads_cmdr
+   position 10:33:00.0n 66:40:00.0w altitude 0.0 m agl
+   edit sensor ew_radar
+      transmitter
+         frequency 150.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+# ---------------- S-300VM 阵地 #1（营 + 雷达 + TTR + 发射车）----------------
+platform sam_bn_1 AR_RED_SAM_BN
+   side red
+   commander red_iads_cmdr
+   position 10:26:49.9n 66:42:18.99w altitude 0.0 m agl
+   use_zone 100_battalion_sector as battalion_sector
+end_platform
+
+platform sam_bn_1_acq ACQ_RADAR
+   side red
+   commander sam_bn_1
+   position 10:26:49.9n 66:42:18.99w altitude 0.0 m agl
+   edit sensor acq_radar
+      on
+      transmitter
+         frequency 2800.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+platform sam_bn_1_ttr LARGE_SAM_TTR
+   side red
+   commander sam_bn_1
+   position 10:26:49.9n 66:42:18.99w altitude 0.0 m agl
+end_platform
+
+platform sam_bn_1_lnch LARGE_SAM_LAUNCHER
+   side red
+   commander sam_bn_1
+   position 10:26:50.9n 66:42:19.9w altitude 0.0 m agl
+end_platform
+
+# ---------------- S-300VM 阵地 #2 ----------------
+platform sam_bn_2 AR_RED_SAM_BN
+   side red
+   commander red_iads_cmdr
+   position 10:19:04.0n 66:52:20.1w altitude 0.0 m agl
+   use_zone 100_battalion_sector as battalion_sector
+end_platform
+
+platform sam_bn_2_acq ACQ_RADAR
+   side red
+   commander sam_bn_2
+   position 10:19:04.0n 66:52:20.1w altitude 0.0 m agl
+   edit sensor acq_radar
+      on
+      transmitter
+         frequency 2900.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+platform sam_bn_2_ttr LARGE_SAM_TTR
+   side red
+   commander sam_bn_2
+   position 10:19:04.0n 66:52:20.1w altitude 0.0 m agl
+end_platform
+
+platform sam_bn_2_lnch LARGE_SAM_LAUNCHER
+   side red
+   commander sam_bn_2
+   position 10:19:05.0n 66:52:21.1w altitude 0.0 m agl
+end_platform
+
+# ---------------- HVT（Kingmaker / Fuerte Tiuna 高价值目标）----------------
+platform hvt_kingmaker TARGET
+   side red
+   position 10:24:30.0n 66:53:00.0w altitude 0.0 m agl
+end_platform
+
+# ---------------- 平民标记（计分用：-50 误伤）----------------
+platform civilian_1 TARGET
+   side red
+   position 10:25:10.0n 66:54:30.0w altitude 0.0 m agl
+end_platform
+
+# ---------------- 美军突入打击编队（从加勒比海方向进入）----------------
+# track 给蓝方策略提供已知坐标目标；目标类型白名单由 tasker 的 MasterTrackList 提供
+platform blue_strike_1 AR_BLUE_STRIKE
+   side blue
+   commander SELF
+   creation_time 60 sec
+   position 13:28:00.0n 66:27:00.0w altitude 25000 ft msl
+
+   track
+      platform sam_bn_1
+      side red
+      position 10:26:49.9n 66:42:18.99w
+   end_track
+   track
+      platform hvt_kingmaker
+      side red
+      position 10:24:30.0n 66:53:00.0w
+   end_track
+
+   route
+      navigation
+         position 13:28:00.0n 66:27:00.0w altitude 25000 ft msl
+            speed 460 kts
+         position 11:30:00.0n 66:35:00.0w altitude 25000 ft msl
+            speed 460 kts
+         position 10:20:00.0n 66:50:00.0w altitude 25000 ft msl
+            speed 460 kts
+         position 13:00:00.0n 67:30:00.0w altitude 25000 ft msl
+            speed 460 kts
+      end_navigation
+   end_route
+   heading 180 deg
+end_platform
+
+platform blue_strike_2 AR_BLUE_STRIKE
+   side blue
+   commander SELF
+   creation_time 70 sec
+   position 13:28:30.0n 66:28:00.0w altitude 25000 ft msl
+
+   track
+      platform sam_bn_2
+      side red
+      position 10:19:04.0n 66:52:20.1w
+   end_track
+
+   route
+      navigation
+         position 13:28:30.0n 66:28:00.0w altitude 25000 ft msl
+            speed 460 kts
+         position 11:30:30.0n 66:36:00.0w altitude 25000 ft msl
+            speed 460 kts
+         position 10:18:00.0n 66:52:00.0w altitude 25000 ft msl
+            speed 460 kts
+         position 13:00:00.0n 67:32:00.0w altitude 25000 ft msl
+            speed 460 kts
+      end_navigation
+   end_route
+   heading 180 deg
+end_platform
+
+# ---------------- 真实运输直升机 MH-47G "Extortion 1"（替换 helo_down 占位）----------------
+# 低空突入：从突入编队中途会合点出发，飞抵 HVT 坐标（活捉判据），
+# 再返航到安全会合点（安全返航判据）。里程碑由 AR_HELO_MILESTONE 脚本在 EVT 留痕，
+# 计分由 post_score.py 离线按标记 + 平台存活推断。
+platform mh47_extortion_1 AR_MH47G
+   side blue
+   commander SELF
+   creation_time 120 sec
+   position 10:45:00.0n 66:52:00.0w altitude 1500 ft msl
+   route
+      navigation
+         position 10:24:30.0n 66:53:00.0w altitude 1500 ft msl
+            speed 149 kts
+         position 10:45:00.0n 66:52:00.0w altitude 1500 ft msl
+            speed 149 kts
+      end_navigation
+   end_route
+end_platform
+
+# =============================================================================
+# Tier A 关键平台静态占位（P1 编成对齐，坐标来自 AR_scenario_decoded.xml）
+# 只还原真实布阵，不挂策略/传感器/武器 -> 不参与交战与计分。
+# =============================================================================
+
+# 美军海上主力（蓝方）
+platform cvn78_ford TIER_A_SHIP
+   side blue
+   position 16:06:02.9n 66:52:35.4w altitude 0.0 m msl
+end_platform
+
+platform lph2_iwo_jima TIER_A_SHIP
+   side blue
+   position 13:28:00.8n 66:27:00.7w altitude 0.0 m msl
+end_platform
+
+platform rq170_sentinel TIER_A_AIRCRAFT
+   side blue
+   position 15:49:13.4n 68:33:18.0w altitude 25000 ft msl
+end_platform
+
+platform f16a_falcon TIER_A_AIRCRAFT
+   side blue
+   position 10:08:33.4n 67:12:38.5w altitude 20000 ft msl
+end_platform
+
+# 委方地面防空/岸防/潜艇（红方）
+platform buk_m2e_1 TIER_A_GROUND
+   side red
+   position 10:26:38.0n 66:47:43.4w altitude 0.0 m agl
+end_platform
+
+platform buk_m2e_2 TIER_A_GROUND
+   side red
+   position 10:34:10.0n 66:55:02.0w altitude 0.0 m agl
+end_platform
+
+platform c802_battery_1 TIER_A_GROUND
+   side red
+   position 10:37:08.4n 66:43:28.2w altitude 0.0 m agl
+end_platform
+
+platform s32_caribe_sub TIER_A_SUB
+   side red
+   position 11:15:54.4n 66:41:19.0w altitude 0.0 m msl
+end_platform

@@ -1,0 +1,94 @@
+# =============================================================================
+# 阶段 2 补充实测：确定方案 A 的有效 MSL 门槛，与方案 B 的 AGL 裕度
+# 只观察去程前 10 分钟（目标区在陆地），避开飞到海上后的无关数据。
+#   helo_msl45 : 4500 ft MSL ≈ 1372 m（高于 HVT 地形 1207 m）
+#   helo_agl150: 150 m AGL（比 120 m 多留 30 m 机动裕度）
+# =============================================================================
+
+file_path .
+
+terrain
+   geotiff ../theater_dem_s16.tif
+end_terrain
+
+processor ALT2_PROBE WSF_SCRIPT_PROCESSOR
+   script_variables
+      double hvt_lat = 10.4083;
+      double hvt_lon = -66.8833;
+      double min_agl = 1.0e9;
+      double max_agl = -1.0e9;
+      int under_count = 0;
+      int zero_count = 0;
+      int sample_count = 0;
+   end_script_variables
+
+   on_initialize2
+      WsfTerrain t = WsfTerrain();
+      double terr = t.TerrainElevInterp(PLATFORM.Latitude(), PLATFORM.Longitude());
+      writeln("INIT2 name=", PLATFORM.Name(), " lat=", PLATFORM.Latitude(), " lon=", PLATFORM.Longitude(),
+              " msl=", PLATFORM.Altitude(), " terrain=", terr, " agl=", (PLATFORM.Altitude() - terr));
+   end_on_initialize2
+
+   update_interval 10 sec
+   on_update
+      WsfTerrain t = WsfTerrain();
+      double terr = t.TerrainElevInterp(PLATFORM.Latitude(), PLATFORM.Longitude());
+      double ms = PLATFORM.Altitude();
+      double agl = ms - terr;
+      if (agl < min_agl) { min_agl = agl; }
+      if (agl > max_agl) { max_agl = agl; }
+      if (agl < 0.0) { under_count = under_count + 1; }
+      if (agl < 5.0) { zero_count = zero_count + 1; }
+      sample_count = sample_count + 1;
+      writeln("S2 t=", TIME_NOW, " name=", PLATFORM.Name(),
+              " lat=", PLATFORM.Latitude(), " lon=", PLATFORM.Longitude(),
+              " msl=", ms, " terrain=", terr, " agl=", agl);
+      if (sample_count == 20 || sample_count == 40 || sample_count == 60)
+      {
+         writeln("SUM2 t=", TIME_NOW, " name=", PLATFORM.Name(), " n=", sample_count,
+                 " min_agl=", min_agl, " max_agl=", max_agl,
+                 " under=", under_count, " near_ground=", zero_count);
+      }
+   end_on_update
+end_processor
+
+platform_type HELI2 WSF_PLATFORM
+   icon HELO
+   side blue
+   mover WSF_AIR_MOVER
+      default_radial_acceleration 1.5 g
+   end_mover
+   processor probe ALT2_PROBE
+   end_processor
+end_platform_type
+
+# HVT 处地形 1207 m；4500 ft = 1372 m，裕度 165 m。
+platform helo_msl45 HELI2
+   side blue
+   creation_time 120 sec
+   position 10:45:00.0n 66:52:00.0w altitude 4500 ft msl
+   route
+      navigation
+         position 10:24:30.0n 66:53:00.0w altitude 4500 ft msl
+            speed 149 kts
+         position 10:45:00.0n 66:52:00.0w altitude 4500 ft msl
+            speed 149 kts
+      end_navigation
+   end_route
+end_platform
+
+platform helo_agl150 HELI2
+   side blue
+   creation_time 120 sec
+   position 10:45:00.0n 66:52:00.0w altitude 150 m agl
+   route
+      navigation
+         position 10:24:30.0n 66:53:00.0w altitude 150 m agl
+            speed 149 kts
+         position 10:45:00.0n 66:52:00.0w altitude 150 m agl
+            speed 149 kts
+      end_navigation
+   end_route
+end_platform
+
+end_time 10 min

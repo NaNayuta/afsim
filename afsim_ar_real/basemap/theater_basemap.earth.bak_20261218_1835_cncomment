@@ -1,0 +1,17 @@
+# 《绝对决心》战区底图 - osgEarth 配置（视觉层，近似还原 CMO 观感）
+# 坐标系 WGS84 经纬度；影像为资源包地表覆盖着色 + 国界矢量合成
+<map name="absolute_resolve" type="geocentric" version="2">
+  <image name="theater" driver="osg">
+     <url>theater_basemap.jpg</url>
+     <profile>
+        <srs>+proj=latlong +ellps=WGS84 +datum=WGS84</srs>
+        <xmin>-77.5</xmin>
+        <xmax>-61.6</xmax>
+        <ymin>7.98</ymin>
+        <ymax>18.26</ymax>
+     </profile>
+  </image>
+  <elevation name="terrain_dem" driver="gdal">
+     <url>../terrain/theater_dem_s16.tif</url>
+  </elevation>
+</map>

@@ -1,0 +1,12 @@
+# =============================================================================
+# 蓝方【完整策略】- 运输直升机突击（活捉 Kingmaker + 撤离）
+# 派生自 MH47G_BASE（L1 物理层），挂载 AR_HELO_MILESTONE 里程碑处理器：
+# 飞抵目标区 -> 触发 hvt_marker（活捉）；延迟撤离时间 -> return_marker（安全返航）。
+# 里程碑事件由 post_score.py 离线读取，仿真内不写盘。
+# 与主场景解耦：由 blue_full.txt include，与 blue_naked.txt 二选一。
+# =============================================================================
+
+platform_type AR_MH47G MH47G_BASE
+   processor milestone AR_HELO_MILESTONE
+   end_processor
+end_platform_type

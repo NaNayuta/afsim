@@ -1,0 +1,6 @@
+script void ProbeDone()
+   writeln("AR_PROBE_SIMULATION_COMPLETE_FIRED t=", TIME_NOW);
+end_script
+observer
+   enable SIMULATION_COMPLETE ProbeDone
+end_observer

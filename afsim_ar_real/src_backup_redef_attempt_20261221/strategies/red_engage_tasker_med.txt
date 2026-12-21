@@ -1,0 +1,64 @@
+# =============================================================================
+# 红方【完整策略】中近程 SAM 交战处理器（脚本版）
+# 挂在 Buk 中近程 SAM 营（AR_RED_MED_SAM_BN）的 task_mgr 上。
+# 逻辑与 red_engage_tasker 一致，仅交战距离缩短为 12 km（~6.5 nm），
+# 体现 Buk 的"中近程补盲"定位（S-300 负责 15 nm 内远程拦截）。
+# =============================================================================
+
+processor AR_RED_ENGAGE_TASKER_MED WSF_SCRIPT_PROCESSOR
+   script_variables
+      string wpn = "sam";
+      # Buk 中近程：仅在目标进入 12 km 内才发射（S-300 为 28 km）。
+      double engage_range = 12000.0;
+      int salvo = 2;
+      Array<bool> tgt_engaged = Array<bool>();
+   end_script_variables
+
+   script bool fireAtTrack(WsfTrack aTrack)
+      bool shot = false;
+      double rng = PLATFORM.GroundRangeTo(aTrack);
+      if (rng > engage_range)
+      {
+         return false;
+      }
+      foreach (WsfPlatform sub in PLATFORM.Subordinates())
+      {
+         WsfWeapon weapon = sub.Weapon(wpn);
+         if (weapon.IsValid() && weapon.IsTurnedOn() &&
+             (weapon.QuantityRemaining() >= salvo))
+         {
+            shot = weapon.FireSalvo(aTrack, salvo);
+            if (shot)
+            {
+               writeln(PLATFORM.Name(), " MED_SAM ENGAGE fired at ", aTrack.TargetName(),
+                       " range=", Format.Fixed(rng,0), " t=", TIME_NOW);
+            }
+            break;
+         }
+      }
+      return shot;
+   end_script
+
+   update_interval 4 sec
+   on_update
+      int n = PLATFORM.MasterTrackList().Count();
+      while (tgt_engaged.Size() < n)
+      {
+         tgt_engaged.PushBack(false);
+      }
+      for (int i = 0; i < n; i = i + 1)
+      {
+         if (!tgt_engaged[i])
+         {
+            WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+            if (t.IsValid() && (!t.SideValid() || t.Side() != PLATFORM.Side()))
+            {
+               if (fireAtTrack(t))
+               {
+                  tgt_engaged[i] = true;
+               }
+            }
+         }
+      }
+   end_on_update
+end_processor

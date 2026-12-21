@@ -1,0 +1,15 @@
+<map name="absolute_resolve" type="geocentric" version="2">
+  <image name="theater" driver="osg">
+     <url>theater_basemap.jpg</url>
+     <profile>
+        <srs>+proj=latlong +ellps=WGS84 +datum=WGS84</srs>
+        <xmin>-77.5</xmin>
+        <xmax>-61.6</xmax>
+        <ymin>7.98</ymin>
+        <ymax>18.26</ymax>
+     </profile>
+  </image>
+  <elevation name="terrain_dem" driver="gdal">
+     <url>../terrain/theater_dem_s16.tif</url>
+  </elevation>
+</map>

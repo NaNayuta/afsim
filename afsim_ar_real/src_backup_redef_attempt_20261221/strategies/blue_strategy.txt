@@ -1,0 +1,15 @@
+# =============================================================================
+# 蓝方【完整策略增量包】- 仅 full 格 include（AB、BB）
+# 与裸态的唯一区别：本文件在 base_naked.txt 之后被 include，重定义同名
+# platform_type，把空壳 task_mgr 换成真实任务器 / 挂上直升机里程碑。
+# 裸格（AA、BA）不 include 本文件，保持 base_naked.txt 的裸态。
+# =============================================================================
+
+include_once strategies/blue_strike_tasker.txt
+include_once strategies/helo_full.txt
+
+platform_type AR_BLUE_STRIKE UCAV
+   delete processor task_mgr
+   processor task_mgr AR_BLUE_STRIKE_TASKER
+   end_processor
+end_platform_type

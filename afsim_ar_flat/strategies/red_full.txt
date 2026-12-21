@@ -1,0 +1,16 @@
+# =============================================================================
+# 红方【完整策略】- 委内瑞拉 IADS 防空
+# platform_type AR_RED_SAM_BN 派生自本机 IADS 演示的 LARGE_SAM_BATTALION。
+# 删除原 LARGE_SAM_BATTALION_TASK_MGR（状态机），注入 AR_RED_ENGAGE_TASKER：
+# 对进入 25nm 的敌方航迹，用下属发射车 sam 武器主动交战。
+# 与主场景解耦：主场景只 include 本文件或 red_naked.txt 之一。
+# =============================================================================
+
+include_once strategies/red_engage_tasker.txt
+
+platform_type AR_RED_SAM_BN LARGE_SAM_BATTALION
+   delete processor task_mgr
+   processor task_mgr AR_RED_ENGAGE_TASKER
+   end_processor
+   category ENGAGEMENT
+end_platform_type

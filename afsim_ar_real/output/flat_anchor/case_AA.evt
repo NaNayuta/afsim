@@ -1,0 +1,513 @@
+00:00:00.0 SENSOR_TURNED_ON red_ew_radar Sensor: ew_radar Type: EW_RADAR \
+ LLA: 10:33:00.00n 66:40:00.00w 0 m Heading: 0.000 deg Pitch: 0.000 deg Roll: 0.000 deg \
+ Speed: 0.000 m/s * [ 0.000 0.000 0.000 ] Acceleration: 0.000 m/s2 * [ 0.000 0.000 0.000 ]
+00:00:00.0 SENSOR_TURNED_ON sam_bn_1_acq Sensor: acq_radar Type: ACQ_RADAR \
+ LLA: 10:26:49.90n 66:42:18.99w 0 m Heading: 0.000 deg Pitch: 0.000 deg Roll: 0.000 deg \
+ Speed: 0.000 m/s * [ 0.000 0.000 0.000 ] Acceleration: 0.000 m/s2 * [ 0.000 0.000 0.000 ]
+00:00:00.0 SENSOR_TURNED_ON sam_bn_2_acq Sensor: acq_radar Type: ACQ_RADAR \
+ LLA: 10:19:04.00n 66:52:20.10w 0 m Heading: 0.000 deg Pitch: 0.000 deg Roll: 0.000 deg \
+ Speed: 0.000 m/s * [ 0.000 0.000 0.000 ] Acceleration: 0.000 m/s2 * [ 0.000 0.000 0.000 ]
+00:00:20.0 SENSOR_TRACK_INITIATED sam_bn_1_acq f16a_falcon Sensor: acq_radar TrackId: sam_bn_1_acq.1 \
+  Start_Time: 00:00:20.0 Update_Time: 00:00:20.0 Update_Count: 0 Quality: 0.6 Domain: land Type: M \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 10:08:33.40n 67:12:38.50w 6096 m Flags: 3RBE \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 1.02898e-11 m  \
+  Track: Range: 65124.3 m Bearing: 238.724 deg Elevation: 5.07501 deg \
+  Truth: Range: 65124.3 m Bearing: 238.724 deg Elevation: 5.07501 deg
+00:00:20.0 LOCAL_TRACK_INITIATED sam_bn_1 f16a_falcon TrackId: sam_bn_1.1 \
+  Start_Time: 00:00:20.0 Update_Time: 00:00:20.0 Update_Count: 0 Quality: 0.6 Domain: land Type: PC \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 10:08:33.40n 67:12:38.50w 6096 m Flags: L3RBE \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 0 m  \
+  Track: Range: 65124.3 m Bearing: 238.724 deg Elevation: 5.07501 deg \
+  Truth: Range: 65124.3 m Bearing: 238.724 deg Elevation: 5.07501 deg \
+ Source_TrackId: sam_bn_1_acq.1 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:00:20.0 Update_Count: 0 Quality: 0.6
+00:00:22.5 SENSOR_TRACK_INITIATED sam_bn_2_acq f16a_falcon Sensor: acq_radar TrackId: sam_bn_2_acq.1 \
+  Start_Time: 00:00:22.5 Update_Time: 00:00:22.5 Update_Count: 0 Quality: 0.6 Domain: land Type: M \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:08:33.40n 67:12:38.50w 6096 m Flags: 3RBE \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 7.27596e-12 m  \
+  Track: Range: 42298 m Bearing: 242.442 deg Elevation: 8.0913 deg \
+  Truth: Range: 42298 m Bearing: 242.442 deg Elevation: 8.0913 deg
+00:00:22.5 LOCAL_TRACK_INITIATED sam_bn_2 f16a_falcon TrackId: sam_bn_2.1 \
+  Start_Time: 00:00:22.5 Update_Time: 00:00:22.5 Update_Count: 0 Quality: 0.6 Domain: land Type: PC \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:08:33.40n 67:12:38.50w 6096 m Flags: L3RBE \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 0 m  \
+  Track: Range: 42298 m Bearing: 242.442 deg Elevation: 8.0913 deg \
+  Truth: Range: 42298 m Bearing: 242.442 deg Elevation: 8.0913 deg \
+ Source_TrackId: sam_bn_2_acq.1 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:00:22.5 Update_Count: 0 Quality: 0.6
+00:00:40.0 SENSOR_TRACK_INITIATED red_ew_radar f16a_falcon Sensor: ew_radar TrackId: red_ew_radar.1 \
+  Start_Time: 00:00:40.0 Update_Time: 00:00:40.0 Update_Count: 0 Quality: 0.5 Domain: land Type: M \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:08:27.90n 67:12:45.82w 0 m Flags: RB \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 213.243 m  \
+  Track: Range: 74986.5 m Bearing: 232.949 deg \
+  Truth: Range: 74986.5 m Bearing: 232.949 deg
+00:00:40.0 LOCAL_TRACK_INITIATED red_iads_cmdr f16a_falcon TrackId: red_iads_cmdr.1 \
+  Start_Time: 00:00:40.0 Update_Time: 00:00:40.0 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:08:27.90n 67:12:45.82w 0 m Flags: RB \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 213.243 m  \
+  Track: Range: 74986.5 m Bearing: 232.949 deg \
+  Truth: Range: 74986.5 m Bearing: 232.949 deg \
+ Source_TrackId: red_ew_radar.1 Sensor: ew_radar Type: EW_RADAR Mode: default Update_Time: 00:00:40.0 Update_Count: 0 Quality: 0.5
+00:00:40.0 TASK_ASSIGNED sam_bn_2 f16a_falcon red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.1 \
+  Start_Time: 00:00:40.0 Update_Time: 00:00:40.0 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:08:27.90n 67:12:45.82w 0 m Flags: RB \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 213.243 m  \
+  Track: Range: 74986.5 m Bearing: 232.949 deg \
+  Truth: Range: 74986.5 m Bearing: 232.949 deg \
+ Assignee->Target_Range: 42116.5 m True_Bearing: 242.378 deg
+00:01:00.0 LOCAL_TRACK_INITIATED blue_strike_1 sam_bn_1 TrackId: blue_strike_1.1 \
+  Start_Time: 00:01:00.0 Update_Time: 00:01:00.0 Update_Count: 0 Quality: 0.5 Domain: unknown Type: I \
+  Target_Truth: Name: sam_bn_1 Type: AR_RED_SAM_BN Side: red \
+  Originator: LLA: 13:28:00.00n 66:27:00.00w 7620 m \
+  Track: LLA: 10:26:49.90n 66:42:18.99w 1 m Flags: L \
+  Truth: LLA: 10:26:49.90n 66:42:18.99w 0 m  Difference: 1 m  \
+  Track: Range: 335424 m Bearing: 184.785 deg Elevation: -2.81594 deg \
+  Truth: Range: 335424 m Bearing: 184.785 deg Elevation: -2.81611 deg \
+  Side_ID: red \
+ Source_TrackId: blue_strike_1.1 Update_Time: 00:01:00.0 Update_Count: 0 Quality: 0.5
+00:01:00.0 LOCAL_TRACK_INITIATED blue_strike_1 hvt_kingmaker TrackId: blue_strike_1.2 \
+  Start_Time: 00:01:00.0 Update_Time: 00:01:00.0 Update_Count: 0 Quality: 0.5 Domain: unknown Type: I \
+  Target_Truth: Name: hvt_kingmaker Type: TARGET Side: red \
+  Originator: LLA: 13:28:00.00n 66:27:00.00w 7620 m \
+  Track: LLA: 10:24:30.00n 66:53:00.00w 1 m Flags: L \
+  Truth: LLA: 10:24:30.00n 66:53:00.00w 0 m  Difference: 1 m  \
+  Track: Range: 341844 m Bearing: 187.988 deg Elevation: -2.82038 deg \
+  Truth: Range: 341844 m Bearing: 187.988 deg Elevation: -2.82054 deg \
+  Side_ID: red \
+ Source_TrackId: blue_strike_1.2 Update_Time: 00:01:00.0 Update_Count: 0 Quality: 0.5
+00:01:00.0 SENSOR_TURNED_ON blue_strike_1 Sensor: esm Type: UCAV_ESM \
+ LLA: 13:28:00.00n 66:27:00.00w 7620 m Heading: 183.802 deg Pitch: 0.000 deg Roll: 0.000 deg \
+ Speed: 236.644 m/s * [ -0.998 -0.066 0.000 ] Acceleration: 0.000 m/s2 * [ 0.000 0.000 0.000 ]
+00:01:10.0 LOCAL_TRACK_INITIATED blue_strike_2 sam_bn_2 TrackId: blue_strike_2.1 \
+  Start_Time: 00:01:10.0 Update_Time: 00:01:10.0 Update_Count: 0 Quality: 0.5 Domain: unknown Type: I \
+  Target_Truth: Name: sam_bn_2 Type: AR_RED_SAM_BN Side: red \
+  Originator: LLA: 13:28:30.00n 66:28:00.00w 7620 m \
+  Track: LLA: 10:19:04.00n 66:52:20.10w 1 m Flags: L \
+  Truth: LLA: 10:19:04.00n 66:52:20.10w 0 m  Difference: 1 m  \
+  Track: Range: 352289 m Bearing: 187.253 deg Elevation: -2.82973 deg \
+  Truth: Range: 352289 m Bearing: 187.253 deg Elevation: -2.82989 deg \
+  Side_ID: red \
+ Source_TrackId: blue_strike_2.1 Update_Time: 00:01:10.0 Update_Count: 0 Quality: 0.5
+00:01:10.0 SENSOR_TURNED_ON blue_strike_2 Sensor: esm Type: UCAV_ESM \
+ LLA: 13:28:30.00n 66:28:00.00w 7620 m Heading: 183.802 deg Pitch: 0.000 deg Roll: 0.000 deg \
+ Speed: 236.644 m/s * [ -0.998 -0.066 0.000 ] Acceleration: 0.000 m/s2 * [ 0.000 0.000 0.000 ]
+00:02:21.4 SENSOR_TRACK_INITIATED sam_bn_1_acq mh47_extortion_1 Sensor: acq_radar TrackId: sam_bn_1_acq.2 \
+  Start_Time: 00:02:21.4 Update_Time: 00:02:21.4 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 10:25:23.48n 66:52:57.39w 457.2 m Flags: 3RBE \
+  Truth: LLA: 10:25:23.48n 66:52:57.39w 457.2 m  Difference: 3.63842e-12 m  \
+  Track: Range: 19603 m Bearing: 262.229 deg Elevation: 1.23378 deg \
+  Truth: Range: 19603 m Bearing: 262.229 deg Elevation: 1.23378 deg
+00:02:21.4 SENSOR_TRACK_INITIATED sam_bn_2_acq mh47_extortion_1 Sensor: acq_radar TrackId: sam_bn_2_acq.2 \
+  Start_Time: 00:02:21.4 Update_Time: 00:02:21.4 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:25:23.48n 66:52:57.39w 457.2 m Flags: 3RBE \
+  Truth: LLA: 10:25:23.48n 66:52:57.39w 457.2 m  Difference: 1.83403e-12 m  \
+  Track: Range: 11723.9 m Bearing: 354.444 deg Elevation: 2.15754 deg \
+  Truth: Range: 11723.9 m Bearing: 354.444 deg Elevation: 2.15754 deg
+00:02:21.4 LOCAL_TRACK_INITIATED sam_bn_1 mh47_extortion_1 TrackId: sam_bn_1.2 \
+  Start_Time: 00:02:21.4 Update_Time: 00:02:21.4 Update_Count: 0 Quality: 0.6 Domain: air Type: PC \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 10:25:23.48n 66:52:57.39w 457.2 m Flags: L3RBE \
+  Truth: LLA: 10:25:23.48n 66:52:57.39w 457.2 m  Difference: 0 m  \
+  Track: Range: 19603 m Bearing: 262.229 deg Elevation: 1.23378 deg \
+  Truth: Range: 19603 m Bearing: 262.229 deg Elevation: 1.23378 deg \
+ Source_TrackId: sam_bn_1_acq.2 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:02:21.4 Update_Count: 0 Quality: 0.6
+00:02:21.4 LOCAL_TRACK_INITIATED sam_bn_2 mh47_extortion_1 TrackId: sam_bn_2.2 \
+  Start_Time: 00:02:21.4 Update_Time: 00:02:21.4 Update_Count: 0 Quality: 0.6 Domain: air Type: PC \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:25:23.48n 66:52:57.39w 457.2 m Flags: L3RBE \
+  Truth: LLA: 10:25:23.48n 66:52:57.39w 457.2 m  Difference: 0 m  \
+  Track: Range: 11723.9 m Bearing: 354.444 deg Elevation: 2.15754 deg \
+  Truth: Range: 11723.9 m Bearing: 354.444 deg Elevation: 2.15754 deg \
+ Source_TrackId: sam_bn_2_acq.2 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:02:21.4 Update_Count: 0 Quality: 0.6
+00:02:44.9 SENSOR_TRACK_INITIATED red_ew_radar mh47_extortion_1 Sensor: ew_radar TrackId: red_ew_radar.2 \
+  Start_Time: 00:02:44.9 Update_Time: 00:02:44.9 Update_Count: 0 Quality: 0.5 Domain: air Type: M \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:26:21.89n 66:52:54.68w 0 m Flags: RB \
+  Truth: LLA: 10:26:21.96n 66:52:54.54w 457.2 m  Difference: 2.95286 m  \
+  Track: Range: 26543.3 m Bearing: 242.578 deg \
+  Truth: Range: 26543.3 m Bearing: 242.578 deg
+00:02:44.9 LOCAL_TRACK_INITIATED red_iads_cmdr mh47_extortion_1 TrackId: red_iads_cmdr.2 \
+  Start_Time: 00:02:44.9 Update_Time: 00:02:44.9 Update_Count: 0 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:26:21.89n 66:52:54.68w 0 m Flags: RB \
+  Truth: LLA: 10:26:21.96n 66:52:54.54w 457.2 m  Difference: 2.95286 m  \
+  Track: Range: 26543.3 m Bearing: 242.578 deg \
+  Truth: Range: 26543.3 m Bearing: 242.578 deg \
+ Source_TrackId: red_ew_radar.2 Sensor: ew_radar Type: EW_RADAR Mode: default Update_Time: 00:02:44.9 Update_Count: 0 Quality: 0.5
+00:02:44.9 TASK_ASSIGNED sam_bn_1 mh47_extortion_1 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.2 \
+  Start_Time: 00:02:44.9 Update_Time: 00:02:44.9 Update_Count: 0 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:26:21.89n 66:52:54.68w 0 m Flags: RB \
+  Truth: LLA: 10:26:21.98n 66:52:54.54w 457.2 m  Difference: 3.40642 m  \
+  Track: Range: 26543.3 m Bearing: 242.578 deg \
+  Truth: Range: 26542.9 m Bearing: 242.58 deg \
+ Assignee->Target_Range: 19783.4 m True_Bearing: 268.709 deg
+00:02:44.9 TASK_ASSIGNED sam_bn_2 mh47_extortion_1 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.2 \
+  Start_Time: 00:02:44.9 Update_Time: 00:02:44.9 Update_Count: 0 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: mh47_extortion_1 Type: AR_MH47G Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:26:21.89n 66:52:54.68w 0 m Flags: RB \
+  Truth: LLA: 10:26:21.98n 66:52:54.54w 457.2 m  Difference: 3.40642 m  \
+  Track: Range: 26543.3 m Bearing: 242.578 deg \
+  Truth: Range: 26542.9 m Bearing: 242.58 deg \
+ Assignee->Target_Range: 15565.3 m True_Bearing: 359.146 deg
+00:09:27.7 SENSOR_TRACK_INITIATED red_ew_radar blue_strike_1 Sensor: ew_radar TrackId: red_ew_radar.3 \
+  Start_Time: 00:09:27.7 Update_Time: 00:09:27.7 Update_Count: 0 Quality: 0.5 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 12:23:03.33n 66:31:25.02w 0 m Flags: RB \
+  Truth: LLA: 12:22:57.30n 66:31:25.49w 7620 m  Difference: 46.4668 m  \
+  Track: Range: 203572 m Bearing: 4.38481 deg \
+  Truth: Range: 203572 m Bearing: 4.38481 deg
+00:09:27.7 LOCAL_TRACK_INITIATED red_iads_cmdr blue_strike_1 TrackId: red_iads_cmdr.3 \
+  Start_Time: 00:09:27.7 Update_Time: 00:09:27.7 Update_Count: 0 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 12:23:03.33n 66:31:25.02w 0 m Flags: RB \
+  Truth: LLA: 12:22:57.30n 66:31:25.49w 7620 m  Difference: 46.4668 m  \
+  Track: Range: 203572 m Bearing: 4.38481 deg \
+  Truth: Range: 203572 m Bearing: 4.38481 deg \
+ Source_TrackId: red_ew_radar.3 Sensor: ew_radar Type: EW_RADAR Mode: default Update_Time: 00:09:27.7 Update_Count: 0 Quality: 0.5
+00:09:44.2 SENSOR_TRACK_INITIATED blue_strike_1 red_ew_radar Sensor: esm TrackId: blue_strike_1.3 \
+  Start_Time: 00:09:44.2 Update_Time: 00:09:44.2 Update_Count: 0 Quality: 0.5 Domain: land Type: M \
+  Target_Truth: Name: red_ew_radar Type: EW_RADAR Side: red \
+  Originator: LLA: 12:20:50.19n 66:31:34.10w 7620 m \
+  Track: LLA: 10:33:00.00n 66:40:00.00w 6 m Flags: L3 \
+  Truth: LLA: 10:33:00.00n 66:40:00.00w 0 m  Difference: 6 m  \
+  Track: Range: 199659 m Bearing: 184.425 deg Elevation: -3.08649 deg \
+  Truth: Range: 199659 m Bearing: 184.425 deg Elevation: -3.08822 deg \
+  Type_ID: EW_RADAR \
+  Frequency: [ (150 MHz 150 MHz) ]
+00:09:44.2 LOCAL_TRACK_INITIATED blue_strike_1 red_ew_radar TrackId: blue_strike_1.4 \
+  Start_Time: 00:09:44.2 Update_Time: 00:09:44.2 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: red_ew_radar Type: EW_RADAR Side: red \
+  Originator: LLA: 12:20:50.19n 66:31:34.10w 7620 m \
+  Track: LLA: 10:33:00.00n 66:40:00.00w 6 m Flags: L3 \
+  Truth: LLA: 10:33:00.00n 66:40:00.00w 0 m  Difference: 6 m  \
+  Track: Range: 199659 m Bearing: 184.425 deg Elevation: -3.08649 deg \
+  Truth: Range: 199659 m Bearing: 184.425 deg Elevation: -3.08822 deg \
+  Type_ID: EW_RADAR \
+  Frequency: [ (150 MHz 150 MHz) ] \
+ Source_TrackId: blue_strike_1.3 Sensor: esm Type: UCAV_ESM Mode: default Update_Time: 00:09:44.2 Update_Count: 0 Quality: 0.5
+00:09:58.2 SENSOR_TRACK_INITIATED blue_strike_2 red_ew_radar Sensor: esm TrackId: blue_strike_2.2 \
+  Start_Time: 00:09:58.2 Update_Time: 00:09:58.2 Update_Count: 0 Quality: 0.5 Domain: land Type: M \
+  Target_Truth: Name: red_ew_radar Type: EW_RADAR Side: red \
+  Originator: LLA: 12:20:49.44n 66:32:36.18w 7620 m \
+  Track: LLA: 10:33:00.00n 66:40:00.00w 6 m Flags: L3 \
+  Truth: LLA: 10:33:00.00n 66:40:00.00w 0 m  Difference: 6 m  \
+  Track: Range: 199500 m Bearing: 183.884 deg Elevation: -3.08752 deg \
+  Truth: Range: 199500 m Bearing: 183.884 deg Elevation: -3.08925 deg \
+  Type_ID: EW_RADAR \
+  Frequency: [ (150 MHz 150 MHz) ]
+00:09:58.2 LOCAL_TRACK_INITIATED blue_strike_2 red_ew_radar TrackId: blue_strike_2.3 \
+  Start_Time: 00:09:58.2 Update_Time: 00:09:58.2 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: red_ew_radar Type: EW_RADAR Side: red \
+  Originator: LLA: 12:20:49.44n 66:32:36.18w 7620 m \
+  Track: LLA: 10:33:00.00n 66:40:00.00w 6 m Flags: L3 \
+  Truth: LLA: 10:33:00.00n 66:40:00.00w 0 m  Difference: 6 m  \
+  Track: Range: 199500 m Bearing: 183.884 deg Elevation: -3.08752 deg \
+  Truth: Range: 199500 m Bearing: 183.884 deg Elevation: -3.08925 deg \
+  Type_ID: EW_RADAR \
+  Frequency: [ (150 MHz 150 MHz) ] \
+ Source_TrackId: blue_strike_2.2 Sensor: esm Type: UCAV_ESM Mode: default Update_Time: 00:09:58.2 Update_Count: 0 Quality: 0.5
+00:10:32.7 SENSOR_TRACK_INITIATED blue_strike_1 sam_bn_1_acq Sensor: esm TrackId: blue_strike_1.5 \
+  Start_Time: 00:10:32.7 Update_Time: 00:10:32.7 Update_Count: 0 Quality: 0.5 Domain: land Type: M \
+  Target_Truth: Name: sam_bn_1_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:14:37.35n 66:31:59.34w 7620 m \
+  Track: LLA: 10:26:49.90n 66:42:18.99w 5 m Flags: L3 \
+  Truth: LLA: 10:26:49.90n 66:42:18.99w 0 m  Difference: 5 m  \
+  Track: Range: 199869 m Bearing: 185.418 deg Elevation: -3.08542 deg \
+  Truth: Range: 199869 m Bearing: 185.418 deg Elevation: -3.08685 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.8 GHz 2.8 GHz) ]
+00:10:32.7 LOCAL_TRACK_INITIATED blue_strike_1 sam_bn_1_acq TrackId: blue_strike_1.6 \
+  Start_Time: 00:10:32.7 Update_Time: 00:10:32.7 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: sam_bn_1_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:14:37.35n 66:31:59.34w 7620 m \
+  Track: LLA: 10:26:49.90n 66:42:18.99w 5 m Flags: L3 \
+  Truth: LLA: 10:26:49.90n 66:42:18.99w 0 m  Difference: 5 m  \
+  Track: Range: 199869 m Bearing: 185.418 deg Elevation: -3.08542 deg \
+  Truth: Range: 199869 m Bearing: 185.418 deg Elevation: -3.08685 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.8 GHz 2.8 GHz) ] \
+ Source_TrackId: blue_strike_1.5 Sensor: esm Type: UCAV_ESM Mode: default Update_Time: 00:10:32.7 Update_Count: 0 Quality: 0.5
+00:10:35.3 TASK_CANCELED sam_bn_2 mh47_extortion_1 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.2 Time_Assigned: 00:02:44.9 Time_Updated: 00:02:44.9
+00:10:35.3 TASK_CANCELED sam_bn_1 mh47_extortion_1 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.2 Time_Assigned: 00:02:44.9 Time_Updated: 00:02:44.9
+00:10:41.4 SENSOR_TRACK_DROPPED sam_bn_1_acq mh47_extortion_1 Sensor: acq_radar TrackId: sam_bn_1_acq.2
+00:10:41.4 SENSOR_TRACK_DROPPED sam_bn_2_acq mh47_extortion_1 Sensor: acq_radar TrackId: sam_bn_2_acq.2
+00:10:46.5 SENSOR_TRACK_INITIATED blue_strike_2 sam_bn_1_acq Sensor: esm TrackId: blue_strike_2.4 \
+  Start_Time: 00:10:46.5 Update_Time: 00:10:46.5 Update_Count: 0 Quality: 0.5 Domain: land Type: M \
+  Target_Truth: Name: sam_bn_1_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:14:38.53n 66:33:01.29w 7620 m \
+  Track: LLA: 10:26:49.90n 66:42:18.99w 5 m Flags: L3 \
+  Truth: LLA: 10:26:49.90n 66:42:18.99w 0 m  Difference: 5 m  \
+  Track: Range: 199737 m Bearing: 184.878 deg Elevation: -3.08628 deg \
+  Truth: Range: 199737 m Bearing: 184.878 deg Elevation: -3.08771 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.8 GHz 2.8 GHz) ]
+00:10:46.5 LOCAL_TRACK_INITIATED blue_strike_2 sam_bn_1_acq TrackId: blue_strike_2.5 \
+  Start_Time: 00:10:46.5 Update_Time: 00:10:46.5 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: sam_bn_1_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:14:38.53n 66:33:01.29w 7620 m \
+  Track: LLA: 10:26:49.90n 66:42:18.99w 5 m Flags: L3 \
+  Truth: LLA: 10:26:49.90n 66:42:18.99w 0 m  Difference: 5 m  \
+  Track: Range: 199737 m Bearing: 184.878 deg Elevation: -3.08628 deg \
+  Truth: Range: 199737 m Bearing: 184.878 deg Elevation: -3.08771 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.8 GHz 2.8 GHz) ] \
+ Source_TrackId: blue_strike_2.4 Sensor: esm Type: UCAV_ESM Mode: default Update_Time: 00:10:46.5 Update_Count: 0 Quality: 0.5
+00:11:04.9 SENSOR_TRACK_DROPPED red_ew_radar mh47_extortion_1 Sensor: ew_radar TrackId: red_ew_radar.2
+00:11:07.7 SENSOR_TRACK_DROPPED red_ew_radar blue_strike_1 Sensor: ew_radar TrackId: red_ew_radar.3
+00:11:22.4 LOCAL_TRACK_DROPPED red_iads_cmdr mh47_extortion_1 TrackId: red_iads_cmdr.2
+00:11:22.4 LOCAL_TRACK_DROPPED red_iads_cmdr blue_strike_1 TrackId: red_iads_cmdr.3
+00:11:45.5 SENSOR_TRACK_INITIATED blue_strike_1 sam_bn_2_acq Sensor: esm TrackId: blue_strike_1.7 \
+  Start_Time: 00:11:45.5 Update_Time: 00:11:45.5 Update_Count: 0 Quality: 0.5 Domain: land Type: M \
+  Target_Truth: Name: sam_bn_2_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:05:18.09n 66:32:37.16w 7620 m \
+  Track: LLA: 10:19:04.00n 66:52:20.10w 5 m Flags: L3 \
+  Truth: LLA: 10:19:04.00n 66:52:20.10w 0 m  Difference: 5 m  \
+  Track: Range: 199372 m Bearing: 190.415 deg Elevation: -3.08849 deg \
+  Truth: Range: 199372 m Bearing: 190.415 deg Elevation: -3.08992 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.9 GHz 2.9 GHz) ]
+00:11:45.5 LOCAL_TRACK_INITIATED blue_strike_1 sam_bn_2_acq TrackId: blue_strike_1.8 \
+  Start_Time: 00:11:45.5 Update_Time: 00:11:45.5 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: sam_bn_2_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:05:18.09n 66:32:37.16w 7620 m \
+  Track: LLA: 10:19:04.00n 66:52:20.10w 5 m Flags: L3 \
+  Truth: LLA: 10:19:04.00n 66:52:20.10w 0 m  Difference: 5 m  \
+  Track: Range: 199372 m Bearing: 190.415 deg Elevation: -3.08849 deg \
+  Truth: Range: 199372 m Bearing: 190.415 deg Elevation: -3.08992 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.9 GHz 2.9 GHz) ] \
+ Source_TrackId: blue_strike_1.7 Sensor: esm Type: UCAV_ESM Mode: default Update_Time: 00:11:45.5 Update_Count: 0 Quality: 0.5
+00:11:52.7 LOCAL_TRACK_DROPPED sam_bn_2 mh47_extortion_1 TrackId: sam_bn_2.2
+00:11:53.7 LOCAL_TRACK_DROPPED sam_bn_1 mh47_extortion_1 TrackId: sam_bn_1.2
+00:11:55.5 SENSOR_TRACK_INITIATED blue_strike_2 sam_bn_2_acq Sensor: esm TrackId: blue_strike_2.6 \
+  Start_Time: 00:11:55.5 Update_Time: 00:11:55.5 Update_Count: 0 Quality: 0.5 Domain: land Type: M \
+  Target_Truth: Name: sam_bn_2_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:05:48.09n 66:33:37.16w 7620 m \
+  Track: LLA: 10:19:04.00n 66:52:20.10w 5 m Flags: L3 \
+  Truth: LLA: 10:19:04.00n 66:52:20.10w 0 m  Difference: 5 m  \
+  Track: Range: 199961 m Bearing: 189.852 deg Elevation: -3.08472 deg \
+  Truth: Range: 199961 m Bearing: 189.852 deg Elevation: -3.08616 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.9 GHz 2.9 GHz) ]
+00:11:55.5 LOCAL_TRACK_INITIATED blue_strike_2 sam_bn_2_acq TrackId: blue_strike_2.7 \
+  Start_Time: 00:11:55.5 Update_Time: 00:11:55.5 Update_Count: 0 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: sam_bn_2_acq Type: ACQ_RADAR Side: red \
+  Originator: LLA: 12:05:48.09n 66:33:37.16w 7620 m \
+  Track: LLA: 10:19:04.00n 66:52:20.10w 5 m Flags: L3 \
+  Truth: LLA: 10:19:04.00n 66:52:20.10w 0 m  Difference: 5 m  \
+  Track: Range: 199961 m Bearing: 189.852 deg Elevation: -3.08472 deg \
+  Truth: Range: 199961 m Bearing: 189.852 deg Elevation: -3.08616 deg \
+  Type_ID: ACQ_RADAR \
+  Frequency: [ (2.9 GHz 2.9 GHz) ] \
+ Source_TrackId: blue_strike_2.6 Sensor: esm Type: UCAV_ESM Mode: default Update_Time: 00:11:55.5 Update_Count: 0 Quality: 0.5
+00:12:27.7 SENSOR_TRACK_INITIATED red_ew_radar blue_strike_1 Sensor: ew_radar TrackId: red_ew_radar.4 \
+  Start_Time: 00:12:27.7 Update_Time: 00:12:27.7 Update_Count: 0 Quality: 0.5 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 12:00:01.28n 66:32:58.46w 0 m Flags: RB \
+  Truth: LLA: 11:59:53.56n 66:32:59.08w 7620 m  Difference: 96.5417 m  \
+  Track: Range: 160977 m Bearing: 4.54493 deg \
+  Truth: Range: 160977 m Bearing: 4.54493 deg
+00:12:27.7 LOCAL_TRACK_INITIATED red_iads_cmdr blue_strike_1 TrackId: red_iads_cmdr.4 \
+  Start_Time: 00:12:27.7 Update_Time: 00:12:27.7 Update_Count: 0 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 12:00:01.28n 66:32:58.46w 0 m Flags: RB \
+  Truth: LLA: 11:59:53.56n 66:32:59.08w 7620 m  Difference: 96.5417 m  \
+  Track: Range: 160977 m Bearing: 4.54493 deg \
+  Truth: Range: 160977 m Bearing: 4.54493 deg \
+ Source_TrackId: red_ew_radar.4 Sensor: ew_radar Type: EW_RADAR Mode: default Update_Time: 00:12:27.7 Update_Count: 0 Quality: 0.5
+00:15:44.4 SENSOR_TRACK_INITIATED red_ew_radar blue_strike_2 Sensor: ew_radar TrackId: red_ew_radar.5 \
+  Start_Time: 00:15:44.4 Update_Time: 00:15:44.4 Update_Count: 0 Quality: 0.5 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 11:36:38.32n 66:35:35.19w 0 m Flags: RB \
+  Truth: LLA: 11:36:28.51n 66:35:35.87w 7620 m  Difference: 181.269 m  \
+  Track: Range: 117612 m Bearing: 3.91177 deg \
+  Truth: Range: 117612 m Bearing: 3.91177 deg
+00:15:44.4 LOCAL_TRACK_INITIATED red_iads_cmdr blue_strike_2 TrackId: red_iads_cmdr.5 \
+  Start_Time: 00:15:44.4 Update_Time: 00:15:44.4 Update_Count: 0 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 11:36:38.32n 66:35:35.19w 0 m Flags: RB \
+  Truth: LLA: 11:36:28.51n 66:35:35.87w 7620 m  Difference: 181.269 m  \
+  Track: Range: 117612 m Bearing: 3.91177 deg \
+  Truth: Range: 117612 m Bearing: 3.91177 deg \
+ Source_TrackId: red_ew_radar.5 Sensor: ew_radar Type: EW_RADAR Mode: default Update_Time: 00:15:44.4 Update_Count: 0 Quality: 0.5
+00:18:02.9 SENSOR_TRACK_INITIATED sam_bn_1_acq blue_strike_2 Sensor: acq_radar TrackId: sam_bn_1_acq.3 \
+  Start_Time: 00:18:02.9 Update_Time: 00:18:02.9 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 11:18:58.48n 66:38:31.95w 7620 m Flags: 3RBE \
+  Truth: LLA: 11:18:58.48n 66:38:31.95w 7620 m  Difference: 1.45519e-11 m  \
+  Track: Range: 96733.1 m Bearing: 4.09667 deg Elevation: 4.07934 deg \
+  Truth: Range: 96733.1 m Bearing: 4.09667 deg Elevation: 4.07934 deg
+00:18:02.9 LOCAL_TRACK_INITIATED sam_bn_1 blue_strike_2 TrackId: sam_bn_1.3 \
+  Start_Time: 00:18:02.9 Update_Time: 00:18:02.9 Update_Count: 0 Quality: 0.6 Domain: air Type: PC \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 11:18:58.48n 66:38:31.95w 7620 m Flags: L3RBE \
+  Truth: LLA: 11:18:58.48n 66:38:31.95w 7620 m  Difference: 0 m  \
+  Track: Range: 96733.1 m Bearing: 4.09667 deg Elevation: 4.07934 deg \
+  Truth: Range: 96733.1 m Bearing: 4.09667 deg Elevation: 4.07934 deg \
+ Source_TrackId: sam_bn_1_acq.3 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:18:02.9 Update_Count: 0 Quality: 0.6
+00:18:52.9 SENSOR_TRACK_INITIATED sam_bn_2_acq blue_strike_2 Sensor: acq_radar TrackId: sam_bn_2_acq.3 \
+  Start_Time: 00:18:52.9 Update_Time: 00:18:52.9 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 11:12:42.12n 66:39:55.34w 7620 m Flags: 3RBE \
+  Truth: LLA: 11:12:42.12n 66:39:55.34w 7620 m  Difference: 9.09495e-13 m  \
+  Track: Range: 101780 m Bearing: 12.8699 deg Elevation: 3.83226 deg \
+  Truth: Range: 101780 m Bearing: 12.8699 deg Elevation: 3.83226 deg
+00:18:52.9 LOCAL_TRACK_INITIATED sam_bn_2 blue_strike_2 TrackId: sam_bn_2.3 \
+  Start_Time: 00:18:52.9 Update_Time: 00:18:52.9 Update_Count: 0 Quality: 0.6 Domain: air Type: PC \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 11:12:42.12n 66:39:55.34w 7620 m Flags: L3RBE \
+  Truth: LLA: 11:12:42.12n 66:39:55.34w 7620 m  Difference: 0 m  \
+  Track: Range: 101780 m Bearing: 12.8699 deg Elevation: 3.83226 deg \
+  Truth: Range: 101780 m Bearing: 12.8699 deg Elevation: 3.83226 deg \
+ Source_TrackId: sam_bn_2_acq.3 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:18:52.9 Update_Count: 0 Quality: 0.6
+00:19:11.2 SENSOR_TRACK_INITIATED sam_bn_1_acq blue_strike_1 Sensor: acq_radar TrackId: sam_bn_1_acq.4 \
+  Start_Time: 00:19:11.2 Update_Time: 00:19:11.2 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 11:08:37.17n 66:39:34.75w 7620 m Flags: 3RBE \
+  Truth: LLA: 11:08:37.17n 66:39:34.75w 7620 m  Difference: 1.28622e-12 m  \
+  Track: Range: 77620 m Bearing: 3.70118 deg Elevation: 5.28106 deg \
+  Truth: Range: 77620 m Bearing: 3.70118 deg Elevation: 5.28106 deg
+00:19:11.2 LOCAL_TRACK_INITIATED sam_bn_1 blue_strike_1 TrackId: sam_bn_1.4 \
+  Start_Time: 00:19:11.2 Update_Time: 00:19:11.2 Update_Count: 0 Quality: 0.6 Domain: air Type: PC \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:26:49.90n 66:42:18.99w 5 m \
+  Track: LLA: 11:08:37.17n 66:39:34.75w 7620 m Flags: L3RBE \
+  Truth: LLA: 11:08:37.17n 66:39:34.75w 7620 m  Difference: 0 m  \
+  Track: Range: 77620 m Bearing: 3.70118 deg Elevation: 5.28106 deg \
+  Truth: Range: 77620 m Bearing: 3.70118 deg Elevation: 5.28106 deg \
+ Source_TrackId: sam_bn_1_acq.4 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:19:11.2 Update_Count: 0 Quality: 0.6
+00:19:42.9 SENSOR_TRACK_DROPPED sam_bn_2_acq blue_strike_2 Sensor: acq_radar TrackId: sam_bn_2_acq.3
+00:20:32.9 SENSOR_TRACK_INITIATED sam_bn_2_acq blue_strike_2 Sensor: acq_radar TrackId: sam_bn_2_acq.4 \
+  Start_Time: 00:20:32.9 Update_Time: 00:20:32.9 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 11:00:09.37n 66:42:41.94w 7620 m Flags: 3RBE \
+  Truth: LLA: 11:00:09.37n 66:42:41.94w 7620 m  Difference: 1.81899e-12 m  \
+  Track: Range: 78179.2 m Bearing: 13.0448 deg Elevation: 5.23823 deg \
+  Truth: Range: 78179.2 m Bearing: 13.0448 deg Elevation: 5.23823 deg
+00:20:44.5 SENSOR_TRACK_INITIATED sam_bn_2_acq blue_strike_1 Sensor: acq_radar TrackId: sam_bn_2_acq.5 \
+  Start_Time: 00:20:44.5 Update_Time: 00:20:44.5 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:56:53.68n 66:42:05.85w 7620 m Flags: 3RBE \
+  Truth: LLA: 10:56:53.68n 66:42:05.85w 7620 m  Difference: 3.74994e-12 m  \
+  Track: Range: 72636.2 m Bearing: 14.9718 deg Elevation: 5.69151 deg \
+  Truth: Range: 72636.2 m Bearing: 14.9718 deg Elevation: 5.69151 deg
+00:20:44.5 LOCAL_TRACK_INITIATED sam_bn_2 blue_strike_1 TrackId: sam_bn_2.4 \
+  Start_Time: 00:20:44.5 Update_Time: 00:20:44.5 Update_Count: 0 Quality: 0.6 Domain: air Type: PC \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:56:53.68n 66:42:05.85w 7620 m Flags: L3RBE \
+  Truth: LLA: 10:56:53.68n 66:42:05.85w 7620 m  Difference: 0 m  \
+  Track: Range: 72636.2 m Bearing: 14.9718 deg Elevation: 5.69151 deg \
+  Truth: Range: 72636.2 m Bearing: 14.9718 deg Elevation: 5.69151 deg \
+ Source_TrackId: sam_bn_2_acq.5 Sensor: acq_radar Type: ACQ_RADAR Mode: default Update_Time: 00:20:44.5 Update_Count: 0 Quality: 0.6
+00:20:48.3 TASK_ASSIGNED sam_bn_1 blue_strike_1 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.4 \
+  Start_Time: 00:12:27.7 Update_Time: 00:20:47.7 Update_Count: 20 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:56:51.87n 66:42:13.08w 0 m Flags: RB \
+  Truth: LLA: 10:56:25.10n 66:42:11.99w 7620 m  Difference: 772.142 m  \
+  Track: Range: 44181.6 m Bearing: 354.752 deg \
+  Truth: Range: 44047.9 m Bearing: 354.697 deg \
+ Assignee->Target_Range: 55264.6 m True_Bearing: 0.243095 deg
+00:21:04.7 TASK_ASSIGNED sam_bn_1 blue_strike_2 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.5 \
+  Start_Time: 00:15:44.4 Update_Time: 00:21:04.4 Update_Count: 16 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:56:34.25n 66:43:37.83w 0 m Flags: RB \
+  Truth: LLA: 10:56:09.50n 66:43:34.98w 7620 m  Difference: 714.562 m  \
+  Track: Range: 43955.9 m Bearing: 351.345 deg \
+  Truth: Range: 43881.9 m Bearing: 351.307 deg \
+ Assignee->Target_Range: 54777 m True_Bearing: 357.566 deg
+00:22:08.4 TASK_ASSIGNED sam_bn_2 blue_strike_1 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.4 \
+  Start_Time: 00:12:27.7 Update_Time: 00:22:07.7 Update_Count: 24 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:47:00.90n 66:44:31.44w 0 m Flags: RB \
+  Truth: LLA: 10:46:21.48n 66:44:21.46w 7620 m  Difference: 1217.76 m  \
+  Track: Range: 27122.3 m Bearing: 342.299 deg \
+  Truth: Range: 26988.1 m Bearing: 342.123 deg \
+ Assignee->Target_Range: 53171.7 m True_Bearing: 16.0011 deg
+00:22:24.8 TASK_ASSIGNED sam_bn_2 blue_strike_2 red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.5 \
+  Start_Time: 00:15:44.4 Update_Time: 00:22:24.4 Update_Count: 20 Quality: 0.5 Domain: air Type: P \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:46:42.31n 66:46:01.76w 0 m Flags: RB \
+  Truth: LLA: 10:46:06.66n 66:45:48.16w 7620 m  Difference: 1139.22 m  \
+  Track: Range: 27554.7 m Bearing: 336.493 deg \
+  Truth: Range: 27477.2 m Bearing: 336.366 deg \
+ Assignee->Target_Range: 51999.5 m True_Bearing: 13.315 deg
+00:24:11.4 TASK_CANCELED sam_bn_2 f16a_falcon red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.1 Time_Assigned: 00:00:40.0 Time_Updated: 00:00:40.0
+00:24:21.5 TASK_ASSIGNED sam_bn_2 f16a_falcon red_iads_cmdr Task_Type: ENGAGE Resource: <none> \
+ TrackId: red_iads_cmdr.1 \
+  Start_Time: 00:00:40.0 Update_Time: 00:24:21.0 Update_Count: 70 Quality: 0.5 Domain: land Type: P \
+  Target_Truth: Name: f16a_falcon Type: TIER_A_AIRCRAFT Side: blue \
+  Originator: LLA: 10:33:00.00n 66:40:00.00w 6 m \
+  Track: LLA: 10:08:27.90n 67:12:45.82w 0 m Flags: RB \
+  Truth: LLA: 10:08:33.40n 67:12:38.50w 6096 m  Difference: 213.243 m  \
+  Track: Range: 74986.5 m Bearing: 232.949 deg \
+  Truth: Range: 74986.5 m Bearing: 232.949 deg \
+ Assignee->Target_Range: 42116.5 m True_Bearing: 242.378 deg
+00:25:54.5 SENSOR_TRACK_DROPPED sam_bn_2_acq blue_strike_1 Sensor: acq_radar TrackId: sam_bn_2_acq.5
+00:26:02.9 SENSOR_TRACK_DROPPED sam_bn_2_acq blue_strike_2 Sensor: acq_radar TrackId: sam_bn_2_acq.4
+00:26:34.5 SENSOR_TRACK_INITIATED sam_bn_2_acq blue_strike_1 Sensor: acq_radar TrackId: sam_bn_2_acq.6 \
+  Start_Time: 00:26:34.5 Update_Time: 00:26:34.5 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_1 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:21:34.13n 66:54:25.90w 7620 m Flags: 3RBE \
+  Truth: LLA: 10:21:34.13n 66:54:25.90w 7620 m  Difference: 1.01685e-12 m  \
+  Track: Range: 9693.06 m Bearing: 320.32 deg Elevation: 51.7504 deg \
+  Truth: Range: 9693.06 m Bearing: 320.32 deg Elevation: 51.7504 deg
+00:26:52.9 SENSOR_TRACK_INITIATED sam_bn_2_acq blue_strike_2 Sensor: acq_radar TrackId: sam_bn_2_acq.7 \
+  Start_Time: 00:26:52.9 Update_Time: 00:26:52.9 Update_Count: 0 Quality: 0.6 Domain: air Type: M \
+  Target_Truth: Name: blue_strike_2 Type: AR_BLUE_STRIKE Side: blue \
+  Originator: LLA: 10:19:04.00n 66:52:20.10w 5 m \
+  Track: LLA: 10:18:02.89n 66:56:05.26w 7620 m Flags: 3RBE \
+  Truth: LLA: 10:18:02.89n 66:56:05.26w 7620 m  Difference: 2.27374e-13 m  \
+  Track: Range: 10416.5 m Bearing: 254.679 deg Elevation: 46.9425 deg \
+  Truth: Range: 10416.5 m Bearing: 254.679 deg Elevation: 46.9425 deg

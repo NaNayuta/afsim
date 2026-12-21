@@ -1,0 +1,103 @@
+mission:
+    WSF Version: 2.9.0 02-25-2022
+    Built: Feb 25 2022 08:12:40
+Plugin API version info:
+    Version: 2.9
+    Compiler: win_1916_64bit_release-hwe
+Plugins Loaded:
+    wsf_alternate_locations.dll, wsf_coverage.dll, wsf_iads_c2.dll, wsf_prompt.dll, wsf_scenario_analyzer.dll, wsf_scenario_analyzer_iads_c2.dll, wsf_air_combat.dll, wsf_annotation.dll, wsf_argo8.dll, wsf_brawler.dll, wsf_fires.dll, wsf_multiresolution.dll, wsf_oms_uci.dll, wsf_p6dof.dll, wsf_six_dof.dll, wsf_sosm.dll
+Extensions Included: 
+    sensor_plot_lib, wsf_cyber, wsf_grammar_check, wsf_l16, wsf_mil, wsf_mil_parser, wsf_mtt, wsf_nx, wsf_parser, wsf_ripr, wsf_space, wsf_weapon_server, wsf_simdis
+
+Loading simulation input.
+***** WARNING: 'allow_incidental_damage' has been deprecated.
+    Use 'incidental_damage_allowed true'.
+    Location: 'weapons\agm\blue_gps_bomb_2.txt', line 68, near column 26
+***** WARNING: 'allow_incidental_damage' has been deprecated.
+    Use 'incidental_damage_allowed true'.
+    Location: 'weapons\agm\blue_gps_bomb_1.txt', line 70, near column 26
+Loading simulation input complete.
+    Elapsed Wall Clock Time: 0.0374511
+    Elapsed Processor Time : 0.015625
+Initializing simulation.
+Initializing simulation complete.
+    Elapsed Wall Clock Time: 0.0278036
+    Elapsed Processor Time : 0
+Starting simulation.
+***** WARNING: Sensor does not report anything.
+    Platform: mh47_extortion_1
+    Sensor: hvt_marker
+    Mode: default
+***** WARNING: Sensor does not report anything.
+    Platform: mh47_extortion_1
+    Sensor: return_marker
+    Mode: default
+mh47_extortion_1 MILESTONE hvt_marker ON t=120
+mh47_extortion_1 MILESTONE return_marker ON t=420
+T = 1000.000
+blue_strike_1 STRIKE fired blue_glide_bomb_1 at red_ew_radar t=1389
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_glide_bomb_1_1
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+blue_strike_2 STRIKE fired blue_glide_bomb_1 at buk_bn_2_acq t=1417
+blue_strike_2 STRIKE fired blue_gps_bomb_2 at buk_bn_2 t=1417
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_gps_bomb_2_1
+    Platform Type: BLUE_GPS_BOMB_2
+    Using default.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_glide_bomb_1_1
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+blue_strike_1 STRIKE fired blue_glide_bomb_1 at sam_bn_1_acq t=1440
+blue_strike_1 STRIKE fired blue_gps_bomb_2 at sam_bn_1 t=1440
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER2026-12-18 18:17:59 complete 1800.001 0.153 0.156
+nature.
+    Platform: blue_strike_1_blue_glide_bomb_1_2
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_gps_bomb_2_1
+    Platform Type: BLUE_GPS_BOMB_2
+    Using default.
+blue_strike_1 STRIKE fired blue_glide_bomb_1 at buk_bn_1_acq t=1482
+blue_strike_1 STRIKE fired blue_gps_bomb_1 at buk_bn_1 t=1482
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_gps_bomb_1_1
+    Platform Type: BLUE_GPS_BOMB_1
+    Using default.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_glide_bomb_1_3
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+blue_strike_2 STRIKE fired blue_glide_bomb_1 at sam_bn_2_acq t=1537
+blue_strike_2 STRIKE fired blue_gps_bomb_1 at sam_bn_2 t=1537
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_gps_bomb_1_1
+    Platform Type: BLUE_GPS_BOMB_1
+    Using default.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_glide_bomb_1_2
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+Simulation complete
+    Elapsed Wall Clock Time: 0.152684
+    Elapsed Processor Time : 0.15625

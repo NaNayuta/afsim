@@ -1,0 +1,20 @@
+# ****************************************************************************
+# CUI//REL TO USA ONLY
+#
+# The Advanced Framework for Simulation, Integration, and Modeling (AFSIM)
+#
+# The use, dissemination or disclosure of data in this file is subject to
+# limitation or restriction. See accompanying README and LICENSE for details.
+# ****************************************************************************
+# 已退役（2026-12-14）：计分不再在仿真进程内写文件。
+#
+# 原因：原实现用 execute at_interval_of 10 sec 周期调用 WriteScore()，
+# 该周期事件进入仿真事件队列，会扰动随机数抽取顺序，使 2x2 对比实验中
+# 战损差混入随机噪声。本机 mission.exe 退出段错误又使 SIMULATION_COMPLETE
+# 不稳定，不能靠结束事件兜底。
+#
+# 现行做法：仿真只按 ar_min.txt 既有的 event_output 产出 ar_min.evt；
+# 仿真结束后由 post_score.py 从事件日志离线计算 ar_min_score.csv。
+# 仿真进程内不新增事件、不做文件 I/O。
+#
+# 历史版本见 git/备份或本目录早期记录；不再被任何场景 include。

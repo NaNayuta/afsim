@@ -1,0 +1,1255 @@
+88.58570 WEAPON_FIRED CIVILIAN_1 blue_2 CIVILIAN_1_mrm_1 Engagement: 1 Start_Time: 88.58570 \
+ Launch: LLA: 00:15:41.25n 00:17:31.27e 4571.9999 m Heading: 183.928 deg Pitch: 1.163 deg Roll: 0.529 deg \
+  Speed: 308.667 m/s * [ -0.998 -0.068 -0.000 ] Acceleration: 0.091 m/s2 * [ 0.068 -0.998 0.000 ] \
+ Target: LLA: 00:17:45.54s 00:14:59.52e 4572.0001 m Heading: 0.000 deg Pitch: 1.914 deg Roll: 0.000 deg \
+  Speed: 252.800 m/s * [ 1.000 -0.000 0.000 ] Acceleration: 0.000 m/s2 * [ -0.001 -0.002 1.000 ] \
+ Truth: Slant_Range: 61861.5 m Ground_Range: 61860.8 m Down_Range: 61859.1 m Cross_Range: 459.091 m Relative_Alt: -301.789 m \
+ Target_Track: CIVILIAN_1.5 \
+  Start_Time: 0.00000 Update_Time: 88.58570 Update_Count: 45 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:15:45.10n 00:17:31.53e 4571.9998 m \
+  Track: LLA: 00:17:44.58s 00:14:59.52e 4572.0001 m Flags: L3 \
+  Truth: LLA: 00:17:44.60s 00:14:59.52e 4572.0001 m  Difference: 0.47424 m  \
+  Track: Vel: 252.8 m/s Hdg: 360 deg  Truth: Vel: 252.8 m/s Hdg: 0 deg \
+  Track: Range: 61950.6 m Bearing: 184.355 deg Elevation: -0.279919 deg \
+  Truth: Range: 61951.1 m Bearing: 184.355 deg Elevation: -0.279921 deg
+89.32330 WEAPON_FIRED RADAR_GENERIC_2 MH47G_EXTORTION_1 RADAR_GENERIC_2_mrm_1 Engagement: 2 Start_Time: 89.32330 \
+ Launch: LLA: 00:15:42.54n 00:08:01.84e 4571.9975 m Heading: 177.034 deg Pitch: 2.330 deg Roll: -0.410 deg \
+  Speed: 308.667 m/s * [ -0.999 0.051 -0.000 ] Acceleration: 0.070 m/s2 * [ 0.051 0.999 -0.001 ] \
+ Target: LLA: 00:17:49.51s 00:10:00.00e 4572.0001 m Heading: 0.000 deg Pitch: 1.914 deg Roll: 0.000 deg \
+  Speed: 252.800 m/s * [ 1.000 -0.000 0.000 ] Acceleration: 0.000 m/s2 * [ -0.001 -0.004 1.000 ] \
+ Truth: Slant_Range: 61952.7 m Ground_Range: 61952 m Down_Range: 61950.3 m Cross_Range: -451.49 m Relative_Alt: -302.682 m \
+ Target_Track: RADAR_GENERIC_2.4 \
+  Start_Time: 0.00000 Update_Time: 89.32330 Update_Count: 45 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: MH47G_EXTORTION_1 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:15:59.74n 00:08:00.96e 4571.9969 m \
+  Track: LLA: 00:17:48.88s 00:10:00.00e 4572.0002 m Flags: L3 \
+  Truth: LLA: 00:17:48.95s 00:10:00.00e 4572.0001 m  Difference: 2.11891 m  \
+  Track: Vel: 252.8 m/s Hdg: 360 deg  Truth: Vel: 252.8 m/s Hdg: 0 deg \
+  Track: Range: 62462.7 m Bearing: 176.619 deg Elevation: -0.282235 deg \
+  Truth: Range: 62464.8 m Bearing: 176.619 deg Elevation: -0.282244 deg
+98.04259 WEAPON_FIRED RADAR_GENERIC_1 MH47G_EXTORTION_1 RADAR_GENERIC_1_mrm_1 Engagement: 3 Start_Time: 98.04259 \
+ Launch: LLA: 00:14:07.17n 00:06:16.05e 4572.0024 m Heading: 175.217 deg Pitch: 2.328 deg Roll: -0.502 deg \
+  Speed: 308.667 m/s * [ -0.997 0.083 -0.000 ] Acceleration: 0.086 m/s2 * [ 0.083 0.997 0.001 ] \
+ Target: LLA: 00:16:37.94s 00:10:00.00e 4572.0001 m Heading: 0.000 deg Pitch: 1.913 deg Roll: 0.000 deg \
+  Speed: 252.800 m/s * [ 1.000 -0.000 0.000 ] Acceleration: 0.000 m/s2 * [ -0.012 -0.064 -0.998 ] \
+ Truth: Slant_Range: 57135 m Ground_Range: 57134.4 m Down_Range: 57093 m Cross_Range: -2176.66 m Relative_Alt: -257.422 m \
+ Target_Track: RADAR_GENERIC_1.4 \
+  Start_Time: 0.00000 Update_Time: 98.04259 Update_Count: 49 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: MH47G_EXTORTION_1 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:14:25.52n 00:06:14.53e 4572.002 m \
+  Track: LLA: 00:16:37.51s 00:10:00.00e 4572.0002 m Flags: L3 \
+  Truth: LLA: 00:16:37.59s 00:10:00.00e 4572.0001 m  Difference: 2.2656 m  \
+  Track: Vel: 252.8 m/s Hdg: 360 deg  Truth: Vel: 252.8 m/s Hdg: 0 deg \
+  Track: Range: 57687.7 m Bearing: 173.053 deg Elevation: -0.260644 deg \
+  Truth: Range: 57690 m Bearing: 173.054 deg Elevation: -0.260654 deg
+98.06586 WEAPON_FIRED HVT_KINGMAKER blue_2 HVT_KINGMAKER_mrm_1 Engagement: 4 Start_Time: 98.06586 \
+ Launch: LLA: 00:14:19.45n 00:15:33.72e 4572.0456 m Heading: 180.936 deg Pitch: 1.210 deg Roll: 0.276 deg \
+  Speed: 308.675 m/s * [ -1.000 -0.016 -0.000 ] Acceleration: 0.213 m/s2 * [ -0.026 -0.227 -0.974 ] \
+ Target: LLA: 00:16:27.56s 00:15:00.23e 4583.6489 m Heading: 23.775 deg Pitch: 4.252 deg Roll: 85.693 deg \
+  Speed: 251.504 m/s * [ 0.979 0.196 -0.056 ] Acceleration: 65.141 m/s2 * [ -0.305 0.950 0.067 ] \
+ Truth: Slant_Range: 56781.3 m Ground_Range: 56780.8 m Down_Range: 56780.7 m Cross_Range: 108.568 m Relative_Alt: -242.664 m \
+ Target_Track: HVT_KINGMAKER.5 \
+  Start_Time: 0.00000 Update_Time: 98.06586 Update_Count: 50 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:14:24.11n 00:15:33.80e 4572.0084 m \
+  Track: LLA: 00:16:26.96s 00:15:00.13e 4584.4136 m Flags: L3 \
+  Truth: LLA: 00:16:27.03s 00:15:00.34e 4584.57 m  Difference: 6.8106 m  \
+  Track: Vel: 253.983 m/s Hdg: 5.77038 deg  Truth: Vel: 250.995 m/s Hdg: 24.8532 deg \
+  Track: Range: 56906.3 m Bearing: 181.049 deg Elevation: -0.244646 deg \
+  Truth: Range: 56908.3 m Bearing: 181.042 deg Elevation: -0.244498 deg
+103.09153 WEAPON_FIRED SAM_S300VM_2 blue_5 SAM_S300VM_2_mrm_1 Engagement: 5 Start_Time: 103.09153 \
+ Launch: LLA: 00:13:24.87n 00:01:33.68e 4572.0027 m Heading: 184.386 deg Pitch: 2.328 deg Roll: 0.589 deg \
+  Speed: 308.667 m/s * [ -0.997 -0.076 0.000 ] Acceleration: 0.101 m/s2 * [ 0.076 -0.997 0.001 ] \
+ Target: LLA: 00:20:05.12s 00:01:17.13w 4572.0003 m Heading: 0.000 deg Pitch: 1.913 deg Roll: -0.000 deg \
+  Speed: 252.800 m/s * [ 1.000 0.000 0.000 ] Acceleration: 0.000 m/s2 * [ -0.001 0.038 0.999 ] \
+ Truth: Slant_Range: 62007 m Ground_Range: 62006.3 m Down_Range: 62003.9 m Cross_Range: 545.728 m Relative_Alt: -303.21 m \
+ Target_Track: SAM_S300VM_2.6 \
+  Start_Time: 0.00000 Update_Time: 103.09153 Update_Count: 51 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_5 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:13:41.73n 00:01:34.96e 4572.0026 m \
+  Track: LLA: 00:20:04.76s 00:01:17.13w 4572.0004 m Flags: L3 \
+  Truth: LLA: 00:20:04.82s 00:01:17.13w 4572.0003 m  Difference: 2.07981 m  \
+  Track: Vel: 252.8 m/s Hdg: 3.41886e-10 deg  Truth: Vel: 252.8 m/s Hdg: 0 deg \
+  Track: Range: 62515.4 m Bearing: 184.887 deg Elevation: -0.282471 deg \
+  Truth: Range: 62517.5 m Bearing: 184.886 deg Elevation: -0.28248 deg
+171.43072 WEAPON_FIRED red_16 blue_4 red_16_mrm_1 Engagement: 6 Start_Time: 171.43072 \
+ Launch: LLA: 00:08:17.78n 00:21:42.59e 4572.0048 m Heading: 157.164 deg Pitch: 1.157 deg Roll: -8.652 deg \
+  Speed: 308.667 m/s * [ -0.923 0.385 -0.000 ] Acceleration: 1.492 m/s2 * [ 0.385 0.923 -0.001 ] \
+ Target: LLA: 00:21:36.07s 00:34:55.07e 4533.3958 m Heading: 328.030 deg Pitch: 6.190 deg Roll: -113.542 deg \
+  Speed: 311.407 m/s * [ 0.842 -0.529 -0.107 ] Acceleration: 9.295 m/s2 * [ 0.113 0.109 0.988 ] \
+ Truth: Slant_Range: 60345 m Ground_Range: 60344.1 m Down_Range: 60332.2 m Cross_Range: -1201.28 m Relative_Alt: -325.477 m \
+ Target_Track: red_16.10 \
+  Start_Time: 0.20000 Update_Time: 171.43072 Update_Count: 87 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_4 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:08:18.06n 00:21:42.47e 4572.0047 m \
+  Track: LLA: 00:21:36.01s 00:34:55.03e 4533.6494 m Flags: L3 \
+  Truth: LLA: 00:21:36.01s 00:34:55.03e 4533.6451 m  Difference: 0.0398906 m  \
+  Track: Vel: 311.422 m/s Hdg: 327.864 deg  Truth: Vel: 311.403 m/s Hdg: 328.032 deg \
+  Track: Range: 60352.1 m Bearing: 156.024 deg Elevation: -0.308819 deg \
+  Truth: Range: 60352.1 m Bearing: 156.024 deg Elevation: -0.308823 deg
+171.80153 WEAPON_FIRED red_8 blue_4 red_8_mrm_1 Engagement: 7 Start_Time: 171.80153 \
+ Launch: LLA: 00:01:54.41n 00:25:58.13e 4572.0111 m Heading: 159.885 deg Pitch: 1.156 deg Roll: -8.156 deg \
+  Speed: 308.667 m/s * [ -0.940 0.341 -0.000 ] Acceleration: 1.406 m/s2 * [ 0.341 0.940 0.000 ] \
+ Target: LLA: 00:21:32.91s 00:34:53.08e 4544.994 m Heading: 327.276 deg Pitch: 3.964 deg Roll: -158.429 deg \
+  Speed: 311.215 m/s * [ 0.842 -0.531 -0.091 ] Acceleration: 21.215 m/s2 * [ -0.053 -0.209 0.976 ] \
+ Truth: Slant_Range: 46315.8 m Ground_Range: 46315.4 m Down_Range: 46310.6 m Cross_Range: -667.289 m Relative_Alt: -196.048 m \
+ Target_Track: red_8.10 \
+  Start_Time: 0.20000 Update_Time: 171.80153 Update_Count: 86 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_4 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:02:03.82n 00:25:54.74e 4572.0077 m \
+  Track: LLA: 00:21:32.81s 00:34:53.07e 4549.2395 m Flags: L3 \
+  Truth: LLA: 00:21:32.86s 00:34:53.05e 4545.1404 m  Difference: 4.46521 m  \
+  Track: Vel: 311.944 m/s Hdg: 327.961 deg  Truth: Vel: 311.213 m/s Hdg: 327.274 deg \
+  Track: Range: 46620.9 m Bearing: 159.065 deg Elevation: -0.238463 deg \
+  Truth: Range: 46622.1 m Bearing: 159.067 deg Elevation: -0.243505 deg
+198.72330 WEAPON_MISSED RADAR_GENERIC_2 MH47G_EXTORTION_1 RADAR_GENERIC_2_mrm_1 Engagement: 2 Start_Time: 89.32330 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.576376 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:19:25.99s 00:10:44.37e 3977.843 m Heading: 183.988 deg Pitch: -6.536 deg Roll: 0.000 deg \
+  Speed: 270.387 m/s * [ -0.991 -0.069 0.114 ] Acceleration: 1.349 m/s2 * [ 0.994 0.069 -0.088 ] \
+ Target: LLA: 00:19:25.99s 00:10:44.37e 3977.8441 m Heading: 348.069 deg Pitch: 4.995 deg Roll: 62.231 deg \
+  Speed: 112.263 m/s * [ 0.885 -0.462 0.058 ] Acceleration: 18.531 m/s2 * [ 0.498 0.867 -0.000 ] \
+ Miss_Distance: 0.0743975 m \
+ Weapon_Loc_ECS: [ 0.00870823 -0.0327171 0.0662477 ] m \
+ Weapon_Vel_ECS: 369.619 m/s * [ -0.99284 -0.0733142 0.0943016 ]
+198.72330 PLATFORM_BROKEN RADAR_GENERIC_2_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:19:25.99s 00:10:44.37e 3977.843 m Heading: 183.988 deg Pitch: -6.536 deg Roll: 0.000 deg \
+ Speed: 270.387 m/s * [ -0.991 -0.069 0.114 ] Acceleration: 1.349 m/s2 * [ 0.994 0.069 -0.088 ]
+199.84259 WEAPON_HIT RADAR_GENERIC_1 MH47G_EXTORTION_1 RADAR_GENERIC_1_mrm_1 Engagement: 3 Start_Time: 98.04259 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.415918 INTENDED_TARGET Damage_Factor: 1 Result: KILLED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:19:22.36s 00:10:42.88e 3970.9867 m Heading: 173.763 deg Pitch: -6.401 deg Roll: -0.000 deg \
+  Speed: 283.591 m/s * [ -0.988 0.108 0.111 ] Acceleration: 4.022 m/s2 * [ 0.406 -0.749 0.523 ] \
+ Target: LLA: 00:19:22.36s 00:10:42.88e 3970.9929 m Heading: 359.286 deg Pitch: 5.859 deg Roll: 61.247 deg \
+  Speed: 112.182 m/s * [ 0.956 -0.288 0.054 ] Acceleration: 19.012 m/s2 * [ 0.271 0.962 -0.043 ] \
+ Miss_Distance: 0.00768033 m \
+ Weapon_Loc_ECS: [ 0.000442128 0.00761069 -0.000932374 ] m \
+ Weapon_Vel_ECS: 393.336 m/s * [ -0.988398 0.0394505 -0.146672 ]
+199.84259 PLATFORM_BROKEN RADAR_GENERIC_1_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:19:22.36s 00:10:42.88e 3970.9867 m Heading: 173.763 deg Pitch: -6.401 deg Roll: -0.000 deg \
+ Speed: 283.591 m/s * [ -0.988 0.108 0.111 ] Acceleration: 4.022 m/s2 * [ 0.406 -0.749 0.523 ]
+199.84259 PLATFORM_BROKEN MH47G_EXTORTION_1 Type: COMBINED_PLATFORM Side: blue Ps: 0 \
+ LLA: 00:19:22.36s 00:10:42.88e 3970.9929 m Heading: 359.286 deg Pitch: 5.859 deg Roll: 61.247 deg \
+ Speed: 112.182 m/s * [ 0.956 -0.288 0.054 ] Acceleration: 19.012 m/s2 * [ 0.271 0.962 -0.043 ]
+208.58570 WEAPON_MISSED CIVILIAN_1 blue_2 CIVILIAN_1_mrm_1 Engagement: 1 Start_Time: 88.58570 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Maximum_time-of-flight_exceeded \
+ Weapon: LLA: 00:20:30.03s 00:17:00.63e 4288.6907 m Heading: 218.557 deg Pitch: -2.022 deg Roll: 0.000 deg \
+  Speed: 243.038 m/s * [ -0.782 -0.623 0.035 ] Acceleration: 24.706 m/s2 * [ -0.525 0.850 0.032 ] \
+ Target: LLA: 00:22:17.71s 00:16:44.58e 4128.6515 m Heading: 283.403 deg Pitch: 2.534 deg Roll: 12.877 deg \
+  Speed: 213.047 m/s * [ 0.224 -0.975 -0.009 ] Acceleration: 7.993 m/s2 * [ 0.437 -0.874 0.213 ] \
+ Miss_Distance: 3350.5 m \
+ Weapon_Loc_ECS: [ 290.913 3218.13 -885.921 ] m \
+ Weapon_Vel_ECS: 244.454 m/s * [ -0.450589 -0.864898 0.22118 ]
+208.58570 PLATFORM_BROKEN CIVILIAN_1_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:20:30.03s 00:17:00.63e 4288.6907 m Heading: 218.557 deg Pitch: -2.022 deg Roll: 0.000 deg \
+ Speed: 243.038 m/s * [ -0.782 -0.623 0.035 ] Acceleration: 24.706 m/s2 * [ -0.525 0.850 0.032 ]
+212.71221 WEAPON_FIRED red_12 blue_2 red_12_mrm_1 Engagement: 8 Start_Time: 212.71221 \
+ Launch: LLA: 00:02:39.64n 00:10:08.43e 4572.0035 m Heading: 164.459 deg Pitch: 1.996 deg Roll: 1.267 deg \
+  Speed: 306.753 m/s * [ -0.963 0.269 0.009 ] Acceleration: 0.736 m/s2 * [ 0.340 -0.418 -0.842 ] \
+ Target: LLA: 00:22:02.87s 00:16:22.55e 4204.4949 m Heading: 354.179 deg Pitch: 16.639 deg Roll: 71.453 deg \
+  Speed: 186.470 m/s * [ 0.900 -0.400 -0.172 ] Acceleration: 57.879 m/s2 * [ 0.033 0.987 -0.155 ] \
+ Truth: Slant_Range: 47016 m Ground_Range: 47012.8 m Down_Range: 47001 m Cross_Range: 1055.66 m Relative_Alt: -541.757 m \
+ Target_Track: red_12.5 \
+  Start_Time: 0.00000 Update_Time: 212.71221 Update_Count: 107 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:02:42.63n 00:10:07.59e 4572.8505 m \
+  Track: LLA: 00:22:02.87s 00:16:22.45e 4204.1265 m Flags: L3 \
+  Truth: LLA: 00:22:02.86s 00:16:22.54e 4204.5605 m  Difference: 2.69777 m  \
+  Track: Vel: 191.995 m/s Hdg: 330.918 deg  Truth: Vel: 186.43 m/s Hdg: 354.245 deg \
+  Track: Range: 47110.6 m Bearing: 165.746 deg Elevation: -0.66123 deg \
+  Truth: Range: 47110.9 m Bearing: 165.743 deg Elevation: -0.6607 deg
+213.25856 WEAPON_FIRED SAM_S300VM_1 blue_5 SAM_S300VM_1_mrm_1 Engagement: 9 Start_Time: 213.25856 \
+ Launch: LLA: 00:03:53.95s 00:01:44.47w 4571.9928 m Heading: 183.033 deg Pitch: 3.564 deg Roll: 4.334 deg \
+  Speed: 253.604 m/s * [ -0.999 -0.048 0.000 ] Acceleration: 0.985 m/s2 * [ 0.693 -0.721 -0.000 ] \
+ Target: LLA: 00:23:22.03s 00:03:11.19w 3865.004 m Heading: 11.340 deg Pitch: 9.410 deg Roll: 37.356 deg \
+  Speed: 114.651 m/s * [ 0.998 0.067 0.009 ] Acceleration: 10.683 m/s2 * [ 0.371 0.897 -0.242 ] \
+ Truth: Slant_Range: 36008.7 m Ground_Range: 35999.6 m Down_Range: 35991.1 m Cross_Range: 779.773 m Relative_Alt: -809.203 m \
+ Target_Track: SAM_S300VM_1.6 \
+  Start_Time: 0.00000 Update_Time: 213.25856 Update_Count: 107 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_5 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:03:49.28s 00:01:44.25w 4571.9942 m \
+  Track: LLA: 00:23:21.93s 00:03:11.25w 3864.5817 m Flags: L3 \
+  Truth: LLA: 00:23:21.92s 00:03:11.18w 3864.9757 m  Difference: 2.12693 m  \
+  Track: Vel: 112.622 m/s Hdg: 0.597212 deg  Truth: Vel: 114.79 m/s Hdg: 11.2515 deg \
+  Track: Range: 36149.4 m Bearing: 184.271 deg Elevation: -1.28461 deg \
+  Truth: Range: 36149 m Bearing: 184.268 deg Elevation: -1.284 deg
+213.56274 WEAPON_FIRED red_10 blue_5 red_10_mrm_1 Engagement: 10 Start_Time: 213.56274 \
+ Launch: LLA: 00:00:51.55n 00:02:38.05w 4571.9872 m Heading: 180.168 deg Pitch: 2.664 deg Roll: 3.979 deg \
+  Speed: 289.857 m/s * [ -1.000 0.000 -0.000 ] Acceleration: 1.073 m/s2 * [ 0.772 -0.635 0.000 ] \
+ Target: LLA: 00:23:20.82s 00:03:11.10w 3864.8265 m Heading: 10.191 deg Pitch: 9.672 deg Roll: 27.564 deg \
+  Speed: 116.252 m/s * [ 0.996 0.090 0.001 ] Acceleration: 8.678 m/s2 * [ 0.529 0.790 -0.311 ] \
+ Truth: Slant_Range: 44656.5 m Ground_Range: 44648.2 m Down_Range: 44639.3 m Cross_Range: 891.329 m Relative_Alt: -864.392 m \
+ Target_Track: red_10.6 \
+  Start_Time: 0.00000 Update_Time: 213.56274 Update_Count: 107 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_5 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:01:00.18n 00:02:38.06w 4571.984 m \
+  Track: LLA: 00:23:20.82s 00:03:11.26w 3863.7813 m Flags: L3 \
+  Truth: LLA: 00:23:20.79s 00:03:11.09w 3864.8258 m  Difference: 5.31779 m  \
+  Track: Vel: 112.504 m/s Hdg: 0.268746 deg  Truth: Vel: 116.289 m/s Hdg: 10.1873 deg \
+  Track: Range: 44921.8 m Bearing: 181.311 deg Elevation: -1.10628 deg \
+  Truth: Range: 44920.8 m Bearing: 181.304 deg Elevation: -1.10497 deg
+214.35726 WEAPON_FIRED blue_5 SAM_S300VM_1 blue_5_mrm_1 Engagement: 11 Start_Time: 214.35726 \
+ Launch: LLA: 00:23:17.76s 00:03:10.77w 3865.5918 m Heading: 7.883 deg Pitch: 9.681 deg Roll: 7.954 deg \
+  Speed: 120.729 m/s * [ 0.993 0.116 -0.016 ] Acceleration: 6.473 m/s2 * [ 0.860 0.359 -0.362 ] \
+ Target: LLA: 00:04:02.62s 00:01:44.91w 4571.9909 m Heading: 183.171 deg Pitch: 3.436 deg Roll: 3.859 deg \
+  Speed: 252.920 m/s * [ -0.999 -0.051 0.000 ] Acceleration: 0.977 m/s2 * [ 0.674 -0.614 0.410 ] \
+ Truth: Slant_Range: 35609.9 m Ground_Range: 35604.8 m Down_Range: 35534.4 m Cross_Range: -2237.94 m Relative_Alt: 606.426 m \
+ Target_Track: blue_5.3 \
+  Start_Time: 0.00000 Update_Time: 214.35726 Update_Count: 107 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: SAM_S300VM_1 Type: RED_COMBINED_PLATFORM Side: red \
+  Originator: LLA: 00:23:18.99s 00:03:10.91w 3865.0904 m \
+  Track: LLA: 00:04:02.96s 00:01:44.92w 4571.9912 m Flags: L3 \
+  Truth: LLA: 00:04:02.95s 00:01:44.92w 4571.99 m  Difference: 0.42871 m  \
+  Track: Vel: 253.1 m/s Hdg: 182.893 deg  Truth: Vel: 252.895 m/s Hdg: 183.131 deg \
+  Track: Range: 35637.5 m Bearing: 4.28256 deg Elevation: 0.975579 deg \
+  Truth: Range: 35637.9 m Bearing: 4.28244 deg Elevation: 0.975561 deg
+217.20177 WEAPON_FIRED red_11 blue_5 red_11_mrm_1 Engagement: 12 Start_Time: 217.20177 \
+ Launch: LLA: 00:00:58.02n 00:04:23.15e 4582.3222 m Heading: 196.762 deg Pitch: 3.734 deg Roll: -0.393 deg \
+  Speed: 300.072 m/s * [ -0.957 -0.289 0.014 ] Acceleration: 8.347 m/s2 * [ 0.092 0.045 -0.995 ] \
+ Target: LLA: 00:23:06.09s 00:03:09.07w 3882.9291 m Heading: 17.761 deg Pitch: 9.795 deg Roll: 40.498 deg \
+  Speed: 134.931 m/s * [ 0.971 0.226 -0.075 ] Acceleration: 9.721 m/s2 * [ 0.399 0.917 0.013 ] \
+ Truth: Slant_Range: 46544.1 m Ground_Range: 46536 m Down_Range: 46532.2 m Cross_Range: 597.49 m Relative_Alt: -870.099 m \
+ Target_Track: red_11.6 \
+  Start_Time: 0.00000 Update_Time: 217.20177 Update_Count: 109 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_5 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:01:04.86n 00:04:25.22e 4588.0695 m \
+  Track: LLA: 00:23:06.08s 00:03:09.18w 3882.577 m Flags: L3 \
+  Truth: LLA: 00:23:06.08s 00:03:09.07w 3882.9589 m  Difference: 3.55827 m  \
+  Track: Vel: 131.407 m/s Hdg: 9.576 deg  Truth: Vel: 134.948 m/s Hdg: 17.7353 deg \
+  Track: Range: 46764.7 m Bearing: 197.499 deg Elevation: -1.07556 deg \
+  Truth: Range: 46763.6 m Bearing: 197.495 deg Elevation: -1.07511 deg
+217.41586 WEAPON_MISSED HVT_KINGMAKER blue_2 HVT_KINGMAKER_mrm_1 Engagement: 4 Start_Time: 98.06586 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.572923 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:21:41.76s 00:16:23.78e 4364.7088 m Heading: 170.076 deg Pitch: -7.025 deg Roll: 0.000 deg \
+  Speed: 207.791 m/s * [ -0.978 0.171 0.122 ] Acceleration: 10.568 m/s2 * [ 0.237 0.827 0.509 ] \
+ Target: LLA: 00:21:41.76s 00:16:23.78e 4364.5757 m Heading: 16.004 deg Pitch: -3.459 deg Roll: -175.694 deg \
+  Speed: 144.190 m/s * [ 0.960 0.280 -0.004 ] Acceleration: 17.898 m/s2 * [ 0.382 0.082 0.921 ] \
+ Miss_Distance: 0.133464 m \
+ Weapon_Loc_ECS: [ -0.0181237 0.00849041 0.131955 ] m \
+ Weapon_Vel_ECS: 342.576 m/s * [ -0.955964 -0.270483 -0.113896 ]
+217.41586 PLATFORM_BROKEN HVT_KINGMAKER_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:21:41.76s 00:16:23.78e 4364.7088 m Heading: 170.076 deg Pitch: -7.025 deg Roll: 0.000 deg \
+ Speed: 207.791 m/s * [ -0.978 0.171 0.122 ] Acceleration: 10.568 m/s2 * [ 0.237 0.827 0.509 ]
+221.54153 WEAPON_MISSED SAM_S300VM_2 blue_5 SAM_S300VM_2_mrm_1 Engagement: 5 Start_Time: 103.09153 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.953023 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:22:52.51s 00:02:59.71w 3920.5719 m Heading: 153.233 deg Pitch: -5.288 deg Roll: 0.000 deg \
+  Speed: 249.501 m/s * [ -0.889 0.448 0.092 ] Acceleration: 20.191 m/s2 * [ 0.538 0.842 0.036 ] \
+ Target: LLA: 00:22:52.51s 00:02:59.71w 3920.5708 m Heading: 79.258 deg Pitch: 3.109 deg Roll: 70.744 deg \
+  Speed: 109.268 m/s * [ 0.455 0.889 0.046 ] Acceleration: 19.039 m/s2 * [ -0.838 0.515 0.177 ] \
+ Miss_Distance: 0.0661572 m \
+ Weapon_Loc_ECS: [ -0.065415 -0.00725483 0.00670982 ] m \
+ Weapon_Vel_ECS: 272.487 m/s * [ -0.136088 0.381435 -0.914324 ]
+221.54153 PLATFORM_BROKEN SAM_S300VM_2_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:22:52.51s 00:02:59.71w 3920.5719 m Heading: 153.233 deg Pitch: -5.288 deg Roll: 0.000 deg \
+ Speed: 249.501 m/s * [ -0.889 0.448 0.092 ] Acceleration: 20.191 m/s2 * [ 0.538 0.842 0.036 ]
+250.35917 WEAPON_FIRED red_14 blue_3 red_14_mrm_1 Engagement: 13 Start_Time: 250.35917 \
+ Launch: LLA: 00:04:34.77s 00:18:11.35e 4571.9779 m Heading: 159.162 deg Pitch: 1.149 deg Roll: -6.400 deg \
+  Speed: 308.667 m/s * [ -0.935 0.354 -0.000 ] Acceleration: 1.100 m/s2 * [ 0.354 0.935 0.002 ] \
+ Target: LLA: 00:36:11.57s 00:25:09.35e 4534.1995 m Heading: 338.012 deg Pitch: 1.147 deg Roll: -100.846 deg \
+  Speed: 311.329 m/s * [ 0.949 -0.313 -0.033 ] Acceleration: 39.523 m/s2 * [ -0.281 -0.863 0.420 ] \
+ Truth: Slant_Range: 59719.7 m Ground_Range: 59718.9 m Down_Range: 59088.8 m Cross_Range: 8651.92 m Relative_Alt: -318.955 m \
+ Target_Track: red_14.2 \
+  Start_Time: 0.00000 Update_Time: 250.35917 Update_Count: 125 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_3 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:04:32.24s 00:18:10.39e 4571.9743 m \
+  Track: LLA: 00:36:11.52s 00:25:09.39e 4535.2235 m Flags: L3 \
+  Truth: LLA: 00:36:11.54s 00:25:09.34e 4534.2293 m  Difference: 2.03142 m  \
+  Track: Vel: 311.533 m/s Hdg: 343.824 deg  Truth: Vel: 311.328 m/s Hdg: 337.968 deg \
+  Track: Range: 59800.6 m Bearing: 167.479 deg Elevation: -0.305342 deg \
+  Truth: Range: 59801.1 m Bearing: 167.48 deg Elevation: -0.306296 deg
+254.88301 WEAPON_FIRED blue_3 HVT_KINGMAKER blue_3_mrm_1 Engagement: 14 Start_Time: 254.88301 \
+ Launch: LLA: 00:35:29.55s 00:24:52.05e 4570.9561 m Heading: 336.638 deg Pitch: 1.019 deg Roll: -7.274 deg \
+  Speed: 309.368 m/s * [ 0.919 -0.395 -0.002 ] Acceleration: 1.709 m/s2 * [ -0.376 -0.530 0.760 ] \
+ Target: LLA: 00:08:25.19s 00:12:58.91e 4572.0462 m Heading: 168.116 deg Pitch: 2.497 deg Roll: -1.318 deg \
+  Speed: 222.423 m/s * [ -0.979 0.205 0.000 ] Acceleration: 0.905 m/s2 * [ 0.999 0.045 0.004 ] \
+ Truth: Slant_Range: 54587.6 m Ground_Range: 54587.1 m Down_Range: 54585.1 m Cross_Range: -460.252 m Relative_Alt: -233.653 m \
+ Target_Track: blue_3.8 \
+  Start_Time: 0.11765 Update_Time: 254.88301 Update_Count: 128 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: HVT_KINGMAKER Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:35:34.30s 00:24:54.09e 4570.4188 m \
+  Track: LLA: 00:08:25.23s 00:12:58.91e 4572.0468 m Flags: L3 \
+  Truth: LLA: 00:08:25.21s 00:12:58.91e 4572.0462 m  Difference: 0.66766 m  \
+  Track: Vel: 222.872 m/s Hdg: 168.202 deg  Truth: Vel: 222.42 m/s Hdg: 168.115 deg \
+  Track: Range: 54745.1 m Bearing: 336.156 deg Elevation: -0.245397 deg \
+  Truth: Range: 54745.7 m Bearing: 336.156 deg Elevation: -0.2454 deg
+257.80726 WEAPON_HIT blue_5 SAM_S300VM_1 blue_5_mrm_1 Engagement: 11 Start_Time: 214.35726 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.299146 INTENDED_TARGET Damage_Factor: 1 Result: KILLED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:05:07.32s 00:02:44.84w 3263.7412 m Heading: 14.459 deg Pitch: -6.169 deg Roll: 0.000 deg \
+  Speed: 536.065 m/s * [ 0.963 0.248 0.107 ] Acceleration: 12.194 m/s2 * [ -0.918 0.397 0.011 ] \
+ Target: LLA: 00:05:07.32s 00:02:44.85w 3263.7403 m Heading: 20.762 deg Pitch: -3.364 deg Roll: -66.939 deg \
+  Speed: 172.465 m/s * [ 0.819 0.553 0.153 ] Acceleration: 20.296 m/s2 * [ 0.665 -0.739 0.109 ] \
+ Miss_Distance: 0.00829171 m \
+ Weapon_Loc_ECS: [ 0.00215209 0.00410676 0.00687426 ] m \
+ Weapon_Vel_ECS: 378.058 m/s * [ 0.965687 -0.124934 -0.227686 ]
+257.80726 PLATFORM_BROKEN blue_5_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:05:07.32s 00:02:44.84w 3263.7412 m Heading: 14.459 deg Pitch: -6.169 deg Roll: 0.000 deg \
+ Speed: 536.065 m/s * [ 0.963 0.248 0.107 ] Acceleration: 12.194 m/s2 * [ -0.918 0.397 0.011 ]
+257.80726 PLATFORM_BROKEN SAM_S300VM_1 Type: RED_COMBINED_PLATFORM Side: red Ps: 0 \
+ LLA: 00:05:07.32s 00:02:44.85w 3263.7403 m Heading: 20.762 deg Pitch: -3.364 deg Roll: -66.939 deg \
+ Speed: 172.465 m/s * [ 0.819 0.553 0.153 ] Acceleration: 20.296 m/s2 * [ 0.665 -0.739 0.109 ]
+259.10856 WEAPON_HIT SAM_S300VM_1 blue_5 SAM_S300VM_1_mrm_1 Engagement: 9 Start_Time: 213.25856 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.136754 INTENDED_TARGET Damage_Factor: 1 Result: KILLED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:24:28.65s 00:02:34.91w 3753.7746 m Heading: 168.631 deg Pitch: -6.750 deg Roll: -0.000 deg \
+  Speed: 533.981 m/s * [ -0.974 0.196 0.118 ] Acceleration: 13.476 m/s2 * [ 0.792 0.607 -0.073 ] \
+ Target: LLA: 00:24:28.65s 00:02:34.91w 3753.7873 m Heading: 103.687 deg Pitch: 3.668 deg Roll: -33.625 deg \
+  Speed: 114.902 m/s * [ -0.318 0.946 0.065 ] Acceleration: 9.451 m/s2 * [ 0.412 0.909 0.066 ] \
+ Miss_Distance: 0.0630698 m \
+ Weapon_Loc_ECS: [ -0.061149 0.00567702 0.0143655 ] m \
+ Weapon_Vel_ECS: 486.482 m/s * [ 0.219064 0.734584 0.642182 ]
+259.10856 PLATFORM_BROKEN SAM_S300VM_1_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:24:28.65s 00:02:34.91w 3753.7746 m Heading: 168.631 deg Pitch: -6.750 deg Roll: -0.000 deg \
+ Speed: 533.981 m/s * [ -0.974 0.196 0.118 ] Acceleration: 13.476 m/s2 * [ 0.792 0.607 -0.073 ]
+259.10856 PLATFORM_BROKEN blue_5 Type: COMBINED_PLATFORM Side: blue Ps: 0 \
+ LLA: 00:24:28.65s 00:02:34.91w 3753.7873 m Heading: 103.687 deg Pitch: 3.668 deg Roll: -33.625 deg \
+ Speed: 114.902 m/s * [ -0.318 0.946 0.065 ] Acceleration: 9.451 m/s2 * [ 0.412 0.909 0.066 ]
+261.20177 PLATFORM_BROKEN red_11_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:18:57.11s 00:01:34.66w 4729.0733 m Heading: 181.871 deg Pitch: -5.606 deg Roll: 0.000 deg \
+ Speed: 578.452 m/s * [ -0.995 -0.032 0.098 ] Acceleration: 14.997 m/s2 * [ 0.623 0.782 0.004 ]
+261.56274 PLATFORM_BROKEN red_10_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:20:58.29s 00:02:48.08w 4315.8297 m Heading: 165.772 deg Pitch: -5.171 deg Roll: -0.000 deg \
+ Speed: 533.733 m/s * [ -0.965 0.245 0.090 ] Acceleration: 13.885 m/s2 * [ 0.794 0.608 -0.014 ]
+280.36221 WEAPON_MISSED red_12 blue_2 red_12_mrm_1 Engagement: 8 Start_Time: 212.71221 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.632739 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:23:54.50s 00:16:06.73e 3879.9058 m Heading: 180.079 deg Pitch: -5.644 deg Roll: 0.000 deg \
+  Speed: 411.633 m/s * [ -0.995 -0.001 0.098 ] Acceleration: 5.345 m/s2 * [ 0.996 0.001 -0.092 ] \
+ Target: LLA: 00:23:54.50s 00:16:06.73e 3879.9054 m Heading: 223.973 deg Pitch: 6.791 deg Roll: 57.089 deg \
+  Speed: 111.756 m/s * [ -0.872 -0.487 0.051 ] Acceleration: 18.598 m/s2 * [ 0.443 -0.888 -0.124 ] \
+ Miss_Distance: 0.0140975 m \
+ Weapon_Loc_ECS: [ -0.011194 -0.00607975 0.00603907 ] m \
+ Weapon_Vel_ECS: 318.678 m/s * [ 0.57072 -0.286368 0.769592 ]
+280.36221 PLATFORM_BROKEN red_12_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:23:54.50s 00:16:06.73e 3879.9058 m Heading: 180.079 deg Pitch: -5.644 deg Roll: 0.000 deg \
+ Speed: 411.633 m/s * [ -0.995 -0.001 0.098 ] Acceleration: 5.345 m/s2 * [ 0.996 0.001 -0.092 ]
+291.43072 WEAPON_MISSED red_16 blue_4 red_16_mrm_1 Engagement: 6 Start_Time: 171.43072 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Maximum_time-of-flight_exceeded \
+ Weapon: LLA: 00:23:06.42s 00:39:58.63e 4628.2925 m Heading: 95.475 deg Pitch: -2.795 deg Roll: 0.000 deg \
+  Speed: 254.872 m/s * [ -0.095 0.994 0.049 ] Acceleration: 5.488 m/s2 * [ 0.715 -0.218 -0.665 ] \
+ Target: LLA: 00:27:14.10s 00:45:44.01e 3481.3839 m Heading: 331.555 deg Pitch: 14.831 deg Roll: -64.674 deg \
+  Speed: 331.417 m/s * [ 0.890 -0.398 -0.221 ] Acceleration: 55.196 m/s2 * [ -0.461 -0.839 -0.289 ] \
+ Miss_Distance: 13170.5 m \
+ Weapon_Loc_ECS: [ 11682 -4204.87 -4394.49 ] m \
+ Weapon_Vel_ECS: 507.661 m/s * [ -0.927204 0.222153 0.301563 ]
+291.43072 PLATFORM_BROKEN red_16_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:23:06.42s 00:39:58.63e 4628.2925 m Heading: 95.475 deg Pitch: -2.795 deg Roll: 0.000 deg \
+ Speed: 254.872 m/s * [ -0.095 0.994 0.049 ] Acceleration: 5.488 m/s2 * [ 0.715 -0.218 -0.665 ]
+291.80153 WEAPON_MISSED red_8 blue_4 red_8_mrm_1 Engagement: 7 Start_Time: 171.80153 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Maximum_time-of-flight_exceeded \
+ Weapon: LLA: 00:26:42.58s 00:43:17.72e 3786.1119 m Heading: 71.071 deg Pitch: 0.009 deg Roll: 0.000 deg \
+  Speed: 160.114 m/s * [ 0.324 0.946 -0.000 ] Acceleration: 33.009 m/s2 * [ 0.806 -0.515 -0.291 ] \
+ Target: LLA: 00:27:10.63s 00:45:42.33e 3509.5933 m Heading: 328.018 deg Pitch: 15.816 deg Roll: -65.521 deg \
+  Speed: 331.159 m/s * [ 0.861 -0.449 -0.239 ] Acceleration: 55.305 m/s2 * [ -0.514 -0.812 -0.276 ] \
+ Miss_Distance: 4564.73 m \
+ Weapon_Loc_ECS: [ 3058.26 -1911.85 -2797.97 ] m \
+ Weapon_Vel_ECS: 388.221 m/s * [ -0.939643 0.189863 0.284647 ]
+291.80153 PLATFORM_BROKEN red_8_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:26:42.58s 00:43:17.72e 3786.1119 m Heading: 71.071 deg Pitch: 0.009 deg Roll: 0.000 deg \
+ Speed: 160.114 m/s * [ 0.324 0.946 -0.000 ] Acceleration: 33.009 m/s2 * [ 0.806 -0.515 -0.291 ]
+298.58638 WEAPON_FIRED blue_2 CIVILIAN_2 blue_2_mrm_1 Engagement: 15 Start_Time: 298.58638 \
+ Launch: LLA: 00:24:23.02s 00:16:36.46e 3825.638 m Heading: 57.040 deg Pitch: 9.340 deg Roll: 4.930 deg \
+  Speed: 125.198 m/s * [ 0.554 0.832 -0.028 ] Acceleration: 6.889 m/s2 * [ 0.390 0.851 -0.351 ] \
+ Target: LLA: 00:19:30.70s 00:25:04.15e 4573.9483 m Heading: 242.628 deg Pitch: 1.600 deg Roll: 51.933 deg \
+  Speed: 280.621 m/s * [ -0.496 -0.868 0.004 ] Acceleration: 16.465 m/s2 * [ 0.908 -0.390 -0.154 ] \
+ Truth: Slant_Range: 18112.1 m Ground_Range: 18097.7 m Down_Range: 18069.5 m Cross_Range: 1008.26 m Relative_Alt: 722.61 m \
+ Target_Track: blue_2.12 \
+  Start_Time: 0.35294 Update_Time: 298.58638 Update_Count: 149 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: CIVILIAN_2 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:24:24.13s 00:16:34.80e 3824.2051 m \
+  Track: LLA: 00:19:30.91s 00:25:04.02e 4573.934 m Flags: L3 \
+  Truth: LLA: 00:19:30.80s 00:25:03.97e 4573.9209 m  Difference: 3.80361 m  \
+  Track: Vel: 281.731 m/s Hdg: 237.836 deg  Truth: Vel: 280.579 m/s Hdg: 242.519 deg \
+  Track: Range: 18167 m Bearing: 60.2326 deg Elevation: 2.28359 deg \
+  Truth: Range: 18167.2 m Bearing: 60.2206 deg Elevation: 2.28352 deg
+303.85241 WEAPON_FIRED CIVILIAN_2 blue_2 CIVILIAN_2_mrm_1 Engagement: 16 Start_Time: 303.85241 \
+ Launch: LLA: 00:19:53.06s 00:24:22.41e 4572.6342 m Heading: 240.720 deg Pitch: 1.471 deg Roll: -8.049 deg \
+  Speed: 272.748 m/s * [ -0.486 -0.874 0.003 ] Acceleration: 2.147 m/s2 * [ -0.289 0.902 -0.320 ] \
+ Target: LLA: 00:24:07.54s 00:16:52.07e 3870.6937 m Heading: 24.769 deg Pitch: 8.620 deg Roll: -19.828 deg \
+  Speed: 136.677 m/s * [ 0.891 0.450 -0.052 ] Acceleration: 7.599 m/s2 * [ 0.993 -0.038 -0.108 ] \
+ Truth: Slant_Range: 15995.2 m Ground_Range: 15978.9 m Down_Range: 15978.9 m Cross_Range: -7.64474 m Relative_Alt: -721.976 m \
+ Target_Track: CIVILIAN_2.5 \
+  Start_Time: 0.00000 Update_Time: 303.85241 Update_Count: 152 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:19:48.50s 00:24:30.68e 4573.9548 m \
+  Track: LLA: 00:24:07.72s 00:16:52.17e 3871.8885 m Flags: L3 \
+  Truth: LLA: 00:24:07.54s 00:16:52.07e 3870.6937 m  Difference: 6.28861 m  \
+  Track: Vel: 129.88 m/s Hdg: 30.6875 deg  Truth: Vel: 136.677 m/s Hdg: 24.7686 deg \
+  Track: Range: 16286.5 m Bearing: 240.682 deg Elevation: -2.54378 deg \
+  Truth: Range: 16286.7 m Bearing: 240.704 deg Elevation: -2.54796 deg
+303.88301 WEAPON_FIRED blue_3 CIVILIAN_1 blue_3_mrm_2 Engagement: 17 Start_Time: 303.88301 \
+ Launch: LLA: 00:34:28.46s 00:30:29.77e 4565.017 m Heading: 347.277 deg Pitch: 0.726 deg Roll: 0.771 deg \
+  Speed: 310.342 m/s * [ 0.975 -0.221 0.012 ] Acceleration: 3.695 m/s2 * [ -0.043 0.054 -0.998 ] \
+ Target: LLA: 00:17:05.59s 00:26:51.35e 4571.7168 m Heading: 167.625 deg Pitch: 4.097 deg Roll: -19.783 deg \
+  Speed: 311.068 m/s * [ -0.981 0.192 -0.007 ] Acceleration: 26.818 m/s2 * [ -0.118 0.475 -0.872 ] \
+ Truth: Slant_Range: 32759.8 m Ground_Range: 32759.7 m Down_Range: 32756.3 m Cross_Range: 467.082 m Relative_Alt: -77.9134 m \
+ Target_Track: blue_3.10 \
+  Start_Time: 0.23529 Update_Time: 303.88301 Update_Count: 151 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: CIVILIAN_1 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:34:45.73s 00:30:33.50e 4568.4374 m \
+  Track: LLA: 00:17:06.01s 00:26:51.35e 4571.3122 m Flags: L3 \
+  Truth: LLA: 00:17:05.90s 00:26:51.41e 4571.8019 m  Difference: 3.96437 m  \
+  Track: Vel: 310.597 m/s Hdg: 169.446 deg  Truth: Vel: 311.241 m/s Hdg: 167.208 deg \
+  Track: Range: 33290.3 m Bearing: 348.083 deg Elevation: -0.145435 deg \
+  Truth: Range: 33293.1 m Bearing: 348.088 deg Elevation: -0.144605 deg
+311.88035 WEAPON_FIRED blue_8 red_8 blue_8_mrm_1 Engagement: 18 Start_Time: 311.88035 \
+ Launch: LLA: 00:32:52.31s 00:40:11.68e 4595.348 m Heading: 339.172 deg Pitch: 0.754 deg Roll: -9.703 deg \
+  Speed: 317.986 m/s * [ 0.935 -0.353 0.001 ] Acceleration: 2.035 m/s2 * [ -0.434 -0.593 0.679 ] \
+ Target: LLA: 00:16:29.36s 00:34:33.25e 4586.5147 m Heading: 127.242 deg Pitch: 0.188 deg Roll: -8.368 deg \
+  Speed: 348.076 m/s * [ -0.607 0.794 0.014 ] Acceleration: 5.931 m/s2 * [ -0.371 0.920 -0.127 ] \
+ Truth: Slant_Range: 31976.8 m Ground_Range: 31976.7 m Down_Range: 31962.4 m Cross_Range: 954.833 m Relative_Alt: -89.415 m \
+ Target_Track: blue_8.18 \
+  Start_Time: 0.70588 Update_Time: 311.88035 Update_Count: 155 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: red_8 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:32:56.17s 00:40:13.13e 4595.3034 m \
+  Track: LLA: 00:16:29.56s 00:34:33.48e 4586.2736 m Flags: L3 \
+  Truth: LLA: 00:16:29.55s 00:34:33.50e 4586.3771 m  Difference: 0.769594 m  \
+  Track: Vel: 345.947 m/s Hdg: 127.54 deg  Truth: Vel: 348.234 m/s Hdg: 127.243 deg \
+  Track: Range: 32095.3 m Bearing: 340.885 deg Elevation: -0.161041 deg \
+  Truth: Range: 32095.4 m Bearing: 340.886 deg Elevation: -0.160856 deg
+312.14320 WEAPON_FIRED blue_4 CIVILIAN_1 blue_4_mrm_1 Engagement: 19 Start_Time: 312.14320 \
+ Launch: LLA: 00:25:13.92s 00:42:57.20e 4583.2381 m Heading: 294.520 deg Pitch: 1.306 deg Roll: -0.776 deg \
+  Speed: 312.746 m/s * [ 0.415 -0.910 -0.006 ] Acceleration: 0.717 m/s2 * [ 0.234 -0.952 0.195 ] \
+ Target: LLA: 00:18:02.23s 00:27:50.59e 4560.371 m Heading: 106.888 deg Pitch: 3.509 deg Roll: -54.348 deg \
+  Speed: 337.170 m/s * [ -0.368 0.930 -0.002 ] Acceleration: 54.933 m/s2 * [ 0.826 0.324 -0.461 ] \
+ Truth: Slant_Range: 31033.3 m Ground_Range: 31033.2 m Down_Range: 31030.2 m Cross_Range: 429.244 m Relative_Alt: -98.4034 m \
+ Target_Track: blue_4.10 \
+  Start_Time: 0.23529 Update_Time: 312.14320 Update_Count: 155 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: CIVILIAN_1 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:25:20.90s 00:43:12.33e 4581.0348 m \
+  Track: LLA: 00:18:02.55s 00:27:50.31e 4558.3885 m Flags: L3 \
+  Truth: LLA: 00:18:02.30s 00:27:50.76e 4560.3882 m  Difference: 15.8988 m  \
+  Track: Vel: 328.054 m/s Hdg: 114.839 deg  Truth: Vel: 337.168 m/s Hdg: 106.618 deg \
+  Track: Range: 31552.1 m Bearing: 295.279 deg Elevation: -0.182915 deg \
+  Truth: Range: 31543 m Bearing: 295.302 deg Elevation: -0.179253 deg
+316.38638 WEAPON_MISSED blue_2 CIVILIAN_2 blue_2_mrm_1 Engagement: 15 Start_Time: 298.58638 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.805573 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:20:56.75s 00:24:41.54e 4523.3372 m Heading: 68.663 deg Pitch: -1.614 deg Roll: 0.000 deg \
+  Speed: 879.524 m/s * [ 0.364 0.931 0.028 ] Acceleration: 25.379 m/s2 * [ -0.567 -0.819 -0.084 ] \
+ Target: LLA: 00:20:56.74s 00:24:41.53e 4523.3337 m Heading: 77.972 deg Pitch: 5.188 deg Roll: -86.623 deg \
+  Speed: 216.091 m/s * [ -0.076 0.995 -0.070 ] Acceleration: 66.028 m/s2 * [ 0.987 -0.139 0.083 ] \
+ Miss_Distance: 0.416829 m \
+ Weapon_Loc_ECS: [ 0.122419 0.015855 0.398132 ] m \
+ Weapon_Vel_ECS: 692.435 m/s * [ 0.945181 -0.160775 -0.284224 ]
+316.38638 PLATFORM_BROKEN blue_2_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:20:56.75s 00:24:41.54e 4523.3372 m Heading: 68.663 deg Pitch: -1.614 deg Roll: 0.000 deg \
+ Speed: 879.524 m/s * [ 0.364 0.931 0.028 ] Acceleration: 25.379 m/s2 * [ -0.567 -0.819 -0.084 ]
+317.75241 WEAPON_MISSED CIVILIAN_2 blue_2 CIVILIAN_2_mrm_1 Engagement: 16 Start_Time: 303.85241 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.805597 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:23:08.66s 00:17:17.22e 4177.2859 m Heading: 242.160 deg Pitch: -8.887 deg Roll: 0.000 deg \
+  Speed: 1063.915 m/s * [ -0.461 -0.874 0.154 ] Acceleration: 36.325 m/s2 * [ 0.493 0.855 -0.162 ] \
+ Target: LLA: 00:23:08.66s 00:17:17.22e 4177.2828 m Heading: 44.188 deg Pitch: 17.718 deg Roll: 5.065 deg \
+  Speed: 117.955 m/s * [ 0.707 0.675 -0.210 ] Acceleration: 5.449 m/s2 * [ 0.625 0.764 0.160 ] \
+ Miss_Distance: 0.0423638 m \
+ Weapon_Loc_ECS: [ 0.01187 -0.0404598 0.00409955 ] m \
+ Weapon_Vel_ECS: 1176.4 m/s * [ -0.951919 -0.285719 -0.11052 ]
+317.75241 PLATFORM_BROKEN CIVILIAN_2_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:23:08.66s 00:17:17.22e 4177.2859 m Heading: 242.160 deg Pitch: -8.887 deg Roll: 0.000 deg \
+ Speed: 1063.915 m/s * [ -0.461 -0.874 0.154 ] Acceleration: 36.325 m/s2 * [ 0.493 0.855 -0.162 ]
+323.83301 WEAPON_HIT blue_3 HVT_KINGMAKER blue_3_mrm_1 Engagement: 14 Start_Time: 254.88301 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.212326 INTENDED_TARGET Damage_Factor: 1 Result: KILLED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:10:16.26s 00:13:39.16e 4152.0329 m Heading: 324.693 deg Pitch: -1.120 deg Roll: 0.000 deg \
+  Speed: 411.167 m/s * [ 0.816 -0.578 0.020 ] Acceleration: 13.672 m/s2 * [ -0.870 -0.465 -0.163 ] \
+ Target: LLA: 00:10:16.26s 00:13:39.16e 4152.0917 m Heading: 306.753 deg Pitch: 15.937 deg Roll: 47.081 deg \
+  Speed: 145.189 m/s * [ 0.404 -0.913 -0.062 ] Acceleration: 27.747 m/s2 * [ 0.691 0.534 -0.487 ] \
+ Miss_Distance: 0.0752213 m \
+ Weapon_Loc_ECS: [ 0.00529389 0.0177013 0.072917 ] m \
+ Weapon_Vel_ECS: 296.626 m/s * [ 0.794097 0.574904 -0.197217 ]
+323.83301 PLATFORM_BROKEN blue_3_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:10:16.26s 00:13:39.16e 4152.0329 m Heading: 324.693 deg Pitch: -1.120 deg Roll: 0.000 deg \
+ Speed: 411.167 m/s * [ 0.816 -0.578 0.020 ] Acceleration: 13.672 m/s2 * [ -0.870 -0.465 -0.163 ]
+323.83301 PLATFORM_BROKEN HVT_KINGMAKER Type: RED_COMBINED_PLATFORM_B Side: red Ps: 0 \
+ LLA: 00:10:16.26s 00:13:39.16e 4152.0917 m Heading: 306.753 deg Pitch: 15.937 deg Roll: 47.081 deg \
+ Speed: 145.189 m/s * [ 0.404 -0.913 -0.062 ] Acceleration: 27.747 m/s2 * [ 0.691 0.534 -0.487 ]
+326.00917 WEAPON_MISSED red_14 blue_3 red_14_mrm_1 Engagement: 13 Start_Time: 250.35917 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.819646 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:31:31.23s 00:28:21.84e 4581.9475 m Heading: 164.283 deg Pitch: -9.962 deg Roll: 0.000 deg \
+  Speed: 388.230 m/s * [ -0.948 0.267 0.173 ] Acceleration: 6.495 m/s2 * [ 0.456 -0.753 0.474 ] \
+ Target: LLA: 00:31:31.23s 00:28:21.85e 4581.9307 m Heading: 338.893 deg Pitch: 0.183 deg Roll: 89.107 deg \
+  Speed: 312.958 m/s * [ 0.883 -0.470 -0.001 ] Acceleration: 69.153 m/s2 * [ 0.481 0.868 0.126 ] \
+ Miss_Distance: 0.383216 m \
+ Weapon_Loc_ECS: [ -0.00261132 -0.0227677 0.382531 ] m \
+ Weapon_Vel_ECS: 694.652 m/s * [ -0.99556 0.0941174 -0.00119439 ]
+326.00917 PLATFORM_BROKEN red_14_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:31:31.23s 00:28:21.84e 4581.9475 m Heading: 164.283 deg Pitch: -9.962 deg Roll: 0.000 deg \
+ Speed: 388.230 m/s * [ -0.948 0.267 0.173 ] Acceleration: 6.495 m/s2 * [ 0.456 -0.753 0.474 ]
+330.58638 WEAPON_FIRED blue_2 CIVILIAN_2 blue_2_mrm_2 Engagement: 20 Start_Time: 330.58638 \
+ Launch: LLA: 00:22:47.91s 00:18:00.55e 4465.8679 m Heading: 78.176 deg Pitch: 14.284 deg Roll: 6.464 deg \
+  Speed: 140.008 m/s * [ 0.210 0.962 -0.173 ] Acceleration: 4.044 m/s2 * [ -0.012 0.948 0.319 ] \
+ Target: LLA: 00:21:21.14s 00:25:25.30e 4598.2795 m Heading: 170.113 deg Pitch: 6.077 deg Roll: -15.563 deg \
+  Speed: 133.530 m/s * [ -0.990 0.140 0.008 ] Acceleration: 6.802 m/s2 * [ -0.848 0.530 -0.017 ] \
+ Truth: Slant_Range: 14018.9 m Ground_Range: 14018.4 m Down_Range: 14016.8 m Cross_Range: 209.661 m Relative_Alt: 117.014 m \
+ Target_Track: blue_2.12 \
+  Start_Time: 0.35294 Update_Time: 330.58638 Update_Count: 165 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: CIVILIAN_2 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:22:48.24s 00:17:59.03e 4457.2906 m \
+  Track: LLA: 00:21:21.14s 00:25:25.30e 4598.266 m Flags: L3 \
+  Truth: LLA: 00:21:21.14s 00:25:25.30e 4598.2795 m  Difference: 0.201771 m  \
+  Track: Vel: 131.361 m/s Hdg: 172.299 deg  Truth: Vel: 133.53 m/s Hdg: 170.113 deg \
+  Track: Range: 14067 m Bearing: 79.028 deg Elevation: 0.511062 deg \
+  Truth: Range: 14067.2 m Bearing: 79.0283 deg Elevation: 0.511109 deg
+336.88035 WEAPON_FIRED blue_8 CIVILIAN_2 blue_8_mrm_2 Engagement: 21 Start_Time: 336.88035 \
+ Launch: LLA: 00:29:36.95s 00:37:19.66e 4592.108 m Heading: 304.319 deg Pitch: 1.176 deg Roll: -6.340 deg \
+  Speed: 312.622 m/s * [ 0.565 -0.825 -0.008 ] Acceleration: 3.708 m/s2 * [ -0.618 0.495 0.611 ] \
+ Target: LLA: 00:21:51.66s 00:25:31.73e 4598.7214 m Heading: 140.047 deg Pitch: 12.412 deg Roll: -69.353 deg \
+  Speed: 163.192 m/s * [ -0.930 0.359 -0.083 ] Acceleration: 45.835 m/s2 * [ 0.698 0.701 -0.148 ] \
+ Truth: Slant_Range: 26161.1 m Ground_Range: 26161 m Down_Range: 26155.5 m Cross_Range: -538.73 m Relative_Alt: -47.1081 m \
+ Target_Track: blue_8.11 \
+  Start_Time: 0.35294 Update_Time: 336.88035 Update_Count: 168 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: CIVILIAN_2 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:29:44.93s 00:37:31.12e 4586.5892 m \
+  Track: LLA: 00:21:51.70s 00:25:31.44e 4591.3051 m Flags: L3 \
+  Truth: LLA: 00:21:51.68s 00:25:31.74e 4598.7566 m  Difference: 11.9363 m  \
+  Track: Vel: 165.611 m/s Hdg: 167.104 deg  Truth: Vel: 163.146 m/s Hdg: 139.96 deg \
+  Track: Range: 26599 m Bearing: 303.15 deg Elevation: -0.109468 deg \
+  Truth: Range: 26591.7 m Bearing: 303.163 deg Elevation: -0.0933768 deg
+340.14320 WEAPON_FIRED blue_4 CIVILIAN_2 blue_4_mrm_2 Engagement: 22 Start_Time: 340.14320 \
+ Launch: LLA: 00:22:09.51s 00:39:26.23e 4596.0293 m Heading: 270.090 deg Pitch: 4.206 deg Roll: 7.189 deg \
+  Speed: 291.203 m/s * [ -0.003 -0.999 -0.034 ] Acceleration: 9.438 m/s2 * [ 0.249 0.288 -0.924 ] \
+ Target: LLA: 00:22:01.20s 00:25:41.09e 4610.0017 m Heading: 94.568 deg Pitch: -1.392 deg Roll: -76.788 deg \
+  Speed: 111.785 m/s * [ -0.373 0.923 0.093 ] Acceleration: 20.189 m/s2 * [ 0.883 0.376 0.279 ] \
+ Truth: Slant_Range: 25534.2 m Ground_Range: 25534.2 m Down_Range: 25533.3 m Cross_Range: 214.767 m Relative_Alt: -37.1026 m \
+ Target_Track: blue_4.12 \
+  Start_Time: 0.35294 Update_Time: 340.14320 Update_Count: 169 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: CIVILIAN_2 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:22:09.60s 00:39:39.56e 4592.5678 m \
+  Track: LLA: 00:22:02.18s 00:25:40.94e 4618.9083 m Flags: L3 \
+  Truth: LLA: 00:22:01.21s 00:25:41.12e 4609.9093 m  Difference: 31.6248 m  \
+  Track: Vel: 123.2 m/s Hdg: 129.504 deg  Truth: Vel: 111.793 m/s Hdg: 94.414 deg \
+  Track: Range: 25950.9 m Bearing: 270.503 deg Elevation: -0.0583206 deg \
+  Truth: Range: 25945.7 m Bearing: 270.569 deg Elevation: -0.0781583 deg
+346.68638 WEAPON_MISSED blue_2 CIVILIAN_2 blue_2_mrm_2 Engagement: 20 Start_Time: 330.58638 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.917693 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:21:58.25s 00:26:03.91e 4540.8771 m Heading: 75.851 deg Pitch: -8.989 deg Roll: 0.000 deg \
+  Speed: 949.212 m/s * [ 0.241 0.958 0.156 ] Acceleration: 27.597 m/s2 * [ -0.143 -0.975 -0.170 ] \
+ Target: LLA: 00:21:58.25s 00:26:03.91e 4540.8776 m Heading: 37.271 deg Pitch: 4.853 deg Roll: -58.109 deg \
+  Speed: 115.308 m/s * [ 0.612 0.787 0.078 ] Acceleration: 17.748 m/s2 * [ 0.818 -0.571 -0.067 ] \
+ Miss_Distance: 0.0194367 m \
+ Weapon_Loc_ECS: [ -0.0129915 0.00818699 0.0119154 ] m \
+ Weapon_Vel_ECS: 845.145 m/s * [ 0.719165 0.154718 0.677395 ]
+346.68638 PLATFORM_BROKEN blue_2_mrm_2 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:21:58.25s 00:26:03.91e 4540.8771 m Heading: 75.851 deg Pitch: -8.989 deg Roll: 0.000 deg \
+ Speed: 949.212 m/s * [ 0.241 0.958 0.156 ] Acceleration: 27.597 m/s2 * [ -0.143 -0.975 -0.170 ]
+360.48035 WEAPON_HIT blue_8 CIVILIAN_2 blue_8_mrm_2 Engagement: 21 Start_Time: 336.88035 \
+ Intercept_Pk: 0.5 Pk_Degrade: 1 Pk: 0.5 Pk_Drawn: 0.288644 INTENDED_TARGET Damage_Factor: 1 Result: KILLED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:22:02.80s 00:26:41.55e 4384.5491 m Heading: 300.930 deg Pitch: -5.862 deg Roll: -0.000 deg \
+  Speed: 835.482 m/s * [ 0.511 -0.853 0.102 ] Acceleration: 22.015 m/s2 * [ -0.619 0.781 -0.078 ] \
+ Target: LLA: 00:22:02.80s 00:26:41.55e 4384.5531 m Heading: 169.471 deg Pitch: 12.682 deg Roll: 28.391 deg \
+  Speed: 90.927 m/s * [ -0.952 0.306 0.018 ] Acceleration: 7.144 m/s2 * [ -0.792 -0.591 -0.152 ] \
+ Miss_Distance: 0.0244485 m \
+ Weapon_Loc_ECS: [ 0.0160691 0.0183895 -0.00115749 ] m \
+ Weapon_Vel_ECS: 905.354 m/s * [ -0.710434 0.585495 -0.390487 ]
+360.48035 PLATFORM_BROKEN blue_8_mrm_2 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:22:02.80s 00:26:41.55e 4384.5491 m Heading: 300.930 deg Pitch: -5.862 deg Roll: -0.000 deg \
+ Speed: 835.482 m/s * [ 0.511 -0.853 0.102 ] Acceleration: 22.015 m/s2 * [ -0.619 0.781 -0.078 ]
+360.48035 PLATFORM_BROKEN CIVILIAN_2 Type: RED_COMBINED_PLATFORM_B Side: red Ps: 0 \
+ LLA: 00:22:02.80s 00:26:41.55e 4384.5531 m Heading: 169.471 deg Pitch: 12.682 deg Roll: 28.391 deg \
+ Speed: 90.927 m/s * [ -0.952 0.306 0.018 ] Acceleration: 7.144 m/s2 * [ -0.792 -0.591 -0.152 ]
+362.49320 PLATFORM_BROKEN blue_4_mrm_2 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:22:08.55s 00:27:06.50e 4458.433 m Heading: 264.407 deg Pitch: -6.435 deg Roll: 0.000 deg \
+ Speed: 859.936 m/s * [ -0.097 -0.989 0.112 ] Acceleration: 23.367 m/s2 * [ -0.106 0.990 -0.097 ]
+384.34169 WEAPON_FIRED red_13 blue_8 red_13_mrm_1 Engagement: 23 Start_Time: 384.34169 \
+ Launch: LLA: 00:01:08.55n 00:27:04.22e 4571.6387 m Heading: 163.810 deg Pitch: 0.958 deg Roll: -3.376 deg \
+  Speed: 308.893 m/s * [ -0.961 0.278 0.002 ] Acceleration: 0.606 m/s2 * [ -0.026 0.995 0.097 ] \
+ Target: LLA: 00:21:58.31s 00:33:05.57e 4571.9273 m Heading: 337.384 deg Pitch: 0.778 deg Roll: 5.656 deg \
+  Speed: 360.617 m/s * [ 0.923 -0.386 0.000 ] Acceleration: 1.198 m/s2 * [ -0.227 0.974 -0.006 ] \
+ Truth: Slant_Range: 44070.1 m Ground_Range: 44069.9 m Down_Range: 44054.9 m Cross_Range: 1147.78 m Relative_Alt: -152.814 m \
+ Target_Track: red_13.14 \
+  Start_Time: 0.60000 Update_Time: 384.34169 Update_Count: 191 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_8 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:01:14.13n 00:27:02.61e 4571.9129 m \
+  Track: LLA: 00:21:57.92s 00:33:05.42e 4571.9247 m Flags: L3 \
+  Truth: LLA: 00:21:57.95s 00:33:05.42e 4571.9268 m  Difference: 0.980145 m  \
+  Track: Vel: 360.94 m/s Hdg: 337.252 deg  Truth: Vel: 360.594 m/s Hdg: 337.392 deg \
+  Track: Range: 44235.9 m Bearing: 165.298 deg Elevation: -0.199783 deg \
+  Truth: Range: 44236.9 m Bearing: 165.298 deg Elevation: -0.199784 deg
+400.03035 WEAPON_MISSED blue_8 red_8 blue_8_mrm_1 Engagement: 18 Start_Time: 311.88035 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:05:22.23s 00:37:40.67e 3707.3254 m Heading: 107.409 deg Pitch: 39.569 deg Roll: 0.000 deg \
+  Speed: 164.398 m/s * [ -0.231 0.736 -0.637 ] Acceleration: 39.488 m/s2 * [ -0.533 -0.831 -0.161 ] \
+ Target: LLA: 00:05:22.44s 00:37:46.46e 4129.2912 m Heading: 193.363 deg Pitch: 39.207 deg Roll: 5.517 deg \
+  Speed: 307.326 m/s * [ -0.794 -0.182 -0.580 ] Acceleration: 29.463 m/s2 * [ 0.555 0.008 -0.831 ] \
+ Miss_Distance: 458.428 m \
+ Weapon_Loc_ECS: [ -239.664 208.468 330.543 ] m \
+ Weapon_Vel_ECS: 281.415 m/s * [ -0.829811 -0.472906 -0.296267 ]
+400.03035 PLATFORM_BROKEN blue_8_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:05:22.23s 00:37:40.67e 3707.3254 m Heading: 107.409 deg Pitch: 39.569 deg Roll: 0.000 deg \
+ Speed: 164.398 m/s * [ -0.231 0.736 -0.637 ] Acceleration: 39.488 m/s2 * [ -0.533 -0.831 -0.161 ]
+424.33301 WEAPON_MISSED blue_3 CIVILIAN_1 blue_3_mrm_2 Engagement: 17 Start_Time: 303.88301 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Maximum_time-of-flight_exceeded \
+ Weapon: LLA: 00:12:27.86s 00:25:26.79e 2969.5244 m Heading: 122.227 deg Pitch: -18.793 deg Roll: 0.000 deg \
+  Speed: 103.013 m/s * [ -0.505 0.801 0.322 ] Acceleration: 2.374 m/s2 * [ 0.078 0.900 0.430 ] \
+ Target: LLA: 00:16:06.85s 00:29:18.93e 4572.1569 m Heading: 126.579 deg Pitch: 0.846 deg Roll: 52.311 deg \
+  Speed: 341.630 m/s * [ -0.580 0.815 0.000 ] Acceleration: 12.551 m/s2 * [ -0.847 -0.532 0.010 ] \
+ Miss_Distance: 9972.67 m \
+ Weapon_Loc_ECS: [ -9800.12 472.539 1785.67 ] m \
+ Weapon_Vel_ECS: 246.482 m/s * [ -0.9929 0.0923264 0.0750043 ]
+424.33301 PLATFORM_BROKEN blue_3_mrm_2 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:12:27.86s 00:25:26.79e 2969.5244 m Heading: 122.227 deg Pitch: -18.793 deg Roll: 0.000 deg \
+ Speed: 103.013 m/s * [ -0.505 0.801 0.322 ] Acceleration: 2.374 m/s2 * [ 0.078 0.900 0.430 ]
+432.59320 WEAPON_MISSED blue_4 CIVILIAN_1 blue_4_mrm_1 Engagement: 19 Start_Time: 312.14320 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Maximum_time-of-flight_exceeded \
+ Weapon: LLA: 00:12:51.68s 00:25:50.08e 2831.3034 m Heading: 137.713 deg Pitch: -21.094 deg Roll: 0.000 deg \
+  Speed: 120.503 m/s * [ -0.690 0.628 0.360 ] Acceleration: 2.561 m/s2 * [ -0.617 0.564 0.549 ] \
+ Target: LLA: 00:17:21.53s 00:30:07.98e 4453.8647 m Heading: 134.979 deg Pitch: -2.692 deg Roll: -60.573 deg \
+  Speed: 340.064 m/s * [ -0.723 0.688 0.061 ] Acceleration: 16.559 m/s2 * [ 0.690 0.723 0.034 ] \
+ Miss_Distance: 11622.1 m \
+ Weapon_Loc_ECS: [ -11415.2 -2002.41 869.957 ] m \
+ Weapon_Vel_ECS: 228.045 m/s * [ -0.989424 -0.132964 0.0579727 ]
+432.59320 PLATFORM_BROKEN blue_4_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: blue Ps: 0 \
+ LLA: 00:12:51.68s 00:25:50.08e 2831.3034 m Heading: 137.713 deg Pitch: -21.094 deg Roll: 0.000 deg \
+ Speed: 120.503 m/s * [ -0.690 0.628 0.360 ] Acceleration: 2.561 m/s2 * [ -0.617 0.564 0.549 ]
+472.35917 WEAPON_FIRED red_14 blue_2 red_14_srm_1 Engagement: 24 Start_Time: 472.35917 \
+ Launch: LLA: 00:15:01.26s 00:27:51.70e 4545.5972 m Heading: 206.852 deg Pitch: 1.188 deg Roll: -0.410 deg \
+  Speed: 274.059 m/s * [ -0.892 -0.452 0.004 ] Acceleration: 0.070 m/s2 * [ -0.450 0.889 0.081 ] \
+ Target: LLA: 00:17:56.34s 00:26:23.94e 4526.1444 m Heading: 27.297 deg Pitch: 7.920 deg Roll: -1.338 deg \
+  Speed: 118.132 m/s * [ 0.887 0.461 0.001 ] Acceleration: 0.235 m/s2 * [ 0.449 -0.862 -0.237 ] \
+ Truth: Slant_Range: 6027.74 m Ground_Range: 6027.7 m Down_Range: 6027.69 m Cross_Range: -7.78782 m Relative_Alt: -22.3144 m \
+ Target_Track: red_14.6 \
+  Start_Time: 0.00000 Update_Time: 472.35917 Update_Count: 237 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:15:00.23s 00:27:52.23e 4545.7326 m \
+  Track: LLA: 00:17:56.30s 00:26:23.96e 4526.1428 m Flags: L3 \
+  Truth: LLA: 00:17:56.31s 00:26:23.96e 4526.1433 m  Difference: 0.0670457 m  \
+  Track: Vel: 118.132 m/s Hdg: 27.4965 deg  Truth: Vel: 118.132 m/s Hdg: 27.2965 deg \
+  Track: Range: 6062.33 m Bearing: 206.78 deg Elevation: -0.212502 deg \
+  Truth: Range: 6062.38 m Bearing: 206.779 deg Elevation: -0.212496 deg
+472.58638 WEAPON_FIRED blue_2 red_14 blue_2_srm_1 Engagement: 25 Start_Time: 472.58638 \
+ Launch: LLA: 00:17:55.53s 00:26:24.36e 4526.1199 m Heading: 27.276 deg Pitch: 7.925 deg Roll: -1.308 deg \
+  Speed: 118.132 m/s * [ 0.887 0.461 0.001 ] Acceleration: 0.229 m/s2 * [ 0.448 -0.863 -0.234 ] \
+ Target: LLA: 00:15:03.05s 00:27:50.80e 4545.7097 m Heading: 207.259 deg Pitch: 6.576 deg Roll: 3.588 deg \
+  Speed: 274.578 m/s * [ -0.892 -0.452 -0.011 ] Acceleration: 32.769 m/s2 * [ -0.056 -0.119 -0.991 ] \
+ Truth: Slant_Range: 5938.2 m Ground_Range: 5938.17 m Down_Range: 5937.94 m Cross_Range: -52.2301 m Relative_Alt: 16.8127 m \
+ Target_Track: blue_2.22 \
+  Start_Time: 0.82353 Update_Time: 472.58638 Update_Count: 235 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: red_14 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:17:59.44s 00:26:22.32e 4526.2688 m \
+  Track: LLA: 00:15:03.11s 00:27:50.80e 4545.3658 m Flags: L3 \
+  Truth: LLA: 00:15:03.06s 00:27:50.79e 4545.7151 m  Difference: 1.39014 m  \
+  Track: Vel: 274.059 m/s Hdg: 206.873 deg  Truth: Vel: 274.584 m/s Hdg: 207.265 deg \
+  Track: Range: 6072.11 m Bearing: 26.7997 deg Elevation: 0.152796 deg \
+  Truth: Range: 6073.18 m Bearing: 26.7919 deg Elevation: 0.156056 deg
+475.24169 WEAPON_MISSED red_13 blue_8 red_13_mrm_1 Engagement: 23 Start_Time: 384.34169 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:24:22.86s 00:36:55.76e 4236.5176 m Heading: 8.973 deg Pitch: 7.721 deg Roll: 0.000 deg \
+  Speed: 129.602 m/s * [ 0.979 0.155 -0.134 ] Acceleration: 31.066 m/s2 * [ -0.008 -0.681 0.732 ] \
+ Target: LLA: 00:24:01.96s 00:37:03.31e 4543.9517 m Heading: 314.752 deg Pitch: 2.538 deg Roll: -67.607 deg \
+  Speed: 297.443 m/s * [ 0.715 -0.698 -0.038 ] Acceleration: 10.862 m/s2 * [ -0.621 -0.539 0.569 ] \
+ Miss_Distance: 749.613 m \
+ Weapon_Loc_ECS: [ -299.877 -508.74 -461.71 ] m \
+ Weapon_Vel_ECS: 243.442 m/s * [ -0.910349 0.216539 0.35267 ]
+475.24169 PLATFORM_BROKEN red_13_mrm_1 Type: MEDIUM_RANGE_RADAR_MISSILE Side: red Ps: 0 \
+ LLA: 00:24:22.86s 00:36:55.76e 4236.5176 m Heading: 8.973 deg Pitch: 7.721 deg Roll: 0.000 deg \
+ Speed: 129.602 m/s * [ 0.979 0.155 -0.134 ] Acceleration: 31.066 m/s2 * [ -0.008 -0.681 0.732 ]
+477.58570 WEAPON_FIRED CIVILIAN_1 blue_8 CIVILIAN_1_srm_1 Engagement: 26 Start_Time: 477.58570 \
+ Launch: LLA: 00:22:32.22s 00:35:40.26e 4368.4648 m Heading: 126.006 deg Pitch: 7.432 deg Roll: 61.596 deg \
+  Speed: 343.030 m/s * [ -0.512 0.855 -0.081 ] Acceleration: 64.461 m/s2 * [ -0.771 -0.525 -0.360 ] \
+ Target: LLA: 00:23:46.19s 00:36:47.14e 4592.7803 m Heading: 313.982 deg Pitch: 3.907 deg Roll: -128.630 deg \
+  Speed: 293.693 m/s * [ 0.693 -0.717 -0.069 ] Acceleration: 10.123 m/s2 * [ -0.074 0.036 0.997 ] \
+ Truth: Slant_Range: 3082.67 m Ground_Range: 3074.55 m Down_Range: 3010.82 m Cross_Range: 622.729 m Relative_Alt: 223.572 m \
+ Target_Track: CIVILIAN_1.14 \
+  Start_Time: 0.60000 Update_Time: 477.58570 Update_Count: 238 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_8 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:22:25.61s 00:35:24.94e 4353.1916 m \
+  Track: LLA: 00:23:45.86s 00:36:46.94e 4589.4985 m Flags: L3 \
+  Truth: LLA: 00:23:46.00s 00:36:46.95e 4593.3499 m  Difference: 5.9477 m  \
+  Track: Vel: 296.471 m/s Hdg: 314.157 deg  Truth: Vel: 293.651 m/s Hdg: 313.938 deg \
+  Track: Range: 3546.55 m Bearing: 134.19 deg Elevation: 3.80452 deg \
+  Truth: Range: 3550 m Bearing: 134.242 deg Elevation: 3.86309 deg
+479.83638 WEAPON_MISSED blue_2 red_14 blue_2_srm_1 Engagement: 25 Start_Time: 472.58638 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.160361 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:16:00.80s 00:27:22.80e 4622.9571 m Heading: 30.676 deg Pitch: 4.705 deg Roll: 0.000 deg \
+  Speed: 617.603 m/s * [ 0.857 0.508 -0.082 ] Acceleration: 341.920 m/s2 * [ -0.680 0.389 -0.622 ] \
+ Target: LLA: 00:16:00.80s 00:27:22.79e 4623.4408 m Heading: 195.152 deg Pitch: 17.309 deg Roll: -14.401 deg \
+  Speed: 269.947 m/s * [ -0.943 -0.295 -0.153 ] Acceleration: 50.272 m/s2 * [ 0.158 0.346 -0.925 ] \
+ Miss_Distance: 0.527267 m \
+ Weapon_Loc_ECS: [ -0.108833 -0.317683 0.406502 ] m \
+ Weapon_Vel_ECS: 877.336 m/s * [ -0.932272 -0.118141 -0.341925 ]
+479.83638 PLATFORM_BROKEN blue_2_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: blue Ps: 0 \
+ LLA: 00:16:00.80s 00:27:22.80e 4622.9571 m Heading: 30.676 deg Pitch: 4.705 deg Roll: 0.000 deg \
+ Speed: 617.603 m/s * [ 0.857 0.508 -0.082 ] Acceleration: 341.920 m/s2 * [ -0.680 0.389 -0.622 ]
+480.05917 WEAPON_MISSED red_14 blue_2 red_14_srm_1 Engagement: 24 Start_Time: 472.35917 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.318873 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:17:30.63s 00:26:36.13e 4633.0857 m Heading: 206.418 deg Pitch: 2.045 deg Roll: 0.000 deg \
+  Speed: 667.795 m/s * [ -0.895 -0.445 -0.036 ] Acceleration: 396.473 m/s2 * [ 0.019 0.767 -0.641 ] \
+ Target: LLA: 00:17:30.64s 00:26:36.16e 4633.2737 m Heading: 23.981 deg Pitch: 11.364 deg Roll: 82.819 deg \
+  Speed: 111.432 m/s * [ 0.914 0.358 -0.191 ] Acceleration: 11.091 m/s2 * [ 0.491 0.486 0.723 ] \
+ Miss_Distance: 0.771715 m \
+ Weapon_Loc_ECS: [ -0.0154643 0.0936648 0.765854 ] m \
+ Weapon_Vel_ECS: 776.386 m/s * [ -0.979308 -0.202317 0.0049691 ]
+480.05917 PLATFORM_BROKEN red_14_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:17:30.63s 00:26:36.13e 4633.0857 m Heading: 206.418 deg Pitch: 2.045 deg Roll: 0.000 deg \
+ Speed: 667.795 m/s * [ -0.895 -0.445 -0.036 ] Acceleration: 396.473 m/s2 * [ 0.019 0.767 -0.641 ]
+480.35917 WEAPON_FIRED red_14 blue_2 red_14_srm_2 Engagement: 27 Start_Time: 480.35917 \
+ Launch: LLA: 00:16:05.04s 00:27:21.45e 4651.8842 m Heading: 203.041 deg Pitch: 23.858 deg Roll: 26.366 deg \
+  Speed: 265.638 m/s * [ -0.918 -0.305 -0.253 ] Acceleration: 58.499 m/s2 * [ 0.513 -0.329 -0.792 ] \
+ Target: LLA: 00:17:29.79s 00:26:36.50e 4638.5001 m Heading: 28.410 deg Pitch: 10.234 deg Roll: 87.051 deg \
+  Speed: 112.766 m/s * [ 0.913 0.370 -0.171 ] Acceleration: 12.983 m/s2 * [ 0.256 0.739 0.624 ] \
+ Truth: Slant_Range: 2953.02 m Ground_Range: 2952.98 m Down_Range: 2941.45 m Cross_Range: 260.698 m Relative_Alt: -14.0708 m \
+ Target_Track: red_14.6 \
+  Start_Time: 0.00000 Update_Time: 480.35917 Update_Count: 241 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:16:04.67s 00:27:21.58e 4648.7229 m \
+  Track: LLA: 00:17:29.63s 00:26:36.56e 4639.4232 m Flags: L3 \
+  Truth: LLA: 00:17:29.63s 00:26:36.56e 4639.414 m  Difference: 0.0270471 m  \
+  Track: Vel: 112.766 m/s Hdg: 22.0826 deg  Truth: Vel: 113.013 m/s Hdg: 29.2825 deg \
+  Track: Range: 2959.81 m Bearing: 208.076 deg Elevation: -0.193376 deg \
+  Truth: Range: 2959.82 m Bearing: 208.076 deg Elevation: -0.193555 deg
+480.58638 WEAPON_FIRED blue_2 red_14 blue_2_srm_2 Engagement: 28 Start_Time: 480.58638 \
+ Launch: LLA: 00:17:28.87s 00:26:36.88e 4643.5003 m Heading: 32.795 deg Pitch: 9.199 deg Roll: 87.019 deg \
+  Speed: 114.112 m/s * [ 0.907 0.393 -0.150 ] Acceleration: 15.225 m/s2 * [ 0.049 0.849 0.527 ] \
+ Target: LLA: 00:16:06.63s 00:27:20.91e 4666.1138 m Heading: 202.005 deg Pitch: 19.195 deg Roll: 38.241 deg \
+  Speed: 264.902 m/s * [ -0.907 -0.318 -0.274 ] Acceleration: 19.891 m/s2 * [ 0.411 -0.713 -0.569 ] \
+ Truth: Slant_Range: 2871.73 m Ground_Range: 2871.65 m Down_Range: 2862.91 m Cross_Range: -223.829 m Relative_Alt: 21.9641 m \
+ Target_Track: blue_2.22 \
+  Start_Time: 0.82353 Update_Time: 480.58638 Update_Count: 239 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: red_14 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:17:32.45s 00:26:35.44e 4619.8974 m \
+  Track: LLA: 00:16:07.03s 00:27:20.58e 4643.2739 m Flags: L3 \
+  Truth: LLA: 00:16:06.82s 00:27:20.84e 4667.9381 m  Difference: 26.764 m  \
+  Track: Vel: 271.13 m/s Hdg: 199.261 deg  Truth: Vel: 264.908 m/s Hdg: 201.838 deg \
+  Track: Range: 2974.08 m Bearing: 28.0114 deg Elevation: 0.436936 deg \
+  Truth: Range: 2983.85 m Bearing: 28.0936 deg Elevation: 0.909053 deg
+481.28570 WEAPON_MISSED CIVILIAN_1 blue_8 CIVILIAN_1_srm_1 Engagement: 26 Start_Time: 477.58570 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.770912 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:23:22.83s 00:36:21.39e 4607.6712 m Heading: 145.186 deg Pitch: 7.649 deg Roll: 0.000 deg \
+  Speed: 751.396 m/s * [ -0.814 0.566 -0.133 ] Acceleration: 414.727 m/s2 * [ -0.427 -0.575 -0.698 ] \
+ Target: LLA: 00:23:22.85s 00:36:21.36e 4608.6021 m Heading: 306.010 deg Pitch: 6.609 deg Roll: -35.679 deg \
+  Speed: 291.443 m/s * [ 0.637 -0.770 -0.028 ] Acceleration: 50.586 m/s2 * [ -0.457 -0.489 -0.743 ] \
+ Miss_Distance: 1.44058 m \
+ Weapon_Loc_ECS: [ -0.441252 0.333375 1.3302 ] m \
+ Weapon_Vel_ECS: 1032.42 m/s * [ -0.946278 -0.0906071 -0.310399 ]
+481.28570 PLATFORM_BROKEN CIVILIAN_1_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:23:22.83s 00:36:21.39e 4607.6712 m Heading: 145.186 deg Pitch: 7.649 deg Roll: 0.000 deg \
+ Speed: 751.396 m/s * [ -0.814 0.566 -0.133 ] Acceleration: 414.727 m/s2 * [ -0.427 -0.575 -0.698 ]
+484.85917 WEAPON_MISSED red_14 blue_2 red_14_srm_2 Engagement: 27 Start_Time: 480.35917 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.616214 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:17:16.70s 00:26:46.08e 4727.7553 m Heading: 204.504 deg Pitch: 3.128 deg Roll: 0.000 deg \
+  Speed: 794.643 m/s * [ -0.909 -0.414 -0.055 ] Acceleration: 491.923 m/s2 * [ -0.339 0.632 -0.697 ] \
+ Target: LLA: 00:17:16.71s 00:26:46.11e 4728.0995 m Heading: 46.428 deg Pitch: 40.593 deg Roll: 5.339 deg \
+  Speed: 103.675 m/s * [ 0.660 0.651 -0.374 ] Acceleration: 11.326 m/s2 * [ -0.576 -0.379 -0.724 ] \
+ Miss_Distance: 1.0066 m \
+ Weapon_Loc_ECS: [ -0.468352 -0.880804 0.134469 ] m \
+ Weapon_Vel_ECS: 884.374 m/s * [ -0.711171 0.279685 -0.64499 ]
+484.85917 PLATFORM_BROKEN red_14_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:17:16.70s 00:26:46.08e 4727.7553 m Heading: 204.504 deg Pitch: 3.128 deg Roll: 0.000 deg \
+ Speed: 794.643 m/s * [ -0.909 -0.414 -0.055 ] Acceleration: 491.923 m/s2 * [ -0.339 0.632 -0.697 ]
+484.88638 WEAPON_MISSED blue_2 red_14 blue_2_srm_2 Engagement: 28 Start_Time: 480.58638 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.948936 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:16:38.38s 00:27:03.05e 4763.8549 m Heading: 28.137 deg Pitch: 1.696 deg Roll: 0.000 deg \
+  Speed: 682.463 m/s * [ 0.881 0.471 -0.030 ] Acceleration: 356.345 m/s2 * [ -0.166 0.711 -0.683 ] \
+ Target: LLA: 00:16:38.38s 00:27:03.06e 4763.9506 m Heading: 200.291 deg Pitch: 1.399 deg Roll: -72.933 deg \
+  Speed: 264.877 m/s * [ -0.874 -0.486 0.023 ] Acceleration: 56.902 m/s2 * [ -0.485 0.864 -0.132 ] \
+ Miss_Distance: 0.401081 m \
+ Weapon_Loc_ECS: [ -0.0599003 0.0229808 0.395917 ] m \
+ Weapon_Vel_ECS: 947.31 m/s * [ -0.988644 0.0081723 -0.150051 ]
+484.88638 PLATFORM_BROKEN blue_2_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: blue Ps: 0 \
+ LLA: 00:16:38.38s 00:27:03.05e 4763.8549 m Heading: 28.137 deg Pitch: 1.696 deg Roll: 0.000 deg \
+ Speed: 682.463 m/s * [ 0.881 0.471 -0.030 ] Acceleration: 356.345 m/s2 * [ -0.166 0.711 -0.683 ]
+485.34169 WEAPON_FIRED red_13 blue_2 red_13_srm_1 Engagement: 29 Start_Time: 485.34169 \
+ Launch: LLA: 00:14:16.34s 00:27:52.40e 4489.7132 m Heading: 190.969 deg Pitch: 3.830 deg Roll: -102.454 deg \
+  Speed: 290.072 m/s * [ -0.959 -0.272 -0.085 ] Acceleration: 43.595 m/s2 * [ -0.182 0.887 0.425 ] \
+ Target: LLA: 00:17:15.70s 00:26:47.11e 4746.897 m Heading: 41.748 deg Pitch: 40.266 deg Roll: -9.250 deg \
+  Speed: 102.731 m/s * [ 0.650 0.640 -0.410 ] Acceleration: 8.077 m/s2 * [ -0.182 -0.570 -0.801 ] \
+ Truth: Slant_Range: 5877.14 m Ground_Range: 5871.63 m Down_Range: 5796.82 m Cross_Range: 934.292 m Relative_Alt: 254.467 m \
+ Target_Track: red_13.6 \
+  Start_Time: 0.00000 Update_Time: 485.34169 Update_Count: 243 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:14:10.12s 00:27:54.41e 4469.7971 m \
+  Track: LLA: 00:17:15.57s 00:26:47.22e 4746.2648 m Flags: L3 \
+  Truth: LLA: 00:17:15.63s 00:26:47.18e 4748.2406 m  Difference: 2.89283 m  \
+  Track: Vel: 104.974 m/s Hdg: 44.3298 deg  Truth: Vel: 102.691 m/s Hdg: 41.3195 deg \
+  Track: Range: 6073.91 m Bearing: 200.04 deg Elevation: 2.58145 deg \
+  Truth: Range: 6076.08 m Bearing: 200.043 deg Elevation: 2.59916 deg
+491.58570 WEAPON_FIRED CIVILIAN_1 blue_8 CIVILIAN_1_srm_2 Engagement: 30 Start_Time: 491.58570 \
+ Launch: LLA: 00:23:36.21s 00:35:56.59e 6944.8558 m Heading: 331.269 deg Pitch: 64.676 deg Roll: 73.956 deg \
+  Speed: 236.376 m/s * [ 0.298 -0.450 -0.841 ] Acceleration: 65.054 m/s2 * [ 0.250 0.968 0.019 ] \
+ Target: LLA: 00:22:28.50s 00:35:03.01e 4825.1776 m Heading: 303.329 deg Pitch: 20.342 deg Roll: -3.049 deg \
+  Speed: 286.344 m/s * [ 0.526 -0.795 -0.303 ] Acceleration: 15.443 m/s2 * [ -0.405 0.466 -0.787 ] \
+ Truth: Slant_Range: 3402.35 m Ground_Range: 2660.94 m Down_Range: 2622.02 m Cross_Range: -453.482 m Relative_Alt: -2120.24 m \
+ Target_Track: CIVILIAN_1.14 \
+  Start_Time: 0.60000 Update_Time: 491.58570 Update_Count: 245 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_8 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:23:39.05s 00:36:02.91e 6664.1711 m \
+  Track: LLA: 00:22:27.99s 00:35:02.25e 4786.3943 m Flags: L3 \
+  Truth: LLA: 00:22:28.13s 00:35:02.46e 4831.7501 m  Difference: 46.0142 m  \
+  Track: Vel: 287.947 m/s Hdg: 303.452 deg  Truth: Vel: 285.951 m/s Hdg: 303.188 deg \
+  Track: Range: 3438.46 m Bearing: 319.322 deg Elevation: -33.1135 deg \
+  Truth: Range: 3407.58 m Bearing: 319.361 deg Elevation: -32.5434 deg
+493.44169 WEAPON_MISSED red_13 blue_2 red_13_srm_1 Engagement: 29 Start_Time: 485.34169 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.99349 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:17:03.60s 00:26:58.31e 5168.7157 m Heading: 195.910 deg Pitch: 9.103 deg Roll: -0.000 deg \
+  Speed: 651.151 m/s * [ -0.950 -0.271 -0.158 ] Acceleration: 359.671 m/s2 * [ 0.221 0.774 -0.593 ] \
+ Target: LLA: 00:17:03.60s 00:26:58.32e 5168.8187 m Heading: 98.169 deg Pitch: 63.838 deg Roll: 65.904 deg \
+  Speed: 60.089 m/s * [ 0.231 0.578 -0.783 ] Acceleration: 6.900 m/s2 * [ -0.870 -0.100 0.483 ] \
+ Miss_Distance: 0.508007 m \
+ Weapon_Loc_ECS: [ -0.308048 -0.396349 -0.0780049 ] m \
+ Weapon_Vel_ECS: 668.822 m/s * [ -0.00333011 0.220806 -0.975312 ]
+493.44169 PLATFORM_BROKEN red_13_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:17:03.60s 00:26:58.31e 5168.7157 m Heading: 195.910 deg Pitch: 9.103 deg Roll: -0.000 deg \
+ Speed: 651.151 m/s * [ -0.950 -0.271 -0.158 ] Acceleration: 359.671 m/s2 * [ 0.221 0.774 -0.593 ]
+494.34169 WEAPON_FIRED red_13 blue_2 red_13_srm_2 Engagement: 31 Start_Time: 494.34169 \
+ Launch: LLA: 00:15:34.30s 00:27:30.32e 4902.3291 m Heading: 198.285 deg Pitch: 15.250 deg Roll: -37.318 deg \
+  Speed: 284.503 m/s * [ -0.916 -0.319 -0.243 ] Acceleration: 6.625 m/s2 * [ -0.355 0.927 0.119 ] \
+ Target: LLA: 00:17:03.25s 00:26:59.37e 5211.9537 m Heading: 104.575 deg Pitch: 64.061 deg Roll: 64.247 deg \
+  Speed: 56.372 m/s * [ 0.158 0.603 -0.782 ] Acceleration: 6.185 m/s2 * [ -0.831 -0.155 0.534 ] \
+ Truth: Slant_Range: 2913.5 m Ground_Range: 2897.07 m Down_Range: 2896.61 m Cross_Range: 51.4008 m Relative_Alt: 308.963 m \
+ Target_Track: red_13.6 \
+  Start_Time: 0.00000 Update_Time: 494.34169 Update_Count: 247 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:15:20.78s 00:27:35.27e 4790.0689 m \
+  Track: LLA: 00:17:02.98s 00:26:59.40e 5216.34 m Flags: L3 \
+  Truth: LLA: 00:17:03.25s 00:26:59.38e 5212.0438 m  Difference: 9.22512 m  \
+  Track: Vel: 63.3431 m/s Hdg: 62.337 deg  Truth: Vel: 56.3638 m/s Hdg: 104.601 deg \
+  Track: Range: 3359.25 m Bearing: 199.459 deg Elevation: 7.27513 deg \
+  Truth: Range: 3366.55 m Bearing: 199.424 deg Elevation: 7.18551 deg
+499.24169 WEAPON_MISSED red_13 blue_2 red_13_srm_2 Engagement: 31 Start_Time: 494.34169 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.166496 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:17:03.28s 00:27:04.31e 5388.1825 m Heading: 196.485 deg Pitch: 4.753 deg Roll: 0.000 deg \
+  Speed: 868.168 m/s * [ -0.956 -0.283 -0.083 ] Acceleration: 562.084 m/s2 * [ 0.074 -0.703 0.707 ] \
+ Target: LLA: 00:17:03.27s 00:27:04.30e 5388.1642 m Heading: 113.411 deg Pitch: 63.407 deg Roll: 23.928 deg \
+  Speed: 41.247 m/s * [ -0.150 0.703 -0.695 ] Acceleration: 3.281 m/s2 * [ -0.379 -0.114 0.918 ] \
+ Miss_Distance: 0.29503 m \
+ Weapon_Loc_ECS: [ 0.147341 0.0722044 0.245194 ] m \
+ Weapon_Vel_ECS: 869.065 m/s * [ 0.0832791 0.931846 -0.353169 ]
+499.24169 PLATFORM_BROKEN red_13_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:17:03.28s 00:27:04.31e 5388.1825 m Heading: 196.485 deg Pitch: 4.753 deg Roll: 0.000 deg \
+ Speed: 868.168 m/s * [ -0.956 -0.283 -0.083 ] Acceleration: 562.084 m/s2 * [ 0.074 -0.703 0.707 ]
+501.38570 WEAPON_MISSED CIVILIAN_1 blue_8 CIVILIAN_1_srm_2 Engagement: 30 Start_Time: 491.58570 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.553125 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:21:41.33s 00:34:08.67e 5967.5816 m Heading: 325.786 deg Pitch: -46.302 deg Roll: 0.000 deg \
+  Speed: 528.974 m/s * [ 0.571 -0.388 0.723 ] Acceleration: 222.253 m/s2 * [ -0.200 0.946 0.256 ] \
+ Target: LLA: 00:21:41.32s 00:34:08.68e 5967.56 m Heading: 345.916 deg Pitch: -3.968 deg Roll: 102.151 deg \
+  Speed: 236.154 m/s * [ 0.952 -0.301 0.056 ] Acceleration: 23.494 m/s2 * [ 0.523 0.608 0.597 ] \
+ Miss_Distance: 0.318475 m \
+ Weapon_Loc_ECS: [ -0.190824 0.0454503 0.250892 ] m \
+ Weapon_Vel_ECS: 400.44 m/s * [ 0.332296 0.939557 0.0825338 ]
+501.38570 PLATFORM_BROKEN CIVILIAN_1_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:21:41.33s 00:34:08.67e 5967.5816 m Heading: 325.786 deg Pitch: -46.302 deg Roll: 0.000 deg \
+ Speed: 528.974 m/s * [ 0.571 -0.388 0.723 ] Acceleration: 222.253 m/s2 * [ -0.200 0.946 0.256 ]
+523.80153 WEAPON_FIRED red_8 blue_8 red_8_srm_1 Engagement: 32 Start_Time: 523.80153 \
+ Launch: LLA: 00:20:03.86s 00:32:25.95e 7127.2133 m Heading: 256.398 deg Pitch: 73.178 deg Roll: 70.339 deg \
+  Speed: 221.058 m/s * [ -0.025 -0.277 -0.961 ] Acceleration: 9.992 m/s2 * [ -0.861 -0.259 0.437 ] \
+ Target: LLA: 00:20:08.37s 00:32:11.26e 5728.139 m Heading: 302.349 deg Pitch: -10.249 deg Roll: -0.067 deg \
+  Speed: 205.732 m/s * [ 0.522 -0.824 0.223 ] Acceleration: 1.407 m/s2 * [ 0.525 -0.843 0.117 ] \
+ Truth: Slant_Range: 1477.64 m Ground_Range: 475.343 m Down_Range: 474.538 m Cross_Range: -27.6521 m Relative_Alt: -1399.09 m \
+ Target_Track: red_8.14 \
+  Start_Time: 0.60000 Update_Time: 523.80153 Update_Count: 261 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_8 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:20:03.63s 00:32:29.36e 6810.6945 m \
+  Track: LLA: 00:20:08.05s 00:32:10.84e 5722.4711 m Flags: L3 \
+  Truth: LLA: 00:20:08.05s 00:32:10.76e 5723.974 m  Difference: 2.8419 m  \
+  Track: Vel: 203.827 m/s Hdg: 302.478 deg  Truth: Vel: 205.859 m/s Hdg: 302.348 deg \
+  Track: Range: 1237.53 m Bearing: 256.669 deg Elevation: -61.5667 deg \
+  Truth: Range: 1237.35 m Bearing: 256.701 deg Elevation: -61.4363 deg
+533.88035 WEAPON_FIRED blue_8 red_14 blue_8_srm_1 Engagement: 33 Start_Time: 533.88035 \
+ Launch: LLA: 00:19:31.30s 00:31:14.72e 5113.1399 m Heading: 303.220 deg Pitch: -17.447 deg Roll: 23.345 deg \
+  Speed: 225.239 m/s * [ 0.504 -0.797 0.333 ] Acceleration: 4.774 m/s2 * [ 0.993 0.075 0.088 ] \
+ Target: LLA: 00:17:42.88s 00:28:34.50e 3884.7075 m Heading: 124.980 deg Pitch: -49.755 deg Roll: 144.548 deg \
+  Speed: 145.106 m/s * [ -0.333 0.711 0.620 ] Acceleration: 33.214 m/s2 * [ -0.102 -0.671 0.734 ] \
+ Truth: Slant_Range: 6098.89 m Ground_Range: 5973.32 m Down_Range: 5972.89 m Cross_Range: 71.6555 m Relative_Alt: -1231.23 m \
+ Target_Track: blue_8.23 \
+  Start_Time: 0.94118 Update_Time: 533.88035 Update_Count: 266 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: red_14 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:19:33.82s 00:31:18.75e 5165.0102 m \
+  Track: LLA: 00:17:43.04s 00:28:34.94e 3884.0518 m Flags: L3 \
+  Truth: LLA: 00:17:43.01s 00:28:34.78e 3876.8121 m  Difference: 8.73483 m  \
+  Track: Vel: 145.075 m/s Hdg: 112.91 deg  Truth: Vel: 145.144 m/s Hdg: 127.436 deg \
+  Track: Range: 6239.37 m Bearing: 303.89 deg Elevation: -11.8747 deg \
+  Truth: Range: 6245.16 m Bearing: 303.87 deg Elevation: -11.9314 deg
+538.88035 WEAPON_FIRED blue_8 red_13 blue_8_srm_2 Engagement: 34 Start_Time: 538.88035 \
+ Launch: LLA: 00:19:12.11s 00:30:45.33e 4682.3249 m Heading: 311.179 deg Pitch: -12.809 deg Roll: 42.909 deg \
+  Speed: 243.805 m/s * [ 0.558 -0.770 0.311 ] Acceleration: 38.293 m/s2 * [ 0.739 0.360 -0.570 ] \
+ Target: LLA: 00:17:34.21s 00:28:21.03e 4995.0028 m Heading: 118.301 deg Pitch: -44.476 deg Roll: -71.746 deg \
+  Speed: 215.169 m/s * [ -0.364 0.605 0.708 ] Acceleration: 10.714 m/s2 * [ 0.538 0.431 0.725 ] \
+ Truth: Slant_Range: 5393.89 m Ground_Range: 5384.95 m Down_Range: 5342.45 m Cross_Range: -675.266 m Relative_Alt: 310.402 m \
+ Target_Track: blue_8.21 \
+  Start_Time: 0.82353 Update_Time: 538.88035 Update_Count: 269 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: red_13 Type: RED_COMBINED_PLATFORM_B Side: red \
+  Originator: LLA: 00:19:13.08s 00:30:46.72e 4700.1039 m \
+  Track: LLA: 00:17:34.25s 00:28:21.07e 4993.2871 m Flags: L3 \
+  Truth: LLA: 00:17:34.24s 00:28:21.08e 4993.0821 m  Difference: 0.361007 m  \
+  Track: Vel: 213.845 m/s Hdg: 121.634 deg  Truth: Vel: 215.246 m/s Hdg: 118.116 deg \
+  Track: Range: 5443.2 m Bearing: 303.983 deg Elevation: 3.06313 deg \
+  Truth: Range: 5443.17 m Bearing: 303.986 deg Elevation: 3.06098 deg
+542.33035 WEAPON_HIT blue_8 red_14 blue_8_srm_1 Engagement: 33 Start_Time: 533.88035 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.0015257 INTENDED_TARGET Damage_Factor: 1 Result: KILLED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:18:02.53s 00:28:59.98e 3139.3068 m Heading: 304.057 deg Pitch: -24.755 deg Roll: 0.000 deg \
+  Speed: 579.890 m/s * [ 0.509 -0.752 0.419 ] Acceleration: 348.024 m/s2 * [ -0.579 -0.352 -0.735 ] \
+ Target: LLA: 00:18:02.54s 00:28:59.97e 3139.3781 m Heading: 151.942 deg Pitch: -49.163 deg Roll: 82.143 deg \
+  Speed: 154.229 m/s * [ -0.408 0.516 0.753 ] Acceleration: 39.118 m/s2 * [ -0.583 -0.784 0.215 ] \
+ Miss_Distance: 0.31627 m \
+ Weapon_Loc_ECS: [ -0.0297099 0.103708 0.297302 ] m \
+ Weapon_Vel_ECS: 640.499 m/s * [ -0.420473 0.842792 -0.336011 ]
+542.33035 PLATFORM_BROKEN blue_8_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: blue Ps: 0 \
+ LLA: 00:18:02.53s 00:28:59.98e 3139.3068 m Heading: 304.057 deg Pitch: -24.755 deg Roll: 0.000 deg \
+ Speed: 579.890 m/s * [ 0.509 -0.752 0.419 ] Acceleration: 348.024 m/s2 * [ -0.579 -0.352 -0.735 ]
+542.33035 PLATFORM_BROKEN red_14 Type: RED_COMBINED_PLATFORM_B Side: red Ps: 0 \
+ LLA: 00:18:02.54s 00:28:59.97e 3139.3781 m Heading: 151.942 deg Pitch: -49.163 deg Roll: 82.143 deg \
+ Speed: 154.229 m/s * [ -0.408 0.516 0.753 ] Acceleration: 39.118 m/s2 * [ -0.583 -0.784 0.215 ]
+543.30153 WEAPON_MISSED red_8 blue_8 red_8_srm_1 Engagement: 32 Start_Time: 523.80153 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:18:54.48s 00:30:21.72e 4375.5591 m Heading: 304.771 deg Pitch: -26.509 deg Roll: 0.000 deg \
+  Speed: 238.166 m/s * [ 0.510 -0.735 0.446 ] Acceleration: 48.517 m/s2 * [ -0.863 -0.432 -0.263 ] \
+ Target: LLA: 00:18:50.56s 00:30:19.03e 4357.2433 m Heading: 296.953 deg Pitch: -29.692 deg Roll: -132.170 deg \
+  Speed: 243.934 m/s * [ 0.465 -0.768 0.441 ] Acceleration: 38.655 m/s2 * [ -0.671 -0.037 0.740 ] \
+ Miss_Distance: 147.547 m \
+ Weapon_Loc_ECS: [ -121.022 11.1234 -83.6658 ] m \
+ Weapon_Vel_ECS: 14.7544 m/s * [ -0.466273 -0.703841 0.535908 ]
+543.30153 PLATFORM_BROKEN red_8_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:18:54.48s 00:30:21.72e 4375.5591 m Heading: 304.771 deg Pitch: -26.509 deg Roll: 0.000 deg \
+ Speed: 238.166 m/s * [ 0.510 -0.735 0.446 ] Acceleration: 48.517 m/s2 * [ -0.863 -0.432 -0.263 ]
+543.80153 WEAPON_FIRED red_8 blue_8 red_8_srm_2 Engagement: 35 Start_Time: 543.80153 \
+ Launch: LLA: 00:19:29.43s 00:31:17.80e 6457.2996 m Heading: 309.774 deg Pitch: -28.371 deg Roll: 9.378 deg \
+  Speed: 191.556 m/s * [ 0.534 -0.658 0.531 ] Acceleration: 4.979 m/s2 * [ 0.826 -0.495 0.271 ] \
+ Target: LLA: 00:18:49.57s 00:30:17.21e 4322.2621 m Heading: 293.839 deg Pitch: -31.174 deg Roll: -117.912 deg \
+  Speed: 244.821 m/s * [ 0.413 -0.770 0.486 ] Acceleration: 32.569 m/s2 * [ -0.764 -0.110 0.635 ] \
+ Truth: Slant_Range: 3094.54 m Ground_Range: 2239.66 m Down_Range: 2224.79 m Cross_Range: -257.691 m Relative_Alt: -2135.43 m \
+ Target_Track: red_8.14 \
+  Start_Time: 0.60000 Update_Time: 543.80153 Update_Count: 271 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_8 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:19:33.34s 00:31:22.82e 6583.805 m \
+  Track: LLA: 00:18:49.00s 00:30:16.92e 4332.7042 m Flags: L3 \
+  Truth: LLA: 00:18:49.39s 00:30:16.89e 4315.9616 m  Difference: 20.7485 m  \
+  Track: Vel: 242.286 m/s Hdg: 303.476 deg  Truth: Vel: 244.957 m/s Hdg: 293.587 deg \
+  Track: Range: 3329.62 m Bearing: 303.758 deg Elevation: -42.5493 deg \
+  Truth: Range: 3336.46 m Bearing: 303.51 deg Elevation: -42.8324 deg
+545.78035 WEAPON_MISSED blue_8 red_13 blue_8_srm_2 Engagement: 34 Start_Time: 538.88035 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.126866 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:17:56.90s 00:28:48.56e 3834.614 m Heading: 304.511 deg Pitch: -7.844 deg Roll: 0.000 deg \
+  Speed: 688.290 m/s * [ 0.561 -0.816 0.136 ] Acceleration: 465.035 m/s2 * [ -0.683 -0.208 -0.700 ] \
+ Target: LLA: 00:17:56.90s 00:28:48.56e 3834.733 m Heading: 123.170 deg Pitch: -37.550 deg Roll: -79.396 deg \
+  Speed: 246.833 m/s * [ -0.439 0.659 0.610 ] Acceleration: 9.061 m/s2 * [ 0.262 0.081 0.962 ] \
+ Miss_Distance: 0.150186 m \
+ Weapon_Loc_ECS: [ 0.0679019 -0.113089 -0.0718055 ] m \
+ Weapon_Vel_ECS: 879.166 m/s * [ -0.830345 -0.551078 0.0827094 ]
+545.78035 PLATFORM_BROKEN blue_8_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: blue Ps: 0 \
+ LLA: 00:17:56.90s 00:28:48.56e 3834.614 m Heading: 304.511 deg Pitch: -7.844 deg Roll: 0.000 deg \
+ Speed: 688.290 m/s * [ 0.561 -0.816 0.136 ] Acceleration: 465.035 m/s2 * [ -0.683 -0.208 -0.700 ]
+551.40153 WEAPON_MISSED red_8 blue_8 red_8_srm_2 Engagement: 35 Start_Time: 543.80153 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.259811 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:18:26.26s 00:29:23.37e 3980.5414 m Heading: 297.911 deg Pitch: -20.070 deg Roll: 0.000 deg \
+  Speed: 640.688 m/s * [ 0.440 -0.830 0.343 ] Acceleration: 407.678 m/s2 * [ -0.832 0.145 0.535 ] \
+ Target: LLA: 00:18:26.27s 00:29:23.37e 3980.3695 m Heading: 294.434 deg Pitch: 41.415 deg Roll: 1.605 deg \
+  Speed: 256.498 m/s * [ 0.345 -0.771 -0.535 ] Acceleration: 59.740 m/s2 * [ -0.212 0.543 -0.812 ] \
+ Miss_Distance: 0.254695 m \
+ Weapon_Loc_ECS: [ 0.213686 0.131258 -0.0444864 ] m \
+ Weapon_Vel_ECS: 525.811 m/s * [ 0.0983515 0.0993349 0.990182 ]
+551.40153 PLATFORM_BROKEN red_8_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:18:26.26s 00:29:23.37e 3980.5414 m Heading: 297.911 deg Pitch: -20.070 deg Roll: 0.000 deg \
+ Speed: 640.688 m/s * [ 0.440 -0.830 0.343 ] Acceleration: 407.678 m/s2 * [ -0.832 0.145 0.535 ]
+555.56274 WEAPON_FIRED red_10 blue_2 red_10_srm_1 Engagement: 36 Start_Time: 555.56274 \
+ Launch: LLA: 00:17:00.73s 00:26:59.77e 3058.9386 m Heading: 116.308 deg Pitch: -10.902 deg Roll: -0.767 deg \
+  Speed: 312.361 m/s * [ -0.433 0.875 0.216 ] Acceleration: 1.002 m/s2 * [ -0.236 0.755 0.612 ] \
+ Target: LLA: 00:18:28.16s 00:29:50.33e 2254.2258 m Heading: 102.637 deg Pitch: 9.590 deg Roll: 52.958 deg \
+  Speed: 125.943 m/s * [ -0.310 0.920 -0.240 ] Acceleration: 20.650 m/s2 * [ 0.433 0.378 0.818 ] \
+ Truth: Slant_Range: 5974.85 m Ground_Range: 5920.04 m Down_Range: 5919.63 m Cross_Range: 69.8548 m Relative_Alt: -807.463 m \
+ Target_Track: red_10.5 \
+  Start_Time: 0.00000 Update_Time: 555.56274 Update_Count: 278 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:16:56.52s 00:26:51.27e 3123.5413 m \
+  Track: LLA: 00:18:28.27s 00:29:50.51e 2253.0676 m Flags: L3 \
+  Truth: LLA: 00:18:28.21s 00:29:50.49e 2255.5104 m  Difference: 3.1536 m  \
+  Track: Vel: 126.634 m/s Hdg: 110.059 deg  Truth: Vel: 125.958 m/s Hdg: 101.732 deg \
+  Track: Range: 6280.89 m Bearing: 116.95 deg Elevation: -7.99428 deg \
+  Truth: Range: 6279.01 m Bearing: 116.939 deg Elevation: -7.97417 deg
+558.56274 WEAPON_FIRED red_10 blue_8 red_10_srm_2 Engagement: 37 Start_Time: 558.56274 \
+ Launch: LLA: 00:17:13.91s 00:27:26.82e 2949.1777 m Heading: 115.978 deg Pitch: -0.712 deg Roll: 5.835 deg \
+  Speed: 312.437 m/s * [ -0.434 0.900 0.048 ] Acceleration: 2.522 m/s2 * [ -0.456 -0.175 -0.873 ] \
+ Target: LLA: 00:18:24.48s 00:29:16.58e 5332.7685 m Heading: 107.047 deg Pitch: 70.901 deg Roll: -25.293 deg \
+  Speed: 185.928 m/s * [ -0.258 0.476 -0.840 ] Acceleration: 44.510 m/s2 * [ 0.683 -0.674 -0.282 ] \
+ Truth: Slant_Range: 4681.92 m Ground_Range: 4030.5 m Down_Range: 4003.91 m Cross_Range: 462.246 m Relative_Alt: 2382.32 m \
+ Target_Track: red_10.14 \
+  Start_Time: 0.60000 Update_Time: 558.56274 Update_Count: 279 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_8 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:17:12.98s 00:27:24.89e 2952.3926 m \
+  Track: LLA: 00:18:24.53s 00:29:16.65e 5335.4775 m Flags: L3 \
+  Truth: LLA: 00:18:24.51s 00:29:16.64e 5335.75 m  Difference: 0.825803 m  \
+  Track: Vel: 187.49 m/s Hdg: 119.927 deg  Truth: Vel: 185.7 m/s Hdg: 106.822 deg \
+  Track: Range: 4740.59 m Bearing: 122.454 deg Elevation: 30.1602 deg \
+  Truth: Range: 4740.13 m Bearing: 122.449 deg Elevation: 30.1673 deg
+566.71274 WEAPON_MISSED red_10 blue_2 red_10_srm_1 Engagement: 36 Start_Time: 555.56274 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.871012 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:18:42.39s 00:30:10.73e 1237.6233 m Heading: 127.872 deg Pitch: -24.763 deg Roll: -0.000 deg \
+  Speed: 417.954 m/s * [ -0.557 0.717 0.419 ] Acceleration: 221.381 m/s2 * [ -0.516 -0.445 -0.732 ] \
+ Target: LLA: 00:18:42.39s 00:30:10.72e 1237.8917 m Heading: 167.181 deg Pitch: -40.798 deg Roll: 32.314 deg \
+  Speed: 163.456 m/s * [ -0.498 0.283 0.819 ] Acceleration: 59.942 m/s2 * [ -0.742 -0.430 -0.514 ] \
+ Miss_Distance: 0.303314 m \
+ Weapon_Loc_ECS: [ 0.0812321 0.0952968 0.27626 ] m \
+ Weapon_Vel_ECS: 298.017 m/s * [ 0.608268 -0.788258 0.0930554 ]
+566.71274 PLATFORM_BROKEN red_10_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:18:42.39s 00:30:10.73e 1237.6233 m Heading: 127.872 deg Pitch: -24.763 deg Roll: -0.000 deg \
+ Speed: 417.954 m/s * [ -0.557 0.717 0.419 ] Acceleration: 221.381 m/s2 * [ -0.516 -0.445 -0.732 ]
+567.71274 WEAPON_MISSED red_10 blue_8 red_10_srm_2 Engagement: 37 Start_Time: 558.56274 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.105625 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:18:35.78s 00:29:43.17e 5736.8108 m Heading: 120.849 deg Pitch: 26.586 deg Roll: 0.000 deg \
+  Speed: 548.231 m/s * [ -0.459 0.768 -0.448 ] Acceleration: 43.634 m/s2 * [ 0.458 -0.767 0.448 ] \
+ Target: LLA: 00:18:35.79s 00:29:43.17e 5736.7439 m Heading: 49.628 deg Pitch: -74.675 deg Roll: -110.326 deg \
+  Speed: 110.350 m/s * [ -0.016 0.493 0.870 ] Acceleration: 29.064 m/s2 * [ 0.449 -0.725 0.522 ] \
+ Miss_Distance: 0.334631 m \
+ Weapon_Loc_ECS: [ 0.0144161 0.333671 -0.0208254 ] m \
+ Weapon_Vel_ECS: 559.568 m/s * [ -0.532796 0.0756317 0.842857 ]
+567.71274 PLATFORM_BROKEN red_10_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:18:35.78s 00:29:43.17e 5736.8108 m Heading: 120.849 deg Pitch: 26.586 deg Roll: 0.000 deg \
+ Speed: 548.231 m/s * [ -0.459 0.768 -0.448 ] Acceleration: 43.634 m/s2 * [ 0.458 -0.767 0.448 ]
+600.20177 WEAPON_FIRED red_11 blue_2 red_11_srm_1 Engagement: 38 Start_Time: 600.20177 \
+ Launch: LLA: 00:18:51.95s 00:29:01.43e 3285.1737 m Heading: 108.789 deg Pitch: -18.185 deg Roll: 152.009 deg \
+  Speed: 220.191 m/s * [ -0.202 0.976 0.082 ] Acceleration: 53.341 m/s2 * [ -0.333 -0.221 0.916 ] \
+ Target: LLA: 00:20:02.63s 00:31:00.19e 130.52112 m Heading: 93.645 deg Pitch: 3.806 deg Roll: 23.266 deg \
+  Speed: 109.938 m/s * [ 0.018 0.992 0.122 ] Acceleration: 12.382 m/s2 * [ -0.662 0.101 -0.743 ] \
+ Truth: Slant_Range: 5306.59 m Ground_Range: 4266.04 m Down_Range: 4175.87 m Cross_Range: 872.462 m Relative_Alt: -3156.08 m \
+ Target_Track: red_11.5 \
+  Start_Time: 0.00000 Update_Time: 600.20177 Update_Count: 300 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:18:50.85s 00:28:54.69e 3280.1555 m \
+  Track: LLA: 00:20:02.55s 00:31:00.29e 130.93176 m Flags: L3 \
+  Truth: LLA: 00:20:02.63s 00:31:00.31e 130.07697 m  Difference: 2.55332 m  \
+  Track: Vel: 109.408 m/s Hdg: 85.7539 deg  Truth: Vel: 109.937 m/s Hdg: 93.7241 deg \
+  Track: Range: 5464.66 m Bearing: 119.556 deg Elevation: -35.21 deg \
+  Truth: Range: 5466.48 m Bearing: 119.578 deg Elevation: -35.2075 deg
+611.10177 WEAPON_MISSED red_11 blue_2 red_11_srm_1 Engagement: 38 Start_Time: 600.20177 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.746945 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:20:02.01s 00:31:39.04e 109.72346 m Heading: 107.695 deg Pitch: -31.054 deg Roll: -0.000 deg \
+  Speed: 397.685 m/s * [ -0.260 0.816 0.516 ] Acceleration: 235.531 m/s2 * [ -0.439 -0.794 0.420 ] \
+ Target: LLA: 00:20:02.01s 00:31:39.04e 109.5586 m Heading: 53.607 deg Pitch: 11.975 deg Roll: -81.796 deg \
+  Speed: 107.565 m/s * [ 0.505 0.841 -0.194 ] Acceleration: 12.117 m/s2 * [ 0.700 -0.271 0.661 ] \
+ Miss_Distance: 0.227607 m \
+ Weapon_Loc_ECS: [ 0.163553 0.144532 0.0645431 ] m \
+ Weapon_Vel_ECS: 361.64 m/s * [ 0.126702 -0.55384 0.822926 ]
+611.10177 PLATFORM_BROKEN red_11_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:20:02.01s 00:31:39.04e 109.72346 m Heading: 107.695 deg Pitch: -31.054 deg Roll: -0.000 deg \
+ Speed: 397.685 m/s * [ -0.260 0.816 0.516 ] Acceleration: 235.531 m/s2 * [ -0.439 -0.794 0.420 ]
+611.20177 WEAPON_FIRED red_11 blue_2 red_11_srm_2 Engagement: 39 Start_Time: 611.20177 \
+ Launch: LLA: 00:19:20.77s 00:30:08.10e 2048.4335 m Heading: 106.558 deg Pitch: -22.832 deg Roll: -37.372 deg \
+  Speed: 256.522 m/s * [ -0.310 0.833 0.458 ] Acceleration: 18.867 m/s2 * [ 0.633 0.651 -0.419 ] \
+ Target: LLA: 00:20:01.80s 00:31:39.39e 112.05464 m Heading: 53.549 deg Pitch: 12.190 deg Roll: -75.359 deg \
+  Speed: 107.563 m/s * [ 0.511 0.839 -0.188 ] Acceleration: 11.111 m/s2 * [ 0.708 -0.290 0.644 ] \
+ Truth: Slant_Range: 3648.36 m Ground_Range: 3091.62 m Down_Range: 3065.15 m Cross_Range: 403.63 m Relative_Alt: -1937.13 m \
+ Target_Track: red_11.5 \
+  Start_Time: 0.00000 Update_Time: 611.20177 Update_Count: 305 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:19:15.33s 00:29:55.18e 2287.0008 m \
+  Track: LLA: 00:20:02.81s 00:31:40.33e 94.919913 m Flags: L3 \
+  Truth: LLA: 00:20:01.76s 00:31:39.46e 112.50883 m  Difference: 45.5966 m  \
+  Track: Vel: 114.336 m/s Hdg: 77.6884 deg  Truth: Vel: 107.562 m/s Hdg: 52.8445 deg \
+  Track: Range: 4184.25 m Bearing: 114.161 deg Elevation: -31.6095 deg \
+  Truth: Range: 4142.88 m Bearing: 113.861 deg Elevation: -31.6757 deg
+617.40177 WEAPON_MISSED red_11 blue_2 red_11_srm_2 Engagement: 39 Start_Time: 611.20177 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.60024 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:19:49.45s 00:31:51.75e 353.29803 m Heading: 109.311 deg Pitch: -24.083 deg Roll: -0.000 deg \
+  Speed: 658.278 m/s * [ -0.302 0.862 0.408 ] Acceleration: 583.137 m/s2 * [ -0.636 -0.221 -0.740 ] \
+ Target: LLA: 00:19:49.47s 00:31:51.74e 353.39792 m Heading: 93.760 deg Pitch: 25.541 deg Roll: 88.731 deg \
+  Speed: 87.879 m/s * [ 0.301 0.868 -0.395 ] Acceleration: 27.487 m/s2 * [ -0.961 0.159 0.228 ] \
+ Miss_Distance: 0.506398 m \
+ Weapon_Loc_ECS: [ 0.0497764 0.123708 0.488526 ] m \
+ Weapon_Vel_ECS: 619.489 m/s * [ 0.523855 0.799757 -0.293199 ]
+617.40177 PLATFORM_BROKEN red_11_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 00:19:49.45s 00:31:51.75e 353.29803 m Heading: 109.311 deg Pitch: -24.083 deg Roll: -0.000 deg \
+ Speed: 658.278 m/s * [ -0.302 0.862 0.408 ] Acceleration: 583.137 m/s2 * [ -0.636 -0.221 -0.740 ]
+684.44169 WEAPON_FIRED red_13 blue_8 red_13_gun_1 Engagement: 40 Start_Time: 684.44169 \
+ Launch: LLA: 00:17:37.31s 00:31:25.75e 1419.8669 m Heading: 109.291 deg Pitch: -30.755 deg Roll: 54.625 deg \
+  Speed: 125.569 m/s * [ -0.143 0.799 0.584 ] Acceleration: 15.781 m/s2 * [ -0.994 0.058 0.090 ] \
+ Target: LLA: 00:17:40.26s 00:31:35.45e 1222.3847 m Heading: 127.492 deg Pitch: -20.488 deg Roll: 30.956 deg \
+  Speed: 124.710 m/s * [ -0.428 0.742 0.517 ] Acceleration: 22.281 m/s2 * [ -0.800 -0.065 -0.597 ] \
+ Truth: Slant_Range: 370.547 m Ground_Range: 313.533 m Down_Range: 313.243 m Cross_Range: -13.4666 m Relative_Alt: -197.49 m \
+ Target_Track: red_13.14 \
+  Start_Time: 0.60000 Update_Time: 684.44169 Update_Count: 341 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_8 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:17:37.24s 00:31:25.33e 1429.3337 m \
+  Track: LLA: 00:17:40.29s 00:31:35.49e 1221.3185 m Flags: L3 \
+  Truth: LLA: 00:17:40.29s 00:31:35.49e 1221.423 m  Difference: 0.15573 m  \
+  Track: Vel: 124.72 m/s Hdg: 118.948 deg  Truth: Vel: 124.705 m/s Hdg: 127.588 deg \
+  Track: Range: 388.524 m Bearing: 106.583 deg Elevation: -32.3725 deg \
+  Truth: Range: 388.499 m Bearing: 106.602 deg Elevation: -32.3565 deg \
+  Aux_Data: (LC_INTERCEPT_LAT:-0.294586) (LC_INTERCEPT_TIME:684.475) (LC_INTERCEPT_LON:0.526638) (LC_INTERCEPT_ALT:1212.59)
+684.87169 WEAPON_HIT red_13 blue_8 red_13_gun_1 Engagement: 40 Start_Time: 684.44169 \
+ Intercept_Pk: 0.9 Pk_Degrade: 1 Pk: 0.9 Pk_Drawn: 0.146762 INTENDED_TARGET Damage_Factor: 1 Result: KILLED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:17:40.83s 00:31:36.92e 1198.4316 m Heading: 107.501 deg Pitch: -31.590 deg Roll: 0.000 deg \
+  Speed: 936.849 m/s * [ -0.256 0.812 0.524 ] Acceleration: 219.075 m/s2 * [ 0.262 -0.831 -0.491 ] \
+ Target: LLA: 00:17:41.08s 00:31:36.78e 1195.087 m Heading: 128.398 deg Pitch: -17.660 deg Roll: 23.809 deg \
+  Speed: 124.645 m/s * [ -0.485 0.739 0.468 ] Acceleration: 18.391 m/s2 * [ -0.728 -0.004 -0.686 ] \
+ Miss_Distance: 9.49451 m \
+ Weapon_Loc_ECS: [ -2.45207 -9.11348 1.03809 ] m \
+ Weapon_Vel_ECS: 816.558 m/s * [ 0.902622 -0.199545 0.381387 ]
+684.87169 PLATFORM_BROKEN red_13_gun_1 Type: BULLET Side: red Ps: 0 \
+ LLA: 00:17:40.83s 00:31:36.92e 1198.4316 m Heading: 107.501 deg Pitch: -31.590 deg Roll: 0.000 deg \
+ Speed: 936.849 m/s * [ -0.256 0.812 0.524 ] Acceleration: 219.075 m/s2 * [ 0.262 -0.831 -0.491 ]
+684.87169 PLATFORM_BROKEN blue_8 Type: COMBINED_PLATFORM Side: blue Ps: 0 \
+ LLA: 00:17:41.08s 00:31:36.78e 1195.087 m Heading: 128.398 deg Pitch: -17.660 deg Roll: 23.809 deg \
+ Speed: 124.645 m/s * [ -0.485 0.739 0.468 ] Acceleration: 18.391 m/s2 * [ -0.728 -0.004 -0.686 ]
+726.30177 WEAPON_FIRED red_11 blue_2 red_11_gun_1 Engagement: 41 Start_Time: 726.30177 \
+ Launch: LLA: 00:20:24.73s 00:32:42.56e 2777.9178 m Heading: 216.409 deg Pitch: -22.890 deg Roll: -73.197 deg \
+  Speed: 130.557 m/s * [ -0.614 -0.662 0.430 ] Acceleration: 13.007 m/s2 * [ -0.631 0.515 0.581 ] \
+ Target: LLA: 00:20:32.21s 00:32:36.70e 2675.6355 m Heading: 238.606 deg Pitch: -10.656 deg Roll: 42.252 deg \
+  Speed: 118.128 m/s * [ -0.651 -0.634 0.418 ] Acceleration: 30.366 m/s2 * [ 0.502 -0.704 -0.503 ] \
+ Truth: Slant_Range: 310.155 m Ground_Range: 292.802 m Down_Range: 292.64 m Cross_Range: 9.74251 m Relative_Alt: -102.289 m \
+ Target_Track: red_11.5 \
+  Start_Time: 0.00000 Update_Time: 726.30177 Update_Count: 363 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_2 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 00:20:22.36s 00:32:45.26e 2827.6974 m \
+  Track: LLA: 00:20:32.66s 00:32:36.75e 2663.4613 m Flags: L3 \
+  Truth: LLA: 00:20:32.50s 00:32:36.40e 2669.8025 m  Difference: 13.4987 m  \
+  Track: Vel: 119.272 m/s Hdg: 212.796 deg  Truth: Vel: 117.771 m/s Hdg: 240.384 deg \
+  Track: Range: 443.386 m Bearing: 219.739 deg Elevation: -21.743 deg \
+  Truth: Range: 444.197 m Bearing: 221.324 deg Elevation: -20.8236 deg \
+  Aux_Data: (LC_INTERCEPT_LAT:-0.342497) (LC_INTERCEPT_TIME:726.319) (LC_INTERCEPT_LON:0.543484) (LC_INTERCEPT_ALT:2656.36)
+726.67177 WEAPON_MISSED red_11 blue_2 red_11_gun_1 Engagement: 41 Start_Time: 726.30177 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:20:33.50s 00:32:36.17e 2633.3906 m Heading: 216.103 deg Pitch: -23.437 deg Roll: 0.000 deg \
+  Speed: 965.005 m/s * [ -0.741 -0.541 0.398 ] Acceleration: 199.523 m/s2 * [ 0.755 0.551 -0.356 ] \
+ Target: LLA: 00:20:33.35s 00:32:35.45e 2653.5388 m Heading: 245.785 deg Pitch: -6.964 deg Roll: 43.834 deg \
+  Speed: 116.333 m/s * [ -0.587 -0.725 0.360 ] Acceleration: 30.374 m/s2 * [ 0.643 -0.573 -0.508 ] \
+ Miss_Distance: 30.4763 m \
+ Weapon_Loc_ECS: [ -16.0183 5.81691 25.2663 ] m \
+ Weapon_Vel_ECS: 852.588 m/s * [ 0.821994 -0.137215 0.552719 ]
+726.67177 PLATFORM_BROKEN red_11_gun_1 Type: BULLET Side: red Ps: 0 \
+ LLA: 00:20:33.50s 00:32:36.17e 2633.3906 m Heading: 216.103 deg Pitch: -23.437 deg Roll: 0.000 deg \
+ Speed: 965.005 m/s * [ -0.741 -0.541 0.398 ] Acceleration: 199.523 m/s2 * [ 0.755 0.551 -0.356 ]
+826.32330 WEAPON_FIRED RADAR_GENERIC_2 blue_4 RADAR_GENERIC_2_srm_1 Engagement: 42 Start_Time: 826.32330 \
+ Launch: LLA: 01:17:17.10s 00:04:47.15w 3620.2613 m Heading: 219.062 deg Pitch: -2.867 deg Roll: -0.301 deg \
+  Speed: 274.609 m/s * [ -0.773 -0.628 0.090 ] Acceleration: 0.317 m/s2 * [ -0.208 0.046 -0.977 ] \
+ Target: LLA: 01:19:46.31s 00:06:47.88w 3071.0638 m Heading: 218.958 deg Pitch: 5.558 deg Roll: -0.000 deg \
+  Speed: 116.118 m/s * [ -0.778 -0.629 0.000 ] Acceleration: 1.000 m/s2 * [ 0.778 0.629 -0.000 ] \
+ Truth: Slant_Range: 5939.02 m Ground_Range: 5913.32 m Down_Range: 5913.31 m Cross_Range: 9.7867 m Relative_Alt: -551.948 m \
+ Target_Track: RADAR_GENERIC_2.10 \
+  Start_Time: 0.20000 Update_Time: 826.32330 Update_Count: 413 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_4 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 01:17:16.04s 00:04:46.29w 3624.0505 m \
+  Track: LLA: 01:19:46.48s 00:06:48.01w 3071.0625 m Flags: L3 \
+  Truth: LLA: 01:19:46.48s 00:06:48.01w 3071.0625 m  Difference: 0.0803478 m  \
+  Track: Vel: 116.213 m/s Hdg: 218.958 deg  Truth: Vel: 116.059 m/s Hdg: 218.958 deg \
+  Track: Range: 5987.99 m Bearing: 219.157 deg Elevation: -5.32567 deg \
+  Truth: Range: 5987.93 m Bearing: 219.158 deg Elevation: -5.32572 deg
+837.57330 WEAPON_MISSED RADAR_GENERIC_2 blue_4 RADAR_GENERIC_2_srm_1 Engagement: 42 Start_Time: 826.32330 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.341226 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 01:20:09.43s 00:07:15.01w 3082.6458 m Heading: 225.867 deg Pitch: -3.361 deg Roll: 0.000 deg \
+  Speed: 449.706 m/s * [ -0.695 -0.716 0.059 ] Acceleration: 212.183 m/s2 * [ 0.708 -0.254 -0.659 ] \
+ Target: LLA: 01:20:09.43s 00:07:15.01w 3082.664 m Heading: 256.809 deg Pitch: 11.321 deg Roll: -23.178 deg \
+  Speed: 76.444 m/s * [ -0.136 -0.990 0.024 ] Acceleration: 4.640 m/s2 * [ -0.804 0.595 0.005 ] \
+ Miss_Distance: 0.0828961 m \
+ Weapon_Loc_ECS: [ -0.0528476 -0.0613834 -0.0176349 ] m \
+ Weapon_Vel_ECS: 390.774 m/s * [ 0.762938 -0.6452 -0.0405381 ]
+837.57330 PLATFORM_BROKEN RADAR_GENERIC_2_srm_1 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 01:20:09.43s 00:07:15.01w 3082.6458 m Heading: 225.867 deg Pitch: -3.361 deg Roll: 0.000 deg \
+ Speed: 449.706 m/s * [ -0.695 -0.716 0.059 ] Acceleration: 212.183 m/s2 * [ 0.708 -0.254 -0.659 ]
+838.32330 WEAPON_FIRED RADAR_GENERIC_2 blue_4 RADAR_GENERIC_2_srm_2 Engagement: 43 Start_Time: 838.32330 \
+ Launch: LLA: 01:18:38.93s 00:05:55.01w 3356.8701 m Heading: 227.930 deg Pitch: -1.694 deg Roll: 51.421 deg \
+  Speed: 274.616 m/s * [ -0.702 -0.709 0.066 ] Acceleration: 11.993 m/s2 * [ 0.712 -0.702 0.022 ] \
+ Target: LLA: 01:20:09.70s 00:07:16.75w 3081.3161 m Heading: 251.814 deg Pitch: 11.865 deg Roll: -30.840 deg \
+  Speed: 74.704 m/s * [ -0.180 -0.983 0.025 ] Acceleration: 6.318 m/s2 * [ -0.800 0.600 -0.002 ] \
+ Truth: Slant_Range: 3774.66 m Ground_Range: 3764.51 m Down_Range: 3745.6 m Cross_Range: -376.832 m Relative_Alt: -276.668 m \
+ Target_Track: RADAR_GENERIC_2.10 \
+  Start_Time: 0.20000 Update_Time: 838.32330 Update_Count: 419 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: blue_4 Type: COMBINED_PLATFORM Side: blue \
+  Originator: LLA: 01:18:37.97s 00:05:54.05w 3359.6539 m \
+  Track: LLA: 01:20:09.73s 00:07:16.89w 3081.2054 m Flags: L3 \
+  Truth: LLA: 01:20:09.73s 00:07:16.89w 3081.2053 m  Difference: 0.0562194 m  \
+  Track: Vel: 74.9673 m/s Hdg: 260.056 deg  Truth: Vel: 74.536 m/s Hdg: 251.418 deg \
+  Track: Range: 3820.23 m Bearing: 222.26 deg Elevation: -4.19705 deg \
+  Truth: Range: 3820.24 m Bearing: 222.26 deg Elevation: -4.19703 deg
+844.77330 WEAPON_MISSED RADAR_GENERIC_2 blue_4 RADAR_GENERIC_2_srm_2 Engagement: 43 Start_Time: 838.32330 \
+ Intercept_Pk: 0.1 Pk_Degrade: 1 Pk: 0.1 Pk_Drawn: 0.836286 INTENDED_TARGET Damage_Factor: 0 Result: MISSED \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 01:20:14.74s 00:07:27.34w 3055.8585 m Heading: 222.796 deg Pitch: -5.504 deg Roll: 0.000 deg \
+  Speed: 692.287 m/s * [ -0.730 -0.676 0.096 ] Acceleration: 512.240 m/s2 * [ 0.640 -0.336 -0.692 ] \
+ Target: LLA: 01:20:14.75s 00:07:27.34w 3056.3793 m Heading: 213.613 deg Pitch: 4.324 deg Roll: -29.933 deg \
+  Speed: 41.535 m/s * [ -0.663 -0.690 0.291 ] Acceleration: 5.676 m/s2 * [ -0.024 0.710 0.704 ] \
+ Miss_Distance: 0.525712 m \
+ Weapon_Loc_ECS: [ -0.0910377 -0.21436 0.471312 ] m \
+ Weapon_Vel_ECS: 651.693 m/s * [ 0.97522 0.0562649 0.213962 ]
+844.77330 PLATFORM_BROKEN RADAR_GENERIC_2_srm_2 Type: BLUE_SR_A2A_IR_MISSILE_BASE Side: red Ps: 0 \
+ LLA: 01:20:14.74s 00:07:27.34w 3055.8585 m Heading: 222.796 deg Pitch: -5.504 deg Roll: 0.000 deg \
+ Speed: 692.287 m/s * [ -0.730 -0.676 0.096 ] Acceleration: 512.240 m/s2 * [ 0.640 -0.336 -0.692 ]
+857.68638 WEAPON_FIRED blue_2 red_10 blue_2_gun_1 Engagement: 44 Start_Time: 857.68638 \
+ Launch: LLA: 00:26:31.80s 00:28:45.54e 2399.5972 m Heading: 0.012 deg Pitch: 42.843 deg Roll: 0.214 deg \
+  Speed: 104.635 m/s * [ 0.798 -0.000 -0.602 ] Acceleration: 0.828 m/s2 * [ -0.601 0.036 -0.798 ] \
+ Target: LLA: 00:26:26.47s 00:28:45.57e 2574.9197 m Heading: 16.007 deg Pitch: 59.293 deg Roll: 20.356 deg \
+  Speed: 104.808 m/s * [ 0.711 0.105 -0.695 ] Acceleration: 6.780 m/s2 * [ -0.777 0.375 -0.505 ] \
+ Truth: Slant_Range: 239.836 m Ground_Range: 163.658 m Down_Range: 163.655 m Cross_Range: 0.902956 m Relative_Alt: 175.32 m \
+ Target_Track: blue_2.29 \
+  Start_Time: 1.29412 Update_Time: 857.68638 Update_Count: 427 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: red_10 Type: RED_COMBINED_PLATFORM Side: red \
+  Originator: LLA: 00:26:37.07s 00:28:45.43e 2276.1825 m \
+  Track: LLA: 00:26:25.95s 00:28:45.37e 2571.2222 m Flags: L3 \
+  Truth: LLA: 00:26:26.26s 00:28:45.60e 2581.5269 m  Difference: 15.6839 m  \
+  Track: Vel: 104.626 m/s Hdg: 2.86207 deg  Truth: Vel: 104.698 m/s Hdg: 13.6819 deg \
+  Track: Range: 451.525 m Bearing: 359.658 deg Elevation: 40.7992 deg \
+  Truth: Range: 451.406 m Bearing: 0.891713 deg Elevation: 42.5638 deg \
+  Aux_Data: (LC_INTERCEPT_LAT:-0.440475) (LC_INTERCEPT_TIME:857.676) (LC_INTERCEPT_LON:0.479273) (LC_INTERCEPT_ALT:2576.89)
+857.97638 WEAPON_MISSED blue_2 red_10 blue_2_gun_1 Engagement: 44 Start_Time: 857.68638 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:26:25.14s 00:28:45.37e 2586.2052 m Heading: 358.511 deg Pitch: 42.124 deg Roll: 0.000 deg \
+  Speed: 954.660 m/s * [ 0.741 -0.019 -0.671 ] Acceleration: 207.315 m/s2 * [ -0.717 0.019 0.696 ] \
+ Target: LLA: 00:26:25.58s 00:28:45.71e 2602.0898 m Heading: 9.508 deg Pitch: 48.568 deg Roll: 6.058 deg \
+  Speed: 104.352 m/s * [ 0.708 0.110 -0.697 ] Acceleration: 3.600 m/s2 * [ 0.438 0.167 0.883 ] \
+ Miss_Distance: 23.4763 m \
+ Weapon_Loc_ECS: [ -4.09991 -10.5171 20.5845 ] m \
+ Weapon_Vel_ECS: 851.399 m/s * [ 0.981888 -0.14568 0.121137 ]
+857.97638 PLATFORM_BROKEN blue_2_gun_1 Type: BULLET Side: blue Ps: 0 \
+ LLA: 00:26:25.14s 00:28:45.37e 2586.2052 m Heading: 358.511 deg Pitch: 42.124 deg Roll: 0.000 deg \
+ Speed: 954.660 m/s * [ 0.741 -0.019 -0.671 ] Acceleration: 207.315 m/s2 * [ -0.717 0.019 0.696 ]
+859.68638 WEAPON_FIRED blue_2 red_10 blue_2_gun_2 Engagement: 45 Start_Time: 859.68638 \
+ Launch: LLA: 00:26:26.47s 00:28:45.58e 2529.3856 m Heading: 7.834 deg Pitch: 51.908 deg Roll: 22.219 deg \
+  Speed: 105.052 m/s * [ 0.748 0.030 -0.663 ] Acceleration: 10.164 m/s2 * [ -0.587 0.495 -0.641 ] \
+ Target: LLA: 00:26:21.50s 00:28:46.43e 2712.6566 m Heading: 9.197 deg Pitch: 36.396 deg Roll: -113.367 deg \
+  Speed: 103.386 m/s * [ 0.782 0.157 -0.604 ] Acceleration: 8.503 m/s2 * [ 0.604 -0.047 0.795 ] \
+ Truth: Slant_Range: 240.132 m Ground_Range: 155.163 m Down_Range: 155.079 m Cross_Range: 5.13204 m Relative_Alt: 183.269 m \
+ Target_Track: blue_2.29 \
+  Start_Time: 1.29412 Update_Time: 859.68638 Update_Count: 428 Quality: 1 Domain: air Type: P \
+  Target_Truth: Name: red_10 Type: RED_COMBINED_PLATFORM Side: red \
+  Originator: LLA: 00:26:31.69s 00:28:45.54e 2402.1708 m \
+  Track: LLA: 00:26:21.44s 00:28:46.33e 2727.6733 m Flags: L3 \
+  Truth: LLA: 00:26:21.27s 00:28:46.48e 2717.9742 m  Difference: 11.9152 m  \
+  Track: Vel: 104.644 m/s Hdg: 8.63635 deg  Truth: Vel: 103.376 m/s Hdg: 7.09892 deg \
+  Track: Range: 453.576 m Bearing: 4.43356 deg Elevation: 45.8583 deg \
+  Truth: Range: 450.596 m Bearing: 5.18101 deg Elevation: 44.4943 deg \
+  Aux_Data: (LC_INTERCEPT_LAT:-0.439228) (LC_INTERCEPT_TIME:859.677) (LC_INTERCEPT_LON:0.479545) (LC_INTERCEPT_ALT:2734.35)
+859.97638 WEAPON_MISSED blue_2 red_10 blue_2_gun_2 Engagement: 45 Start_Time: 859.68638 \
+ Intercept_Pk: 0 Pk_Degrade: 1 Pk: 0 INTENDED_TARGET Damage_Factor: 0 Result: UNKNOWN \
+ Extended_Result: Target_proximity \
+ Weapon: LLA: 00:26:20.87s 00:28:46.41e 2743.7695 m Heading: 8.413 deg Pitch: 50.753 deg Roll: -0.000 deg \
+  Speed: 954.508 m/s * [ 0.626 0.093 -0.774 ] Acceleration: 204.875 m/s2 * [ -0.602 -0.089 0.793 ] \
+ Target: LLA: 00:26:20.53s 00:28:46.62e 2735.0056 m Heading: 3.119 deg Pitch: 31.846 deg Roll: -120.184 deg \
+  Speed: 103.362 m/s * [ 0.804 0.150 -0.576 ] Acceleration: 11.641 m/s2 * [ 0.589 -0.332 0.737 ] \
+ Miss_Distance: 15.24 m \
+ Weapon_Loc_ECS: [ -4.71921 14.4039 1.5858 ] m \
+ Weapon_Vel_ECS: 855.443 m/s * [ 0.933124 0.281157 0.224122 ]
+859.97638 PLATFORM_BROKEN blue_2_gun_2 Type: BULLET Side: blue Ps: 0 \
+ LLA: 00:26:20.87s 00:28:46.41e 2743.7695 m Heading: 8.413 deg Pitch: 50.753 deg Roll: -0.000 deg \
+ Speed: 954.508 m/s * [ 0.626 0.093 -0.774 ] Acceleration: 204.875 m/s2 * [ -0.602 -0.089 0.793 ]

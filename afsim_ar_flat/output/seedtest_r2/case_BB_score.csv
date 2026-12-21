@@ -1,0 +1,14 @@
+metric,value
+weapon_fired,10
+weapon_hit,2
+weapon_missed,2
+platform_broken,12
+task_assigned,12
+local_track_initiated,37
+operating_level_changed,0
+blue_fired,2
+red_sam_fired,8
+entity_destroyed,2
+entity_names,blue_strike_1|blue_strike_2
+scored_items,helo_down
+TOTAL,-75

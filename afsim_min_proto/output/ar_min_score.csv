@@ -1,0 +1,17 @@
+item,points,count
+radar_neutralized,0,0
+s300_destroyed,75,1
+hvt_secured,250,1
+helo_down,-75,1
+safe_return,65,1
+civilian_killed,-50,1
+defeat,0,0
+TOTAL,265,0
+time,event,platform,side,rule
+199.8,BROKEN,MH47G_EXTORTION_1,blue,HELO_DOWN_-75
+257.8,BROKEN,SAM_S300VM_1,red,S300_75
+259.1,BROKEN,blue_5,blue,BLUE_LOSS
+323.8,BROKEN,HVT_KINGMAKER,red,HVT_250
+360.5,BROKEN,CIVILIAN_2,red,CIVILIAN_-50
+542.3,BROKEN,red_14,red,RED_LOSS
+684.9,BROKEN,blue_8,blue,BLUE_LOSS

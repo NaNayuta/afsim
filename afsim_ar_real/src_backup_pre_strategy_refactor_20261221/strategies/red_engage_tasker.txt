@@ -1,0 +1,67 @@
+# =============================================================================
+# 红方【完整策略】SAM 交战处理器（脚本版）
+# 挂在每个 SAM 营（AR_RED_SAM_BN）的 task_mgr 上。
+# 逻辑：周期检查本营 MasterTrackList，对进入 25nm 的敌方航迹，
+#       遍历下属发射车，用 sam 武器 FireSalvo 拦截。每个目标只交战一次。
+# 这是"按剧情骨架自研"的委方 IADS 反应式策略（对应 CMO 里脚本触发的
+# SAM 交战/EMCON 逻辑），非逐事件迁移。
+# =============================================================================
+
+processor AR_RED_ENGAGE_TASKER WSF_SCRIPT_PROCESSOR
+   script_variables
+      string wpn = "sam";
+      # 15 nm：SAM 引信 max_time_of_flight=27s，需目标进入近距离才发射，
+      # 否则弹体在追上目标前就到时自毁（WEAPON_MISSED）。
+      double engage_range = 28000.0;
+      int salvo = 2;
+      Array<bool> tgt_engaged = Array<bool>();
+   end_script_variables
+
+   script bool fireAtTrack(WsfTrack aTrack)
+      bool shot = false;
+      double rng = PLATFORM.GroundRangeTo(aTrack);
+      if (rng > engage_range)
+      {
+         return false;
+      }
+      foreach (WsfPlatform sub in PLATFORM.Subordinates())
+      {
+         WsfWeapon weapon = sub.Weapon(wpn);
+         if (weapon.IsValid() && weapon.IsTurnedOn() &&
+             (weapon.QuantityRemaining() >= salvo))
+         {
+            shot = weapon.FireSalvo(aTrack, salvo);
+            if (shot)
+            {
+               writeln(PLATFORM.Name(), " SAM ENGAGE fired at ", aTrack.TargetName(),
+                       " range=", Format.Fixed(rng,0), " t=", TIME_NOW);
+            }
+            break;
+         }
+      }
+      return shot;
+   end_script
+
+   update_interval 4 sec
+   on_update
+      int n = PLATFORM.MasterTrackList().Count();
+      while (tgt_engaged.Size() < n)
+      {
+         tgt_engaged.PushBack(false);
+      }
+      for (int i = 0; i < n; i = i + 1)
+      {
+         if (!tgt_engaged[i])
+         {
+            WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+            if (t.IsValid() && (!t.SideValid() || t.Side() != PLATFORM.Side()))
+            {
+               if (fireAtTrack(t))
+               {
+                  tgt_engaged[i] = true;
+               }
+            }
+         }
+      }
+   end_on_update
+end_processor
