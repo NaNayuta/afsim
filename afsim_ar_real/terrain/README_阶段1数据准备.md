@@ -2,6 +2,9 @@
 
 > 完成日期 2026-12-17。用户决策：地形版与平坦版**并存**，分辨率 **30 弧秒**；本阶段只做数据准备，
 > **不挂 terrain 块、不改直升机高度、不重跑四格**——阶段 2 实测须等用户另行下令。
+>
+> **2026-12-24 交付清理注记**：下表 `smoke_test/smoke.txt`、`smoke_test/smoke_stdout.txt` 及
+> `theater_dem_s16.tif.bak_geokey_fix` 已从 GitHub 交付树移除，结论与数值不变，原始文件可从 Git 历史恢复。
 
 ---
 

@@ -62,7 +62,7 @@ BA fdbeb0fba6487e59eb92cc90a354b13e   BB 8b1568d26f8c1acb4844010253d98c95
 4. **策略文件解耦重构**（12-21）：4 个派生 platform_type 只在 `strategies/base_naked.txt` 定义一次，处理器由 `$<宏:默认值>` 选中；full 格仅多 include 一个增量文件（blue/red_strategy.txt，须在 `include setup.txt` 之前）。四格差异＝AA 零 / AB 1 / BA 1 / BB 2 个策略文件；两轮验证 EVT md5 一致、零 ERROR。详见 `调研/策略文件解耦重构_单增量文件设计.md`。
 5. **Mystic 可视化打通**（12-18）：`basemap/theater_basemap.earth` 为无注释纯 XML（`#` 注释会让 osgEarth 解析失败、启动崩溃），已挂 elevation 层指向 `../terrain/theater_dem_s16.tif`；DEM 的 GeoKey 已修正。配置 `activeMap=Absolute Resolve Theater`，可看安第斯山真实起伏并回放 `.aer`。详见 `底图合成/README_底图合成说明.md`。
 6. **P0 时间轴对齐**（12-21）：蓝打击机起点 13:28N→11:00N（`laydown.txt` 两机各 route 首航点+position，删旧 11:30N 航点），投放窗口 03:57–06:40 与直升机窗口 [120,424]s 重叠、中段空窗消除；`post_score.py` 加 return_fragile 诊断（修复 return_marker→击落 3.9s 盲区）。四格×两轮 EVT md5 一致、零 ERROR。关键发现：SEAD 竞速裕度对起点距离结构性不变，保护性耦合需防区外 SEAD（P0.5 候选）。详见 `调研/P0时间轴对齐实施报告.md`。
-7. **P0.5 防区外 SEAD**（12-21）：`blue_strike_tasker` 的 `fireAt` 增加投放距离参数，雷达类滑翔弹 9→25 km（射程标定：40/30 km 全脱靶、25 km 4/5、≤20 km 5/5；"28 km 环外防区外"在本气动模型下不可实现）。BB **直升机首次存活**：buk_bn_2 弹库被防区外弹药饱和耗尽 + sam_bn_1_acq 致盲（红方拦截 2 架来袭弹）；AB 恢复 +865。锚点 `output/pre_p05_anchor/`。详见 `调研/P0时间轴对齐实施报告.md` §八。
+7. **P0.5 防区外 SEAD**（12-21）：`blue_strike_tasker` 的 `fireAt` 增加投放距离参数，雷达类滑翔弹 9→25 km（射程标定：40/30 km 全脱靶、25 km 4/5、≤20 km 5/5；"28 km 环外防区外"在本气动模型下不可实现）。BB **直升机首次存活**：buk_bn_2 弹库被防区外弹药饱和耗尽 + sam_bn_1_acq 致盲（红方拦截 2 架来袭弹）；AB 恢复 +865。锚点 `output/pre_p05_anchor（2026-12-24 已从交付树移除，可从 Git 历史恢复）/`。详见 `调研/P0时间轴对齐实施报告.md` §八。
 
 ## 六、文件结构导览（afsim_ar_real/）
 
@@ -75,8 +75,8 @@ BA fdbeb0fba6487e59eb92cc90a354b13e   BB 8b1568d26f8c1acb4844010253d98c95
 ## 七、下一步主线：复刻保真路线图（P1 扩大版制空 → P1.5 直升机叙事 → P2 EMCON → P2.5 IADS 协同 → P3）
 
 **已完成（12-21 同日）**：
-- **P0 时间轴对齐**：蓝打击机起点 13:28N→11:00N，投放窗口与直升机窗口重叠，中段空窗消除（锚点 `output/P0_anchor/`）。
-- **P0.5 防区外 SEAD**：雷达类滑翔弹投放窗 9→25 km（标定：40/30 km 全脱靶、25 km 4/5、≤20 km 5/5；28 km 环外防区外在当前气动模型下不可实现；锚点 `output/pre_p05_anchor/`）。BB **直升机首次存活**——机理是防区外弹药把 buk_bn_2 的 4 发弹库耗尽（红方拦截来袭弹 2 发）+ sam_bn_1_acq 致盲，对应原剧本 LUCAS"饱和"教义；AB 恢复满额 +865。
+- **P0 时间轴对齐**：蓝打击机起点 13:28N→11:00N，投放窗口与直升机窗口重叠，中段空窗消除（锚点 `output/P0_anchor（2026-12-24 已从交付树移除，可从 Git 历史恢复）/`）。
+- **P0.5 防区外 SEAD**：雷达类滑翔弹投放窗 9→25 km（标定：40/30 km 全脱靶、25 km 4/5、≤20 km 5/5；28 km 环外防区外在当前气动模型下不可实现；锚点 `output/pre_p05_anchor（2026-12-24 已从交付树移除，可从 Git 历史恢复）/`）。BB **直升机首次存活**——机理是防区外弹药把 buk_bn_2 的 4 发弹库耗尽（红方拦截来袭弹 2 发）+ sam_bn_1_acq 致盲，对应原剧本 LUCAS"饱和"教义；AB 恢复满额 +865。
 
 **新基线（两轮 EVT md5 一致、零 ERROR）**：AA=0、AB=+865、BA=−5075、BB=+365；净贡献 蓝 +865、红 −5075、交互 +4575（数值与旧锚点巧合相同，机理已完全不同：BB 由"事后打击"变为"饱和掩护下直升机存活"）。
 

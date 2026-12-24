@@ -2,6 +2,10 @@
 
 > 执行日期 2026-12-17。用户下令："做阶段 2"。
 > 边界：本阶段**只做隔离最小实测**；`setup.txt` 未挂 terrain 块，四格入口与 EVT/分数基线**完全未动**；阶段 3 全量接入尚未执行。
+>
+> **2026-12-24 交付清理注记**：本文引用的 `terrain/phase2/*`（探针输入与 stdout）、`case_T02_terrain.txt`、
+> `output/phase2（2026-12-24 已从交付树移除，可从 Git 历史恢复）/` 已从 GitHub 交付树移除；历史结论与数值不变，原始文件可从 Git 历史恢复。另注：本阶段
+> 用 `WSF_AIR_MOVER` 得出的"AGL=0 不会钻地"结论**不适用于旋翼机**，详见 `../调研/复刻保真缺口台账.md` §13.7。
 
 ---
 
@@ -17,7 +21,7 @@
 |---|---|---|---|
 | 高度剖面 | `terrain/phase2/altitude_probe.txt` | `terrain/phase2/probe_stdout.txt` | 三种高度语义并排，15 s 采样，量化 AGL |
 | 补充剖面 | `terrain/phase2/altitude_probe2.txt` | `terrain/phase2/probe2_stdout.txt` | 4500 ft MSL 门槛 + 150 m AGL 裕度，10 s 采样 |
-| 完整场景加载 | `case_T02_terrain.txt` | `output/phase2/` | AA 裸/裸 + terrain 块，验证加载与事件/计分影响 |
+| 完整场景加载 | `case_T02_terrain.txt` | `output/phase2（2026-12-24 已从交付树移除，可从 Git 历史恢复）/` | AA 裸/裸 + terrain 块，验证加载与事件/计分影响 |
 
 三个实验 `mission.exe` 退出码均为 **0**，无 FATAL / ERROR / 异常。
 

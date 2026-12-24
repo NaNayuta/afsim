@@ -156,7 +156,8 @@ platform_type MH47G_BASE WSF_PLATFORM
 
    # P1.5 旋翼机运动模型（HELO_MOVER）——历史卡死根因已查明：rotorcraft 需用
    # 原生 route 语法（无 navigation 子块、waypoint 带 altitude agl、终点 stop），
-   # 不能沿用 AIR_MOVER 的 route navigation + speed kts。验证见 p1.5_helo_smoke.txt。
+   # 不能沿用 AIR_MOVER 的 route navigation + speed kts。验证记录见 调研/复刻保真路线图_专家验收主线.md
+   # （原 p1.5_helo_smoke.txt 已随 GitHub 交付清理移除，可从 Git 历史恢复）。
    mover HELO_MOVER
       start_mode CRUISE
    end_mover
