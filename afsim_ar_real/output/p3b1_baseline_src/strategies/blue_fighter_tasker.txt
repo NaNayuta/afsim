@@ -1,0 +1,228 @@
+# =============================================================================
+# 蓝方【完整策略】制空战斗机交战处理器（P1-b 空战交战质量升级，脚本版）
+# 挂在 AR_BLUE_FIGHTER（F-35C / F/A-18F 舰载联队）；裸态走空壳 WSF_TASK_PROCESSOR。
+#
+# 本版相对 P1 第一版的修正（每一项都对应实测出来的缺陷，不做无依据的改动）：
+#   ① 目标白名单：只打对方战斗机（su30_*）。第一版是"任何非己方目标都打"，
+#      存在误打 HVT / 平民 / 地面阵地的通道 —— 这是误伤平民 −50 的潜在来源。
+#   ② 发射节奏：每个更新周期最多 1 发。第一版在一个周期内对所有目标各打 1 发，
+#      实测造成"00:01:00–00:01:07 七秒倾泻 20+ 发 → 双方全灭 → 随后 38 分钟空转"。
+#   ③ 交战记录改为按【目标名】索引。第一版按 MasterTrackList 下标记录，
+#      航迹增删会导致下标错位（漏打 / 重复打）。
+#   ④ 交战门限：距离带 + 前向锥 + 接近速度，剔除背离/侧向目标的无效齐射。
+#   ⑤ 射后脱离机动（BREAK 状态机）：发射后折线规避 + 高度变化，再重新进入，
+#      把"一次性对射"变成有回合的空战。
+#
+# ★ 本文件是"优化蓝方"时唯一允许改动的文件（L2 策略件）。下方 script_variables
+#   里的参数就是交替进化的抓手旋钮 —— 改它们不触碰 L1（兵力/坐标/装备）。
+#
+# 语义对应 CMO 原剧本：制空争夺（Air Supremacy is mandatory）+ Su-30 Scramble 拦截。
+# =============================================================================
+
+processor AR_BLUE_FIGHTER_TASKER WSF_SCRIPT_PROCESSOR
+   script_variables
+      # ---- 交战包线 ----
+      string bvr_wpn       = "fox3";      # 中距雷达弹（AIM-120 角色，本机用 fox3 近似）
+      double bvr_max_range = 60000.0;    # 60 km：BVR 发射上限
+      double bvr_min_range = 12000.0;    # 12 km 以内不再发射（已进入近距/规避区）
+      int    bvr_salvo     = 1;          # 每个目标单发
+      double max_bearing_deg = 70.0;     # 目标须在前方 ±70° 锥内
+      double min_closure_mps  = 120.0;   # 接近速度门限：背离/平行目标不浪费导弹
+
+      # ---- 阶段门控与节奏（B 案 L2：S1 SEAD 先行，S2 制空错峰展开）----
+      double first_engage_t     = 360.0;  # S2 制空 06:00 才开火，让 S1 SEAD 先压制防空
+      double salvo_interval_s   = 120.0;  # 每机 120 s 最多 1 发（4 发弹摊到 6–18 min）
+      double last_shot_t        = -1000.0;
+      double break_time_s       = 30.0;   # 射后脱离机动持续时间
+      double break_turn_deg     = 80.0;   # 射后折线规避转角
+      double break_alt_delta_m  = 3000.0; # 射后高度变化量（爬升/下降交替）
+      double retarget_cooldown_s = 90.0;  # 同一目标再次交火的冷却
+
+      # ---- 状态机 ----
+      int    state = 0;                   # 0=SEARCH 1=BREAK
+      double state_t = 0.0;               # 当前状态已持续时间
+      int    break_dir = 1;               # 脱离方向（左右交替，避免全部同向）
+
+      # ---- 交战记录（按目标名，不按航迹下标）----
+      Array<string> fired_names = Array<string>();
+      Array<double> fired_times = Array<double>();
+
+      # ---- 接近速度估算（只跟踪当前选中的那个目标）----
+      string  rng_name = "";
+      double  rng_range = 0.0;
+      double  rng_time = 0.0;
+
+      # ---- 脱离（P1-e 修复：战后飞回母港方向，不再沿最后航向无限外飞）----
+      double depart_delay_s  = 300.0;    # 无交战后多久脱离（B 案：留场覆盖 S4 地面窗口）
+      string depart_route    = "s1_depart_blue";
+      double last_contact_t  = -1.0;
+      bool   departed        = false;
+
+      # ---- 选目标的结果（AFSIM 脚本函数不支持 out 参数，用脚本变量回传）----
+      double  sel_range = 0.0;
+   end_script_variables
+
+   # ---------------------------------------------------------------------
+   # 目标白名单：只打对方战斗机。红方机型 = su30_*（Su-30MK2）。
+   # 刻意不把 HVT / civilian / 地面阵地列为可打目标 —— 那是"误伤平民"通道。
+   # ---------------------------------------------------------------------
+   script bool isHostileFighter(string aName)
+      return aName.StartsWith("su30_");
+   end_script
+
+   # ---------------------------------------------------------------------
+   # 是否还有敌方战斗机（用于判断"战斗是否结束"→ 触发脱离）
+   # ---------------------------------------------------------------------
+   script bool hasHostileFighter()
+      int n = PLATFORM.MasterTrackList().Count();
+      for (int i = 0; i < n; i = i + 1)
+      {
+         WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (!t.IsValid()) { continue; }
+         if (t.SideValid() && (t.Side() == PLATFORM.Side())) { continue; }
+         if (isHostileFighter(t.TargetName())) { return true; }
+      }
+      return false;
+   end_script
+
+   # ---------------------------------------------------------------------
+   # 该目标是否还在再进入冷却期内
+   # ---------------------------------------------------------------------
+   script bool inCooldown(string aName)
+      for (int k = 0; k < fired_names.Size(); k = k + 1)
+      {
+         if (fired_names[k] == aName)
+         {
+            if ((TIME_NOW - fired_times[k]) < retarget_cooldown_s)
+            {
+               return true;
+            }
+         }
+      }
+      return false;
+   end_script
+
+   # ---------------------------------------------------------------------
+   # 选目标：距离带 + 前向锥 + 冷却；取最近者
+   # ---------------------------------------------------------------------
+   script int selectTarget()
+      int    best_idx = -1;
+      double best_range = 1000000.0;
+
+      int n = PLATFORM.MasterTrackList().Count();
+      for (int i = 0; i < n; i = i + 1)
+      {
+         WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (!t.IsValid()) { continue; }
+         if (t.SideValid() && (t.Side() == PLATFORM.Side())) { continue; }
+
+         string tn = t.TargetName();
+         if (!isHostileFighter(tn)) { continue; }
+
+         double r = PLATFORM.GroundRangeTo(t);
+         if ((r > bvr_max_range) || (r < bvr_min_range)) { continue; }
+
+         double br = PLATFORM.RelativeBearingTo(t);
+         if ((br > max_bearing_deg) || (br < -max_bearing_deg)) { continue; }
+
+         if (inCooldown(tn)) { continue; }
+
+         if (r < best_range)
+         {
+            best_range = r;
+            best_idx = i;
+         }
+      }
+
+      sel_range = best_range;
+      return best_idx;
+   end_script
+
+   update_interval 2 sec
+   on_update
+      if (TIME_NOW < first_engage_t) { return; }
+      state_t = state_t + 2.0;
+
+      # ---------------- 脱离：战斗结束后飞回母港方向 ----------------
+      # P1-e 修复：射后机动使平台脱离航线跟踪，at_end_of_path remove 永不触发，
+      # 战后一路外飞。这里用 FollowRoute **重新建立航线跟踪**，飞机可见地掉头回家，
+      # 到达战区边缘后被移除。
+      if (!departed)
+      {
+         if (hasHostileFighter())
+         {
+            last_contact_t = TIME_NOW;
+         }
+         else if ((last_contact_t >= 0.0) && ((TIME_NOW - last_contact_t) > depart_delay_s))
+         {
+            departed = true;
+            PLATFORM.FollowRoute(depart_route);
+            writeln(PLATFORM.Name(), " DEPART ", depart_route, " t=", TIME_NOW);
+         }
+      }
+
+      # ---------------- BREAK：射后脱离，不发射 ----------------
+      if (state == 1)
+      {
+         if (state_t >= break_time_s)
+         {
+            # 转回原航向附近（不依赖 route 重建，避免 mover 兼容性问题）
+            PLATFORM.TurnToRelativeHeading(-break_turn_deg * break_dir);
+            state = 0;
+            state_t = 0.0;
+            writeln(PLATFORM.Name(), " FIGHTER REACQUIRE t=", TIME_NOW);
+         }
+         return;
+      }
+
+      # ---------------- SEARCH：选目标 + 发射 ----------------
+      int idx = selectTarget();
+      if (idx < 0)
+      {
+         rng_name = "";
+         return;
+      }
+
+      double r = sel_range;
+      WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(idx);
+      string tn = t.TargetName();
+
+      # 接近速度门限：只对上一周期观测到的同一目标计算；
+      # 目标换了则无历史信息，放行首接触（首次交战不该被门限卡掉）。
+      bool allow_shot = true;
+      if (tn == rng_name)
+      {
+         double dt = TIME_NOW - rng_time;
+         if (dt > 0.5)
+         {
+            double closure = (rng_range - r) / dt;
+            if (closure < min_closure_mps) { allow_shot = false; }
+         }
+      }
+      rng_name = tn;
+      rng_range = r;
+      rng_time = TIME_NOW;
+
+      if (!allow_shot) { return; }
+      if ((TIME_NOW - last_shot_t) < salvo_interval_s) { return; }
+
+      WsfWeapon w = PLATFORM.Weapon(bvr_wpn);
+      if (!w.IsValid() || w.QuantityRemaining() < bvr_salvo) { return; }
+      if (!w.FireSalvo(t, bvr_salvo)) { return; }
+      last_shot_t = TIME_NOW;
+
+      # 记录已交火目标（按名）
+      fired_names.PushBack(tn);
+      fired_times.PushBack(TIME_NOW);
+
+      # 射后脱离机动：折线规避 + 高度变化
+      break_dir = -break_dir;
+      PLATFORM.TurnToRelativeHeading(break_turn_deg * break_dir);
+      # PLATFORM.GoToAltitude(PLATFORM.Altitude() + (break_alt_delta_m * break_dir));
+      state = 1;
+      state_t = 0.0;
+
+      writeln(PLATFORM.Name(), " FIGHTER ENGAGE ", tn,
+              " range=", Format.Fixed(r, 0), " t=", TIME_NOW);
+   end_on_update
+end_processor

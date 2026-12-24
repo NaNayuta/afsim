@@ -1,0 +1,963 @@
+mission:
+    WSF Version: 2.9.0 02-25-2022
+    Built: Feb 25 2022 08:12:40
+Plugin API version info:
+    Version: 2.9
+    Compiler: win_1916_64bit_release-hwe
+Plugins Loaded:
+    wsf_alternate_locations.dll, wsf_coverage.dll, wsf_iads_c2.dll, wsf_prompt.dll, wsf_scenario_analyzer.dll, wsf_scenario_analyzer_iads_c2.dll, wsf_air_combat.dll, wsf_annotation.dll, wsf_argo8.dll, wsf_brawler.dll, wsf_fires.dll, wsf_multiresolution.dll, wsf_oms_uci.dll, wsf_p6dof.dll, wsf_six_dof.dll, wsf_sosm.dll
+Extensions Included: 
+    sensor_plot_lib, wsf_cyber, wsf_grammar_check, wsf_l16, wsf_mil, wsf_mil_parser, wsf_mtt, wsf_nx, wsf_parser, wsf_ripr, wsf_space, wsf_weapon_server, wsf_simdis
+
+Loading simulation input.
+***** WARNING: 'allow_incidental_damage' has been deprecated.
+    Use 'incidental_damage_allowed true'.
+    Location: 'weapons\agm\blue_gps_bomb_2.txt', line 68, near column 26
+***** WARNING: 'allow_incidental_damage' has been deprecated.
+    Use 'incidental_damage_allowed true'.
+    Location: 'weapons\agm\blue_gps_bomb_1.txt', line 70, near column 26
+Loading simulation input complete.
+    Elapsed Wall Clock Time: 0.623097
+    Elapsed Processor Time : 0.125
+Initializing simulation.
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_btr_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_bmp_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_manpads_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_manpads_2
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_igla_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_igla_2
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_ambush_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_ground_ambush_2
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: p3_ven_grd_01
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: p3_ven_grd_04
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: p3_ven_grd_07
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: p3_ven_grd_10
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: p3_ven_grd_13
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: p3_ven_grd_16
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: blue_standoff_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: blue_standoff_2
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_standoff_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: red_standoff_2
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: rq170_sentinel
+    Processor: data_mgr
+Initializing simulation complete.
+    Elapsed Wall Clock Time: 0.0593737
+    Elapsed Processor Time : 0.03125
+Starting simulation.
+CMO_MSG START_AUTH: FLASH TRAFFIC // TOP SECRET. FROM: COMUSNAVSO TO: ADMIRAL, CSG-12. SUBJ: ACTIVATION ORDER - OPERATION ABSOLUTE RESOLVE. REMINDER: HVT KINGMAKER MUST BE SECURED ALIVE. COLLATERAL DAMAGE MUST BE MINIMIZED. t=0
+S1_ALERT TRIGGER t=52 -> ACQ ON, launch in 60 s
+CMO_MSG SCRAMBLE_DETECTED: INTEL ALERT: High energy radar spikes detected! Enemy fighters are taxiing at El Libertador Air Base. SCRAMBLE DETECTED! t=52
+S1_ALERT ACQ_ON sam_bn_1_acq t=52
+S1_ALERT ACQ_ON sam_bn_2_acq t=52
+S1_ALERT ACQ_ON buk_bn_1_acq t=52
+S1_ALERT ACQ_ON buk_bn_2_acq t=52
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: f35c_razer_1
+    Processor: data_mgr
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=66562 t=60
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: f18f_victory_1
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: f35c_razer_2
+    Processor: data_mgr
+***** WARNING: Undefined radar signature.
+    Platform: blue_standoff_1_standoff_1
+    Platform Type: MEDIUM_RANGE_RADAR_MISSILE
+    Using default.
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: f35c_razer_3
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: f35c_razer_4
+    Processor: data_mgr
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: f18f_victory_2
+    Processor: data_mgr
+red_standoff_1 STANDOFF fired at blue_strike_1 range=20201 t=96
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: su30_cap_1
+    Processor: data_mgr
+S1_ALERT LAUNCH su30_cap_1 route=s1_cap_1 t=112
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: su30_cap_2
+    Processor: data_mgr
+S1_ALERT LAUNCH su30_cap_2 route=s1_cap_2 t=112
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: su30_cap_3
+    Processor: data_mgr
+S1_ALERT LAUNCH su30_cap_3 route=s1_cap_3 t=112
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: su30_cap_4
+    Processor: data_mgr
+S1_ALERT LAUNCH su30_cap_4 route=s1_cap_4 t=112
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: su30_scramble_1
+    Processor: data_mgr
+S1_ALERT LAUNCH su30_scramble_1 route=s1_scramble_1 t=112
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: su30_scramble_2
+    Processor: data_mgr
+S1_ALERT LAUNCH su30_scramble_2 route=s1_scramble_2 t=112
+***** WARNING: Track processor will not report tracks as it has no external communication links.
+    Platform: su30_scramble_3
+    Processor: data_mgr
+S1_ALERT LAUNCH su30_scramble_3 route=s1_scramble_3 t=112
+***** WARNING: Message timed out.
+    T = 153.654
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 93.6538
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: sam_bn_2
+blue_standoff_2 STANDOFF fired at su30_cap_3 range=83035 t=168
+blue_strike_1 STRIKE fired blue_glide_bomb_1 at red_ew_radar t=168
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_standoff_2_standoff_1
+    Platform Type: MEDIUM_RANGE_RADAR_MISSILE
+    Using default.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_glide_bomb_1_1
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+***** WARNING: Message timed out.
+    T = 183.694
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 123.694
+    Message Type: WSF_TASK_CANCEL_MESSAGE
+    Recipient: sam_bn_2
+red_standoff_2 STANDOFF fired at blue_strike_1 range=58809 t=204
+EMCON_OFF sam_bn_1 t=204
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+blue_strike_2 STRIKE fired blue_glide_bomb_1 at buk_bn_2_acq t=211
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_glide_bomb_1_1
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+EMCON_OFF buk_bn_2 t=216
+blue_strike_1 STRIKE fired blue_glide_bomb_1 at sam_bn_1_acq t=219
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_glide_bomb_1_2
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+EMCON_ON sam_bn_1 t=234
+EMCON_ON buk_bn_2 t=246
+EMCON_OFF buk_bn_1 t=248
+EMCON_OFF sam_bn_2 t=252
+EMCON_OFF sam_bn_1 t=254
+blue_strike_1 STRIKE fired blue_glide_bomb_1 at buk_bn_1_acq t=264
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+EMCON_OFF buk_bn_2 t=266
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=42512 t=270
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_glide_bomb_1_3
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+***** WARNING: Undefined radar signature.
+    Platform: blue_standoff_1_standoff_2
+    Platform Type: MEDIUM_RANGE_RADAR_MISSILE
+    Using default.
+buk_bn_2 MED_SAM ENGAGE fired at blue_strike_2_blue_glide_bomb_1_1 range=11239 t=276
+EMCON_ON buk_bn_1 t=278
+blue_strike_2 STRIKE fired blue_gps_bomb_2 at buk_bn_2 t=280
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+EMCON_ON sam_bn_2 t=282
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_gps_bomb_2_1
+    Platform Type: BLUE_GPS_BOMB_2
+    Using default.
+EMCON_ON sam_bn_1 t=284
+sam_bn_1 SAM ENGAGE fired at blue_strike_1_blue_glide_bomb_1_1 range=12178 t=296
+EMCON_ON buk_bn_2 t=296
+EMCON_OFF buk_bn_1 t=298
+EMCON_OFF sam_bn_2 t=302
+EMCON_OFF sam_bn_1 t=304
+red_standoff_1 STANDOFF fired at f35c_razer_2 range=21091 t=306
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+blue_strike_1 STRIKE fired blue_gps_bomb_2 at sam_bn_1 t=309
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_gps_bomb_2_1
+    Platform Type: BLUE_GPS_BOMB_2
+    Using default.
+***** WARNING: Message timed out.
+    T = 311.39
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 251.39
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: buk_bn_2
+***** WARNING: Message timed out.
+    T = 311.39
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 251.39
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: buk_bn_1
+***** WARNING: Message timed out.
+    T = 311.4
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 251.4
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: sam_bn_1
+***** WARNING: Message timed out.
+    T = 311.4
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 251.4
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: sam_bn_2
+***** WARNING: Message timed out.
+    T = 313.295
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 253.295
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: sam_bn_1
+***** WARNING: Message timed out.
+    T = 313.295
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 253.295
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: buk_bn_1
+***** WARNING: Message timed out.
+    T = 313.305
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 253.305
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: buk_bn_2
+***** WARNING: Message timed out.
+    T = 313.305
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 253.305
+    Message Type: WSF_TASK_ASSIGN_MESSAGE
+    Recipient: sam_bn_2
+***** WARNING: Sensor does not report anything.
+    Platform: mh47_extortion_1
+    Sensor: hvt_marker
+    Mode: default
+***** WARNING: Sensor does not report anything.
+    Platform: mh47_extortion_1
+    Sensor: return_marker
+    Mode: default
+S3_GATE RELEASED dead_acq=1 su30_up=7 add_ok=1 follow_ok=1 t=318
+[TMP-ALT] t=318 lat=10.75000 lon=-66.86667 msl=120.0 terr=-261.0 agl=381.0 d_lz=33632
+EMCON_ON buk_bn_1 t=328
+[TMP-ALT] t=328 lat=10.74437 lon=-66.86732 msl=139.0 terr=-258.4 agl=397.4 d_lz=33001
+EMCON_ON sam_bn_2 t=332
+blue_strike_2 STRIKE fired blue_glide_bomb_1 at sam_bn_2_acq t=337
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=338 lat=10.73748 lon=-66.86810 msl=174.0 terr=-254.0 agl=428.0 d_lz=32230
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_glide_bomb_1_2
+    Platform Type: BLUE_GLIDE_BOMB_1
+    Using default.
+[TMP-ALT] t=348 lat=10.73060 lon=-66.86889 msl=221.1 terr=-248.8 agl=469.8 d_lz=31460
+blue_strike_1 STRIKE fired blue_gps_bomb_1 at buk_bn_1 t=354
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_1_blue_gps_bomb_1_1
+    Platform Type: BLUE_GPS_BOMB_1
+    Using default.
+[TMP-ALT] t=358 lat=10.72371 lon=-66.86968 msl=277.4 terr=-243.7 agl=521.1 d_lz=30690
+f35c_razer_1 FIGHTER ENGAGE su30_scramble_3 range=23674 t=360
+f35c_razer_2 FIGHTER ENGAGE su30_scramble_3 range=23134 t=360
+f35c_razer_3 FIGHTER ENGAGE su30_scramble_3 range=13667 t=360
+f35c_razer_4 FIGHTER ENGAGE su30_scramble_3 range=21474 t=360
+f18f_victory_2 FIGHTER ENGAGE su30_scramble_3 range=15331 t=360
+su30_scramble_1 FIGHTER ENGAGE f18f_victory_2 range=17544 t=360
+su30_scramble_2 FIGHTER ENGAGE f18f_victory_2 range=19586 t=360
+su30_scramble_3 FIGHTER ENGAGE f35c_razer_3 range=13668 t=360
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f18f_victory_1 FIGHTER ENGAGE su30_scramble_3 range=24129 t=361
+***** WARNING: Message timed out.
+    T = 361.45
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 301.45
+    Message Type: WSF_TASK_CANCEL_MESSAGE
+    Recipient: sam_bn_2
+***** WARNING: Message timed out.
+    T = 361.45
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 301.45
+    Message Type: WSF_TASK_CANCEL_MESSAGE
+    Recipient: sam_bn_1
+***** WARNING: Message timed out.
+    T = 361.45
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 301.45
+    Message Type: WSF_TASK_CANCEL_MESSAGE
+    Recipient: buk_bn_1
+***** WARNING: Message timed out.
+    T = 361.45
+    Platform: red_iads_cmdr
+    Task Manager: task_mgr
+    Sent At: 301.45
+    Message Type: WSF_TASK_CANCEL_MESSAGE
+    Recipient: buk_bn_2
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+su30_cap_3 FIGHTER ENGAGE f35c_razer_2 range=31803 t=364
+su30_cap_4 FIGHTER ENGAGE f35c_razer_2 range=14683 t=364
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: f35c_razer_2_fox3_1
+    Platform Type: MEDIUM_RANGE_RADAR_MISSILE
+    Using default.
+EMCON_OFF sam_bn_2 t=366
+su30_cap_1 FIGHTER ENGAGE f18f_victory_1 range=40366 t=366
+su30_cap_2 FIGHTER ENGAGE f35c_razer_1 range=23800 t=366
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+sam_bn_2 SAM ENGAGE fired at blue_strike_2_blue_glide_bomb_1_2 range=17026 t=368
+[TMP-ALT] t=368 lat=10.71683 lon=-66.87047 msl=341.6 terr=-238.7 agl=580.3 d_lz=29919
+sam_bn_2 SAM ENGAGE fired at blue_strike_2_blue_glide_bomb_1_2 range=17026 t=376
+blue_standoff_2 STANDOFF fired at su30_scramble_2 range=75683 t=378
+[TMP-ALT] t=378 lat=10.70994 lon=-66.87126 msl=412.2 terr=-233.6 agl=645.8 d_lz=29148
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+T=379 Weapon Engagement; Start Time: 368.5; Elapsed Time: 10.5, Serial: 32
+ Weapon Name      : sam_bn_2_lnch_sam_1
+ Target Name      : blue_strike_2_blue_glide_bomb_1_2
+ Weapon Loc       : 10:26:16.7n 66:53:55.6w 5199.5501
+ Target Loc       : 10:26:16.7n 66:53:55.6w 5199.5747
+ Weapon Launch Loc: 10:19:05.0n 66:52:21.1w 807.12109
+ Target Launch Loc: 10:28:03.0n 66:54:19.3w 6264.6117
+ Miss Distance    : 0.0642569
+ Pk               : 0.7
+ Pk Degrade       : 1
+ Heading          : Weapon: -12.0048, Target: 167.669, Diff=-179.673
+ Speed            : Weapon: 1359.68, Target: 257.878
+ Range            : 4.79754
+T=383.2 Weapon Engagement; Start Time: 373.5; Elapsed Time: 9.7, Serial: 33
+ Weapon Name      : sam_bn_2_lnch_sam_2
+ Target Name      : blue_strike_2_blue_glide_bomb_1_2
+ Weapon Loc       : 10:25:43.9n 66:53:48.3w 4864.3589
+ Target Loc       : 10:25:43.9n 66:53:48.3w 4864.3125
+ Weapon Launch Loc: 10:19:05.0n 66:52:21.1w 807.12109
+ Target Launch Loc: 10:28:03.0n 66:54:19.3w 6264.6117
+ Miss Distance    : 0.0524436
+ Pk               : 0.7
+ Pk Degrade       : 1
+ Heading          : Weapon: -12.1601, Target: 167.672, Diff=-179.832
+ Speed            : Weapon: 1359.68, Target: 261.734
+ Range            : 3.98922
+T=385.75 Weapon Engagement; Start Time: 376.5; Elapsed Time: 9.25, Serial: 34
+ Weapon Name      : sam_bn_2_lnch_sam_3
+ Target Name      : blue_strike_2_blue_glide_bomb_1_2
+ Weapon Loc       : 10:25:24.0n 66:53:43.9w 4660.9209
+ Target Loc       : 10:25:24.0n 66:53:43.9w 4660.8601
+ Weapon Launch Loc: 10:19:05.0n 66:52:21.1w 807.12109
+ Target Launch Loc: 10:28:03.0n 66:54:19.3w 6264.6117
+ Miss Distance    : 0.0729797
+ Pk               : 0.7
+ Pk Degrade       : 1
+ Heading          : Weapon: -12.1512, Target: 167.674, Diff=-179.826
+ Speed            : Weapon: 1359.68, Target: 264.097
+ Range            : 59.9646
+[TMP-ALT] t=388 lat=10.70306 lon=-66.87205 msl=487.6 terr=-227.3 agl=714.9 d_lz=28378
+f35c_razer_1 FIGHTER REACQUIRE t=390
+f35c_razer_2 FIGHTER REACQUIRE t=390
+f35c_razer_3 FIGHTER REACQUIRE t=390
+f35c_razer_4 FIGHTER REACQUIRE t=390
+f18f_victory_2 FIGHTER REACQUIRE t=390
+su30_scramble_1 FIGHTER REACQUIRE t=390
+su30_scramble_2 FIGHTER REACQUIRE t=390
+f18f_victory_1 FIGHTER REACQUIRE t=391
+su30_cap_3 FIGHTER REACQUIRE t=394
+su30_cap_4 FIGHTER REACQUIRE t=394
+EMCON_ON sam_bn_2 t=396
+su30_cap_1 FIGHTER REACQUIRE t=396
+su30_cap_2 FIGHTER REACQUIRE t=396
+[TMP-ALT] t=398 lat=10.69617 lon=-66.87284 msl=567.0 terr=-219.8 agl=786.8 d_lz=27607
+blue_strike_2 STRIKE fired blue_gps_bomb_1 at sam_bn_2 t=400
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: Undefined radar signature.
+    Platform: blue_strike_2_blue_gps_bomb_1_1
+    Platform Type: BLUE_GPS_BOMB_1
+    Using default.
+***** WARNING: Undefined radar signature.
+    Platform: blue_standoff_2_standoff_2
+    Platform Type: MEDIUM_RANGE_RADAR_MISSILE
+    Using default.
+[TMP-ALT] t=408 lat=10.68929 lon=-66.87363 msl=649.5 terr=-211.1 agl=860.6 d_lz=26837
+red_standoff_2 STANDOFF fired at blue_strike_2_blue_gps_bomb_2_1 range=19356 t=414
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=418 lat=10.68240 lon=-66.87442 msl=734.4 terr=-201.3 agl=935.7 d_lz=26066
+EMCON_OFF sam_bn_2 t=422
+[TMP-ALT] t=428 lat=10.67552 lon=-66.87521 msl=821.3 terr=-189.1 agl=1010.4 d_lz=25295
+[TMP-ALT] t=438 lat=10.66863 lon=-66.87600 msl=909.6 terr=-168.4 agl=1078.0 d_lz=24525
+[TMP-ALT] t=448 lat=10.66175 lon=-66.87679 msl=996.3 terr=-132.4 agl=1128.7 d_lz=23754
+[TMP-ALT] t=458 lat=10.65487 lon=-66.87758 msl=1073.6 terr=-121.2 agl=1194.8 d_lz=22984
+[TMP-ALT] t=468 lat=10.64798 lon=-66.87837 msl=1134.9 terr=-124.3 agl=1259.3 d_lz=22213
+[TMP-ALT] t=478 lat=10.64110 lon=-66.87916 msl=1159.2 terr=-87.8 agl=1247.0 d_lz=21443
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=44883 t=480
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=488 lat=10.63421 lon=-66.87995 msl=1158.0 terr=-74.0 agl=1231.9 d_lz=20672
+[TMP-ALT] t=498 lat=10.62733 lon=-66.88074 msl=1156.9 terr=-63.5 agl=1220.4 d_lz=19902
+[TMP-ALT] t=508 lat=10.62044 lon=-66.88153 msl=1156.4 terr=-25.6 agl=1181.9 d_lz=19131
+red_standoff_1 STANDOFF fired at blue_standoff_1 range=45150 t=516
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=518 lat=10.61356 lon=-66.88232 msl=1156.1 terr=65.3 agl=1090.8 d_lz=18361
+[TMP-ALT] t=528 lat=10.60667 lon=-66.88311 msl=1155.9 terr=207.9 agl=948.0 d_lz=17590
+[TMP-ALT] t=538 lat=10.59979 lon=-66.88390 msl=1155.8 terr=367.6 agl=788.2 d_lz=16820
+[TMP-ALT] t=548 lat=10.59291 lon=-66.88469 msl=1155.8 terr=507.9 agl=647.9 d_lz=16049
+[TMP-ALT] t=558 lat=10.58602 lon=-66.88548 msl=1155.8 terr=740.1 agl=415.7 d_lz=15278
+[TMP-ALT] t=568 lat=10.57914 lon=-66.88628 msl=1155.7 terr=1019.3 agl=136.5 d_lz=14508
+[TMP-ALT] t=578 lat=10.57225 lon=-66.88707 msl=1155.7 terr=1291.4 agl=-135.6 d_lz=13737
+blue_standoff_2 STANDOFF fired at red_standoff_2 range=43884 t=588
+[TMP-ALT] t=588 lat=10.56537 lon=-66.88786 msl=1155.7 terr=1500.1 agl=-344.4 d_lz=12967
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=598 lat=10.55849 lon=-66.88865 msl=1155.7 terr=1584.5 agl=-428.8 d_lz=12196
+p3_ven_grd_01 P3_SKIRMISH fired at blue_strike_2 range=9363 t=600
+red_ground_ambush_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=8385 t=600
+[TMP-ALT] t=608 lat=10.55160 lon=-66.88945 msl=1155.7 terr=1812.9 agl=-657.2 d_lz=11426
+[TMP-ALT] t=618 lat=10.54472 lon=-66.89024 msl=1155.7 terr=1839.2 agl=-683.5 d_lz=10655
+red_standoff_2 STANDOFF fired at blue_standoff_2 range=37456 t=624
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=628 lat=10.53783 lon=-66.89103 msl=1155.7 terr=1649.9 agl=-494.2 d_lz=9885
+[TMP-ALT] t=638 lat=10.53095 lon=-66.89183 msl=1155.7 terr=1388.8 agl=-233.1 d_lz=9114
+[TMP-ALT] t=648 lat=10.52407 lon=-66.89262 msl=1155.7 terr=1201.5 agl=-45.8 d_lz=8344
+red_ground_igla_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=8153 t=656
+[TMP-ALT] t=658 lat=10.51718 lon=-66.89342 msl=1155.7 terr=1002.0 agl=153.7 d_lz=7573
+red_ground_btr_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=8998 t=664
+[TMP-ALT] t=668 lat=10.51030 lon=-66.89421 msl=1155.7 terr=926.0 agl=229.7 d_lz=6803
+[TMP-ALT] t=678 lat=10.50341 lon=-66.89501 msl=1155.7 terr=893.9 agl=261.8 d_lz=6032
+red_ground_manpads_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=8877 t=680
+[TMP-ALT] t=688 lat=10.49653 lon=-66.89580 msl=1155.7 terr=883.4 agl=272.3 d_lz=5262
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=46447 t=690
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=698 lat=10.48965 lon=-66.89660 msl=1155.7 terr=883.5 agl=272.3 d_lz=4491
+[TMP-ALT] t=708 lat=10.48276 lon=-66.89740 msl=1155.7 terr=894.2 agl=261.5 d_lz=3721
+[TMP-ALT] t=718 lat=10.47588 lon=-66.89820 msl=1155.7 terr=923.9 agl=231.8 d_lz=2950
+red_standoff_1 STANDOFF fired at blue_strike_1 range=11840 t=726
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=728 lat=10.46900 lon=-66.89900 msl=1155.7 terr=956.9 agl=198.8 d_lz=2179
+mh47_extortion_1 MILESTONE arrived LZ t=732
+CMO_MSG LZ_TOUCHDOWN: Extortion 1, touchdown confirmed at LZ Fuerte Tiuna. The clock is running. Hold position for 15 mikes. Out. t=732
+[TMP-ALT] t=738 lat=10.46211 lon=-66.89980 msl=1155.7 terr=1005.5 agl=150.2 d_lz=1409
+[TMP-ALT] t=748 lat=10.45523 lon=-66.90060 msl=1155.7 terr=1034.7 agl=121.0 d_lz=638
+[TMP-ALT] t=758 lat=10.44899 lon=-66.90138 msl=1155.1 terr=1041.2 agl=113.8 d_lz=62
+[TMP-ALT] t=768 lat=10.45463 lon=-66.90136 msl=1143.8 terr=1025.4 agl=118.4 d_lz=567
+[TMP-ALT] t=778 lat=10.46095 lon=-66.90154 msl=1133.8 terr=997.8 agl=136.0 d_lz=1271
+[TMP-ALT] t=788 lat=10.45705 lon=-66.90623 msl=1109.7 terr=959.4 agl=150.3 d_lz=1002
+blue_standoff_2 STANDOFF fired at red_standoff_2 range=9058 t=798
+[TMP-ALT] t=798 lat=10.45228 lon=-66.91130 msl=1080.6 terr=932.1 agl=148.5 d_lz=1157
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=808 lat=10.44768 lon=-66.91374 msl=1063.4 terr=957.9 agl=105.5 d_lz=1402
+[TMP-ALT] t=818 lat=10.44362 lon=-66.90813 msl=1070.6 terr=1025.7 agl=44.9 d_lz=1007
+[TMP-ALT] t=828 lat=10.43959 lon=-66.90244 msl=1095.9 terr=1138.7 agl=-42.7 d_lz=1113
+red_standoff_2 STANDOFF fired at blue_standoff_2 range=17178 t=834
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+red_ground_igla_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=6481 t=836
+[TMP-ALT] t=838 lat=10.44128 lon=-66.89712 msl=1119.0 terr=1133.5 agl=-14.5 d_lz=1027
+red_ground_btr_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=1638 t=844
+[TMP-ALT] t=848 lat=10.44604 lon=-66.89204 msl=1112.1 terr=1032.7 agl=79.5 d_lz=1097
+[TMP-ALT] t=858 lat=10.45071 lon=-66.88815 msl=1103.6 terr=960.3 agl=143.3 d_lz=1465
+red_ground_manpads_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=3518 t=860
+[TMP-ALT] t=868 lat=10.45479 lon=-66.89352 msl=1114.2 terr=997.9 agl=116.3 d_lz=1041
+[TMP-ALT] t=878 lat=10.45883 lon=-66.89921 msl=1121.7 terr=1032.8 agl=88.8 d_lz=1059
+[TMP-ALT] t=888 lat=10.45849 lon=-66.90463 msl=1118.0 terr=977.7 agl=140.4 d_lz=1064
+[TMP-ALT] t=898 lat=10.45373 lon=-66.90972 msl=1094.8 terr=933.8 agl=161.0 d_lz=1049
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=45771 t=900
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=908 lat=10.44901 lon=-66.91457 msl=1077.8 terr=940.2 agl=137.6 d_lz=1480
+[TMP-ALT] t=918 lat=10.44488 lon=-66.90996 msl=1084.5 terr=1002.7 agl=81.8 d_lz=1096
+[TMP-ALT] t=928 lat=10.44086 lon=-66.90426 msl=1109.4 terr=1105.8 agl=3.6 d_lz=1020
+red_standoff_1 STANDOFF fired at blue_strike_2 range=8438 t=936
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=938 lat=10.43974 lon=-66.89874 msl=1143.2 terr=1154.1 agl=-10.9 d_lz=1124
+[TMP-ALT] t=948 lat=10.44450 lon=-66.89367 msl=1148.4 terr=1067.9 agl=80.5 d_lz=1013
+[TMP-ALT] t=958 lat=10.44926 lon=-66.88858 msl=1128.1 terr=970.0 agl=158.1 d_lz=1411
+[TMP-ALT] t=968 lat=10.45348 lon=-66.89161 msl=1122.6 terr=980.5 agl=142.2 d_lz=1160
+[TMP-ALT] t=978 lat=10.45751 lon=-66.89731 msl=1124.6 terr=1026.2 agl=98.4 d_lz=990
+[TMP-ALT] t=988 lat=10.46002 lon=-66.90294 msl=1124.1 terr=988.3 agl=135.8 d_lz=1181
+[TMP-ALT] t=998 lat=10.45534 lon=-66.90802 msl=1103.9 terr=939.1 agl=164.7 d_lz=991
+T = 1000.000
+blue_standoff_2 STANDOFF fired at red_standoff_2 range=63384 t=1008
+[TMP-ALT] t=1008 lat=10.45058 lon=-66.91311 msl=1082.7 terr=931.2 agl=151.5 d_lz=1322
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+red_ground_igla_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=5185 t=1016
+[TMP-ALT] t=1018 lat=10.44623 lon=-66.91181 msl=1081.8 terr=980.7 agl=101.1 d_lz=1229
+red_ground_btr_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=1164 t=1024
+[TMP-ALT] t=1028 lat=10.44219 lon=-66.90614 msl=1101.8 terr=1067.4 agl=34.4 d_lz=979
+[TMP-ALT] t=1038 lat=10.43860 lon=-66.90045 msl=1136.1 terr=1166.5 agl=-30.3 d_lz=1218
+red_ground_manpads_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=2335 t=1040
+red_standoff_2 STANDOFF fired at blue_standoff_1 range=55018 t=1044
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1048 lat=10.44292 lon=-66.89534 msl=1149.2 terr=1102.2 agl=46.9 d_lz=987
+[TMP-ALT] t=1058 lat=10.44769 lon=-66.89026 msl=1133.2 terr=998.2 agl=134.9 d_lz=1241
+[TMP-ALT] t=1068 lat=10.45215 lon=-66.88981 msl=1119.5 terr=969.4 agl=150.1 d_lz=1307
+[TMP-ALT] t=1078 lat=10.45620 lon=-66.89548 msl=1122.7 terr=1013.7 agl=108.9 d_lz=981
+[TMP-ALT] t=1088 lat=10.46021 lon=-66.90119 msl=1124.7 terr=1008.5 agl=116.2 d_lz=1188
+[TMP-ALT] t=1098 lat=10.45686 lon=-66.90638 msl=1111.7 terr=957.7 agl=154.0 d_lz=994
+[TMP-ALT] t=1108 lat=10.45210 lon=-66.91147 msl=1086.5 terr=932.0 agl=154.5 d_lz=1170
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=20441 t=1110
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1118 lat=10.44754 lon=-66.91355 msl=1072.0 terr=960.2 agl=111.8 d_lz=1383
+[TMP-ALT] t=1128 lat=10.44348 lon=-66.90791 msl=1079.8 terr=1030.2 agl=49.6 d_lz=999
+[TMP-ALT] t=1138 lat=10.43944 lon=-66.90222 msl=1105.9 terr=1142.3 agl=-36.4 d_lz=1127
+red_standoff_1 STANDOFF fired at blue_standoff_1 range=20577 t=1146
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1148 lat=10.44150 lon=-66.89692 msl=1130.7 terr=1130.9 agl=-0.1 d_lz=1015
+su30_scramble_2 DEPART s1_depart_red t=1158
+[TMP-ALT] t=1158 lat=10.44625 lon=-66.89183 msl=1124.6 terr=1027.9 agl=96.8 d_lz=1111
+su30_scramble_1 DEPART s1_depart_red t=1166
+[TMP-ALT] t=1168 lat=10.45090 lon=-66.88829 msl=1106.7 terr=961.1 agl=145.5 d_lz=1451
+[TMP-ALT] t=1178 lat=10.45497 lon=-66.89379 msl=1109.4 terr=1000.2 agl=109.3 d_lz=1028
+[TMP-ALT] t=1188 lat=10.45901 lon=-66.89947 msl=1118.4 terr=1032.4 agl=86.0 d_lz=1073
+[TMP-ALT] t=1198 lat=10.45836 lon=-66.90485 msl=1117.6 terr=975.6 agl=142.0 d_lz=1060
+[TMP-ALT] t=1208 lat=10.45358 lon=-66.90992 msl=1094.3 terr=933.4 agl=160.9 d_lz=1062
+blue_standoff_2 STANDOFF fired at red_standoff_2 range=93723 t=1218
+[TMP-ALT] t=1218 lat=10.44884 lon=-66.91459 msl=1074.2 terr=942.0 agl=132.1 d_lz=1483
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1228 lat=10.44472 lon=-66.90964 msl=1077.8 terr=1005.7 agl=72.1 d_lz=1074
+[TMP-ALT] t=1238 lat=10.44067 lon=-66.90396 msl=1100.6 terr=1111.3 agl=-10.7 d_lz=1030
+su30_cap_3 DEPART s1_depart_red t=1240
+[TMP-ALT] t=1248 lat=10.43994 lon=-66.89848 msl=1128.6 terr=1151.1 agl=-22.4 d_lz=1111
+red_standoff_2 STANDOFF fired at blue_standoff_1 range=11955 t=1254
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1258 lat=10.44471 lon=-66.89342 msl=1125.0 terr=1063.0 agl=62.0 d_lz=1024
+[TMP-ALT] t=1268 lat=10.44948 lon=-66.88834 msl=1107.4 terr=966.3 agl=141.1 d_lz=1437
+[TMP-ALT] t=1278 lat=10.45369 lon=-66.89199 msl=1106.9 terr=983.8 agl=123.2 d_lz=1131
+su30_cap_4 DEPART s1_depart_red t=1286
+[TMP-ALT] t=1288 lat=10.45773 lon=-66.89767 msl=1116.6 terr=1028.3 agl=88.3 d_lz=996
+[TMP-ALT] t=1298 lat=10.45988 lon=-66.90325 msl=1120.0 terr=985.5 agl=134.5 d_lz=1172
+f18f_victory_1 DEPART s1_depart_blue t=1299
+[TMP-ALT] t=1308 lat=10.45515 lon=-66.90830 msl=1101.1 terr=935.9 agl=165.2 d_lz=1001
+f35c_razer_3 DEPART s1_depart_blue t=1312
+[TMP-ALT] t=1318 lat=10.45036 lon=-66.91336 msl=1080.3 terr=931.1 agl=149.2 d_lz=1348
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=21272 t=1320
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1328 lat=10.44604 lon=-66.91155 msl=1082.1 terr=983.9 agl=98.2 d_lz=1208
+su30_cap_1 DEPART s1_depart_red t=1332
+[TMP-ALT] t=1338 lat=10.44200 lon=-66.90586 msl=1104.2 terr=1073.2 agl=31.0 d_lz=981
+[TMP-ALT] t=1348 lat=10.43871 lon=-66.90019 msl=1139.2 terr=1168.1 agl=-28.9 d_lz=1208
+f35c_razer_1 DEPART s1_depart_blue t=1350
+f18f_victory_2 DEPART s1_depart_blue t=1350
+red_standoff_1 STANDOFF fired at blue_standoff_1 range=21424 t=1356
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1358 lat=10.44319 lon=-66.89508 msl=1149.7 terr=1096.7 agl=53.0 d_lz=985
+f35c_razer_4 DEPART s1_depart_blue t=1368
+[TMP-ALT] t=1368 lat=10.44794 lon=-66.88999 msl=1132.2 terr=993.4 agl=138.8 d_lz=1266
+f35c_razer_2 DEPART s1_depart_blue t=1378
+[TMP-ALT] t=1378 lat=10.45237 lon=-66.89018 msl=1121.0 terr=971.4 agl=149.6 d_lz=1272
+[TMP-ALT] t=1388 lat=10.45643 lon=-66.89584 msl=1123.6 terr=1016.3 agl=107.3 d_lz=976
+su30_cap_2 DEPART s1_depart_red t=1390
+[TMP-ALT] t=1398 lat=10.46038 lon=-66.90153 msl=1125.1 terr=1002.8 agl=122.3 d_lz=1207
+[TMP-ALT] t=1408 lat=10.45658 lon=-66.90669 msl=1110.6 terr=954.1 agl=156.5 d_lz=989
+[TMP-ALT] t=1418 lat=10.45181 lon=-66.91178 msl=1084.2 terr=931.8 agl=152.4 d_lz=1196
+blue_standoff_2 STANDOFF fired at red_standoff_1 range=89586 t=1428
+[TMP-ALT] t=1428 lat=10.44729 lon=-66.91336 msl=1067.6 terr=963.6 agl=104.1 d_lz=1368
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1438 lat=10.44327 lon=-66.90770 msl=1074.0 terr=1035.4 agl=38.6 d_lz=998
+[TMP-ALT] t=1448 lat=10.43926 lon=-66.90198 msl=1098.7 terr=1146.3 agl=-47.6 d_lz=1144
+[TMP-ALT] t=1458 lat=10.44164 lon=-66.89671 msl=1122.1 terr=1128.7 agl=-6.5 d_lz=1013
+red_standoff_2 STANDOFF fired at blue_standoff_1 range=63309 t=1464
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1468 lat=10.44641 lon=-66.89163 msl=1115.5 terr=1024.0 agl=91.5 d_lz=1126
+[TMP-ALT] t=1478 lat=10.45105 lon=-66.88835 msl=1102.5 terr=961.7 agl=140.8 d_lz=1446
+[TMP-ALT] t=1488 lat=10.45509 lon=-66.89389 msl=1109.6 terr=1001.1 agl=108.4 d_lz=1028
+[TMP-ALT] t=1498 lat=10.45911 lon=-66.89959 msl=1119.3 terr=1032.1 agl=87.2 d_lz=1081
+[TMP-ALT] t=1508 lat=10.45821 lon=-66.90497 msl=1116.0 terr=974.3 agl=141.6 d_lz=1049
+[TMP-ALT] t=1518 lat=10.45344 lon=-66.91005 msl=1092.7 terr=933.3 agl=159.4 d_lz=1069
+[TMP-ALT] t=1528 lat=10.44872 lon=-66.91455 msl=1077.7 terr=943.5 agl=134.2 d_lz=1480
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=22192 t=1530
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1538 lat=10.44462 lon=-66.90954 msl=1086.2 terr=1007.3 agl=78.9 d_lz=1070
+[TMP-ALT] t=1548 lat=10.44058 lon=-66.90385 msl=1112.6 terr=1113.5 agl=-0.9 d_lz=1036
+[TMP-ALT] t=1558 lat=10.44007 lon=-66.89838 msl=1143.6 terr=1149.5 agl=-6.0 d_lz=1100
+red_standoff_1 STANDOFF fired at blue_standoff_1 range=22357 t=1566
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1568 lat=10.44483 lon=-66.89331 msl=1143.5 terr=1060.5 agl=83.0 d_lz=1028
+[TMP-ALT] t=1578 lat=10.44958 lon=-66.88824 msl=1121.7 terr=964.6 agl=157.2 d_lz=1448
+[TMP-ALT] t=1588 lat=10.45378 lon=-66.89207 msl=1120.6 terr=984.7 agl=136.0 d_lz=1126
+[TMP-ALT] t=1598 lat=10.45781 lon=-66.89776 msl=1123.6 terr=1028.9 agl=94.7 d_lz=1000
+[TMP-ALT] t=1608 lat=10.45968 lon=-66.90333 msl=1122.6 terr=985.9 agl=136.7 d_lz=1152
+[TMP-ALT] t=1618 lat=10.45497 lon=-66.90842 msl=1101.4 terr=935.6 agl=165.8 d_lz=999
+[TMP-ALT] t=1628 lat=10.45021 lon=-66.91351 msl=1078.2 terr=931.1 agl=147.1 d_lz=1363
+mh47_extortion_1 MILESTONE hvt_marker ON (secured after 900s) t=1632
+CMO_MSG KINGMAKER_SECURED (+250): This is Extortion 1. We have Kingmaker. Repeat: Package secured. Initiating extraction to the Iwo Jima. t=1632
+CMO_VISIBLE kingmaker_secured ADDED (blue marker at HVT) t=1632
+mh47_extortion_1 MILESTONE return_phase engaged t=1632
+mh47_extortion_1 RETURN_POS lat=10.4484 lon=-66.9145 rv_dist=34296 t=1632
+blue_standoff_2 STANDOFF fired at red_standoff_1 range=87724 t=1638
+[TMP-ALT] t=1638 lat=10.44593 lon=-66.91151 msl=1070.9 terr=985.3 agl=85.6 d_lz=1207
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1648 lat=10.44192 lon=-66.90581 msl=1084.6 terr=1074.8 agl=9.8 d_lz=986
+[TMP-ALT] t=1658 lat=10.43862 lon=-66.90012 msl=1112.9 terr=1169.4 agl=-56.5 d_lz=1220
+[TMP-ALT] t=1668 lat=10.44309 lon=-66.89506 msl=1119.9 terr=1098.0 agl=21.9 d_lz=995
+red_standoff_2 STANDOFF fired at blue_standoff_1 range=104627 t=1674
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1678 lat=10.44790 lon=-66.89001 msl=1106.6 terr=994.2 agl=112.5 d_lz=1264
+[TMP-ALT] t=1688 lat=10.45381 lon=-66.88698 msl=1090.0 terr=961.6 agl=128.4 d_lz=1658
+[TMP-ALT] t=1698 lat=10.46058 lon=-66.88550 msl=1071.0 terr=974.6 agl=96.4 d_lz=2141
+[TMP-ALT] t=1708 lat=10.46734 lon=-66.88400 msl=1057.6 terr=1010.4 agl=47.3 d_lz=2758
+[TMP-ALT] t=1718 lat=10.47412 lon=-66.88252 msl=1051.2 terr=1043.3 agl=7.9 d_lz=3438
+[TMP-ALT] t=1728 lat=10.48089 lon=-66.88104 msl=1049.1 terr=984.9 agl=64.2 d_lz=4150
+[TMP-ALT] t=1738 lat=10.48765 lon=-66.87953 msl=1047.7 terr=918.8 agl=128.9 d_lz=4880
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=23189 t=1740
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1748 lat=10.49443 lon=-66.87805 msl=1046.9 terr=880.4 agl=166.5 d_lz=5620
+mh47_extortion_1 RETURN_POS lat=10.4971 lon=-66.8774 rv_dist=28283 t=1752
+[TMP-ALT] t=1758 lat=10.50120 lon=-66.87656 msl=1046.3 terr=892.2 agl=154.1 d_lz=6368
+[TMP-ALT] t=1768 lat=10.50796 lon=-66.87506 msl=1045.9 terr=918.6 agl=127.3 d_lz=7121
+red_standoff_1 STANDOFF fired at blue_standoff_1 range=23367 t=1776
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1778 lat=10.51473 lon=-66.87357 msl=1045.6 terr=1002.5 agl=43.1 d_lz=7877
+[TMP-ALT] t=1788 lat=10.52150 lon=-66.87208 msl=1045.4 terr=1197.0 agl=-151.6 d_lz=8636
+[TMP-ALT] t=1798 lat=10.52827 lon=-66.87057 msl=1045.2 terr=1396.9 agl=-351.7 d_lz=9397
+[TMP-ALT] t=1808 lat=10.53504 lon=-66.86908 msl=1045.1 terr=1625.6 agl=-580.4 d_lz=10159
+[TMP-ALT] t=1818 lat=10.54181 lon=-66.86759 msl=1045.1 terr=1952.1 agl=-907.0 d_lz=10923
+[TMP-ALT] t=1828 lat=10.54858 lon=-66.86609 msl=1045.1 terr=2196.7 agl=-1151.6 d_lz=11688
+[TMP-ALT] t=1838 lat=10.55534 lon=-66.86458 msl=1045.1 terr=2041.1 agl=-996.1 d_lz=12453
+blue_standoff_2 STANDOFF fired at su30_cap_1 range=53070 t=1848
+[TMP-ALT] t=1848 lat=10.56211 lon=-66.86308 msl=1045.0 terr=1675.8 agl=-630.7 d_lz=13219
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1858 lat=10.56888 lon=-66.86158 msl=1045.0 terr=1306.5 agl=-261.4 d_lz=13986
+[TMP-ALT] t=1868 lat=10.57565 lon=-66.86008 msl=1045.0 terr=1048.0 agl=-3.0 d_lz=14753
+red_ground_ambush_1 GROUND_SKIRMISH fired at mh47_extortion_1 range=4680 t=1872
+mh47_extortion_1 RETURN_POS lat=10.5784 lon=-66.8595 rv_dist=19115 t=1872
+[TMP-ALT] t=1878 lat=10.58241 lon=-66.85855 msl=1045.0 terr=936.4 agl=108.6 d_lz=15521
+red_standoff_2 STANDOFF fired at blue_standoff_1 range=142778 t=1884
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1888 lat=10.58930 lon=-66.85794 msl=1033.9 terr=729.5 agl=304.4 d_lz=16271
+[TMP-ALT] t=1898 lat=10.59622 lon=-66.85761 msl=998.5 terr=499.8 agl=498.7 d_lz=17018
+[TMP-ALT] t=1908 lat=10.60314 lon=-66.85728 msl=943.7 terr=291.7 agl=652.0 d_lz=17767
+[TMP-ALT] t=1918 lat=10.61006 lon=-66.85695 msl=873.5 terr=135.6 agl=738.0 d_lz=18518
+[TMP-ALT] t=1928 lat=10.61698 lon=-66.85660 msl=791.2 terr=41.2 agl=749.9 d_lz=19271
+[TMP-ALT] t=1938 lat=10.62390 lon=-66.85627 msl=699.1 terr=8.8 agl=690.3 d_lz=20025
+[TMP-ALT] t=1948 lat=10.63082 lon=-66.85590 msl=599.3 terr=-27.2 agl=626.5 d_lz=20780
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=29827 t=1950
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+red_ground_ambush_2 GROUND_SKIRMISH fired at mh47_extortion_1 range=8929 t=1956
+[TMP-ALT] t=1958 lat=10.63774 lon=-66.85555 msl=493.4 terr=-57.8 agl=551.2 d_lz=21537
+[TMP-ALT] t=1968 lat=10.64466 lon=-66.85521 msl=382.7 terr=-82.8 agl=465.6 d_lz=22294
+[TMP-ALT] t=1978 lat=10.65158 lon=-66.85487 msl=268.2 terr=-99.7 agl=368.0 d_lz=23052
+red_standoff_1 STANDOFF fired at blue_standoff_1 range=31175 t=1986
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=1988 lat=10.65851 lon=-66.85454 msl=151.2 terr=-101.7 agl=252.9 d_lz=23811
+mh47_extortion_1 RETURN_POS lat=10.6613 lon=-66.8544 rv_dist=9878 t=1992
+[TMP-ALT] t=1998 lat=10.66543 lon=-66.85421 msl=38.0 terr=-151.1 agl=189.1 d_lz=24571
+T = 2000.000
+[TMP-ALT] t=2008 lat=10.67235 lon=-66.85388 msl=-59.5 terr=-182.7 agl=123.2 d_lz=25331
+[TMP-ALT] t=2018 lat=10.67928 lon=-66.85355 msl=-135.1 terr=-201.2 agl=66.1 d_lz=26092
+f18f_victory_1 FIGHTER ENGAGE su30_cap_3 range=59814 t=2021
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+su30_cap_3 FIGHTER ENGAGE f18f_victory_1 range=59545 t=2022
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2028 lat=10.68620 lon=-66.85320 msl=-142.5 terr=-212.4 agl=69.9 d_lz=26854
+[TMP-ALT] t=2038 lat=10.69312 lon=-66.85286 msl=-141.0 terr=-220.7 agl=79.7 d_lz=27616
+f35c_razer_3 FIGHTER ENGAGE su30_cap_3 range=59971 t=2042
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2048 lat=10.70004 lon=-66.85249 msl=-140.1 terr=-227.0 agl=86.9 d_lz=28378
+f18f_victory_1 FIGHTER REACQUIRE t=2051
+su30_cap_3 FIGHTER REACQUIRE t=2052
+blue_standoff_2 STANDOFF fired at su30_cap_1 range=9661 t=2058
+[TMP-ALT] t=2058 lat=10.70696 lon=-66.85215 msl=-139.6 terr=-233.1 agl=93.5 d_lz=29141
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+su30_cap_4 FIGHTER ENGAGE f18f_victory_1 range=59775 t=2064
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2068 lat=10.71388 lon=-66.85182 msl=-139.3 terr=-238.1 agl=98.8 d_lz=29905
+f35c_razer_3 FIGHTER REACQUIRE t=2072
+[TMP-ALT] t=2078 lat=10.72081 lon=-66.85148 msl=-139.2 terr=-242.4 agl=103.2 d_lz=30668
+f35c_razer_1 FIGHTER ENGAGE su30_cap_3 range=59668 t=2082
+mh47_extortion_1 MILESTONE return_marker ON t=2082
+CMO_MSG SAFE_RETURN (+65): Touchdown confirmed. Welcome back to the boat, Extortion 1. The package is being transferred to the SCIF for immediate processing. Outstanding work today, gentlemen. Mission Accomplished. t=2082
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f35c_razer_4 FIGHTER ENGAGE su30_cap_3 range=59852 t=2086
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2088 lat=10.72773 lon=-66.85115 msl=-139.1 terr=-246.3 agl=107.2 d_lz=31432
+f18f_victory_2 FIGHTER ENGAGE su30_cap_3 range=59517 t=2090
+su30_cap_1 FIGHTER ENGAGE f18f_victory_1 range=59847 t=2090
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+red_standoff_2 STANDOFF fired at f18f_victory_1 range=106152 t=2094
+su30_cap_4 FIGHTER REACQUIRE t=2094
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2098 lat=10.73465 lon=-66.85080 msl=-139.1 terr=-250.0 agl=111.0 d_lz=32197
+su30_scramble_1 FIGHTER ENGAGE f18f_victory_1 range=59815 t=2102
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f35c_razer_2 FIGHTER ENGAGE su30_cap_3 range=59498 t=2108
+[TMP-ALT] t=2108 lat=10.74157 lon=-66.85044 msl=-139.0 terr=-255.0 agl=115.9 d_lz=32962
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f35c_razer_1 FIGHTER REACQUIRE t=2112
+f35c_razer_4 FIGHTER REACQUIRE t=2116
+[TMP-ALT] t=2118 lat=10.74849 lon=-66.85008 msl=-139.0 terr=-258.3 agl=119.3 d_lz=33727
+f18f_victory_2 FIGHTER REACQUIRE t=2120
+su30_cap_1 FIGHTER REACQUIRE t=2120
+[TMP-ALT] t=2128 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+su30_cap_2 FIGHTER ENGAGE f35c_razer_4 range=59674 t=2130
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+su30_scramble_1 FIGHTER REACQUIRE t=2132
+red_ground_ambush_2 GROUND_SKIRMISH fired at mh47_extortion_1 range=3886 t=2136
+f35c_razer_2 FIGHTER REACQUIRE t=2138
+[TMP-ALT] t=2138 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+red_ground_igla_2 GROUND_SKIRMISH fired at f35c_razer_3 range=8172 t=2140
+red_ground_manpads_2 GROUND_SKIRMISH fired at f35c_razer_3 range=8007 t=2148
+[TMP-ALT] t=2148 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2158 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+blue_standoff_1 STANDOFF fired at red_standoff_1 range=39796 t=2160
+su30_cap_2 FIGHTER REACQUIRE t=2160
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f35c_razer_3 FIGHTER ENGAGE su30_cap_3 range=28234 t=2162
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2168 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2178 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+su30_cap_4 FIGHTER ENGAGE f18f_victory_1 range=38159 t=2184
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2188 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+f35c_razer_3 FIGHTER REACQUIRE t=2192
+red_standoff_1 STANDOFF fired at f35c_razer_3 range=10856 t=2196
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2198 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+f35c_razer_1 FIGHTER ENGAGE su30_cap_4 range=40246 t=2202
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f35c_razer_4 FIGHTER ENGAGE su30_cap_3 range=26065 t=2206
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2208 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+red_ground_bmp_1 GROUND_SKIRMISH fired at f35c_razer_4 range=8085 t=2212
+su30_cap_4 FIGHTER REACQUIRE t=2214
+su30_cap_1 FIGHTER ENGAGE f35c_razer_2 range=44263 t=2216
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2218 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+f35c_razer_2 FIGHTER ENGAGE su30_cap_4 range=39106 t=2228
+[TMP-ALT] t=2228 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f18f_victory_2 FIGHTER ENGAGE su30_scramble_1 range=52548 t=2230
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+f35c_razer_1 FIGHTER REACQUIRE t=2232
+f35c_razer_4 FIGHTER REACQUIRE t=2236
+p3_ven_grd_07 P3_SKIRMISH fired at f35c_razer_3 range=8365 t=2238
+[TMP-ALT] t=2238 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+su30_cap_1 FIGHTER REACQUIRE t=2246
+[TMP-ALT] t=2248 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+p3_ven_grd_10 P3_SKIRMISH fired at f35c_razer_3 range=8461 t=2250
+p3_ven_grd_16 P3_SKIRMISH fired at f35c_razer_3 range=3345 t=2250
+f35c_razer_2 FIGHTER REACQUIRE t=2258
+[TMP-ALT] t=2258 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+f18f_victory_2 FIGHTER REACQUIRE t=2260
+blue_standoff_2 STANDOFF fired at su30_cap_4 range=26655 t=2268
+[TMP-ALT] t=2268 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2278 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+p3_ven_grd_13 P3_SKIRMISH fired at f35c_razer_1 range=8292 t=2280
+[TMP-ALT] t=2288 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2298 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+red_standoff_2 STANDOFF fired at blue_standoff_2 range=60379 t=2304
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2308 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+red_ground_ambush_2 GROUND_SKIRMISH fired at mh47_extortion_1 range=3881 t=2316
+[TMP-ALT] t=2318 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2328 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2338 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2348 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+su30_cap_2 FIGHTER ENGAGE f35c_razer_4 range=48102 t=2350
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+su30_cap_1 FIGHTER ENGAGE f35c_razer_4 range=44841 t=2352
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2358 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2368 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+blue_standoff_1 STANDOFF fired at su30_cap_2 range=43104 t=2370
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2378 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+su30_cap_2 FIGHTER REACQUIRE t=2380
+su30_cap_1 FIGHTER REACQUIRE t=2382
+[TMP-ALT] t=2388 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2398 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+red_standoff_1 STANDOFF fired at f35c_razer_4 range=18108 t=2406
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2408 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2418 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2428 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2438 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2448 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2458 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2468 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+blue_standoff_2 STANDOFF fired at red_standoff_2 range=26461 t=2478
+[TMP-ALT] t=2478 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2488 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2498 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2508 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+red_standoff_2 STANDOFF fired at blue_standoff_2 range=25453 t=2514
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2518 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2528 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2538 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2548 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2558 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2568 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2578 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+blue_standoff_1 STANDOFF fired at su30_cap_2 range=30673 t=2580
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2588 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2598 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2608 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+red_standoff_1 STANDOFF fired at blue_standoff_2 range=42570 t=2616
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2618 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2628 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2638 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2648 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2658 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2668 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+[TMP-ALT] t=2678 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+blue_standoff_2 STANDOFF fired at red_standoff_1 range=43553 t=2688
+[TMP-ALT] t=2688 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+***** WARNING: WSF_GUIDED_MOVER Runge-Kutta integration without selecting 'compute_all_forces_each_substep' is less accurate.
+    Please see WSF_GUIDED_MOVER documentation.
+[TMP-ALT] t=2698 lat=10.74974 lon=-66.85001 msl=-139.0 terr=-258.9 agl=119.9 d_lz=33865
+Simulation complete
+    Elapsed Wall Clock Time: 13.722
+    Elapsed Processor Time : 13.2813

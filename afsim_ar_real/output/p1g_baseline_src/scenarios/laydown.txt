@@ -1,0 +1,651 @@
+# =============================================================================
+# 真实场景布阵 - 绝对决心 / 加拉加斯
+# 坐标来自 CMO 原想定 AR_scenario_decoded.xml 的真实经纬度：
+#   S-300VM 营  10.447N/-66.705W、10.318N/-66.872W
+#   Buk-M2E     10.444N/-66.795W、10.438N/-67.014W
+#   Pechora-2M  10.557N/-67.119W
+#   C-802 岸防  10.61N/-66.7~67.4W
+#   硫磺岛号    13.467N/-66.450W（美军突入出发方向）
+# 平台类型全部来自本机 IADS/hellfire 演示的真实定义。
+# 策略类型 AR_RED_SAM_BN / AR_BLUE_STRIKE 由入口 include 的策略文件决定。
+# =============================================================================
+
+# P1-d S1 突袭增强：IADS 警报链（处理器 + 7 条全局航线，L1 场景逻辑）
+include_once scenarios/s1_alert_chain.txt
+
+# P1-e 修复：脱离航线（战后战机飞回母港/基地，而非无限外飞）
+include_once scenarios/depart_routes.txt
+
+# ---------------- 委方 IADS 指挥所 ----------------
+platform red_iads_cmdr IADS_CMDR
+   side red
+   position 10:30:00.0n 66:45:00.0w altitude 0.0 m agl
+   # P1-d S1 突袭增强：任一传感器首次发现 → 告警 → ACQ 开机 → 待命 Su-30 升空
+   add processor alert_mgr AR_S1_ALERT_MGR
+   end_processor
+end_platform
+
+# ---------------- 常开预警雷达（红方探测源，L1 裸策略也保留）----------------
+platform red_ew_radar EW_RADAR
+   side red
+   commander red_iads_cmdr
+   position 10:33:00.0n 66:40:00.0w altitude 0.0 m agl
+   edit sensor ew_radar
+      transmitter
+         frequency 150.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+# ---------------- S-300VM 阵地 #1（营 + 雷达 + TTR + 发射车）----------------
+platform sam_bn_1 AR_RED_SAM_BN
+   side red
+   commander red_iads_cmdr
+   position 10:26:49.9n 66:42:18.99w altitude 0.0 m agl
+   use_zone 100_battalion_sector as battalion_sector
+end_platform
+
+platform sam_bn_1_acq ACQ_RADAR
+   side red
+   commander sam_bn_1
+   position 10:26:49.9n 66:42:18.99w altitude 0.0 m agl
+   edit sensor acq_radar
+      transmitter
+         frequency 2800.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+platform sam_bn_1_ttr LARGE_SAM_TTR
+   side red
+   commander sam_bn_1
+   position 10:26:49.9n 66:42:18.99w altitude 0.0 m agl
+end_platform
+
+platform sam_bn_1_lnch LARGE_SAM_LAUNCHER
+   side red
+   commander sam_bn_1
+   position 10:26:50.9n 66:42:19.9w altitude 0.0 m agl
+end_platform
+
+# ---------------- S-300VM 阵地 #2 ----------------
+platform sam_bn_2 AR_RED_SAM_BN
+   side red
+   commander red_iads_cmdr
+   position 10:19:04.0n 66:52:20.1w altitude 0.0 m agl
+   use_zone 100_battalion_sector as battalion_sector
+end_platform
+
+platform sam_bn_2_acq ACQ_RADAR
+   side red
+   commander sam_bn_2
+   position 10:19:04.0n 66:52:20.1w altitude 0.0 m agl
+   edit sensor acq_radar
+      transmitter
+         frequency 2900.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+platform sam_bn_2_ttr LARGE_SAM_TTR
+   side red
+   commander sam_bn_2
+   position 10:19:04.0n 66:52:20.1w altitude 0.0 m agl
+end_platform
+
+platform sam_bn_2_lnch LARGE_SAM_LAUNCHER
+   side red
+   commander sam_bn_2
+   position 10:19:05.0n 66:52:21.1w altitude 0.0 m agl
+end_platform
+
+# ---------------- Buk-M2E 中近程 SAM 阵地 #1（长/中分层：S-300 远程 + Buk 近程补盲）----------------
+platform buk_bn_1 AR_RED_MED_SAM_BN
+   side red
+   commander red_iads_cmdr
+   position 10:26:38.0n 66:47:43.4w altitude 0.0 m agl
+   use_zone 100_battalion_sector as battalion_sector
+end_platform
+
+platform buk_bn_1_acq ACQ_RADAR
+   side red
+   commander buk_bn_1
+   position 10:26:38.0n 66:47:43.4w altitude 0.0 m agl
+   edit sensor acq_radar
+      transmitter
+         frequency 3000.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+platform buk_bn_1_ttr LARGE_SAM_TTR
+   side red
+   commander buk_bn_1
+   position 10:26:38.0n 66:47:43.4w altitude 0.0 m agl
+end_platform
+
+platform buk_bn_1_lnch MEDIUM_SAM_LAUNCHER
+   side red
+   commander buk_bn_1
+   position 10:26:39.0n 66:47:44.4w altitude 0.0 m agl
+end_platform
+
+# ---------------- Buk-M2E 中近程 SAM 阵地 #2 ----------------
+platform buk_bn_2 AR_RED_MED_SAM_BN
+   side red
+   commander red_iads_cmdr
+   position 10:34:10.0n 66:55:02.0w altitude 0.0 m agl
+   use_zone 100_battalion_sector as battalion_sector
+end_platform
+
+platform buk_bn_2_acq ACQ_RADAR
+   side red
+   commander buk_bn_2
+   position 10:34:10.0n 66:55:02.0w altitude 0.0 m agl
+   edit sensor acq_radar
+      transmitter
+         frequency 3100.0 mhz
+      end_transmitter
+   end_sensor
+end_platform
+
+platform buk_bn_2_ttr LARGE_SAM_TTR
+   side red
+   commander buk_bn_2
+   position 10:34:10.0n 66:55:02.0w altitude 0.0 m agl
+end_platform
+
+platform buk_bn_2_lnch MEDIUM_SAM_LAUNCHER
+   side red
+   commander buk_bn_2
+   position 10:34:11.0n 66:55:03.0w altitude 0.0 m agl
+end_platform
+
+# ---------------- HVT（Kingmaker / Fuerte Tiuna 高价值目标）----------------
+platform hvt_kingmaker TARGET
+   side red
+   position 10:24:30.0n 66:53:00.0w altitude 0.0 m agl
+end_platform
+
+# ---------------- 平民标记（计分用：-50 误伤）----------------
+platform civilian_1 TARGET
+   side red
+   position 10:25:10.0n 66:54:30.0w altitude 0.0 m agl
+end_platform
+
+# ---------------- 美军突入打击编队（P0 时间轴对齐：起点 = MC-130J 加油走廊后前出的打击窗口起点）----------------
+# 原起点 13:28N（硫磺岛号上空）飞抵目标区需 ~23 分钟，与直升机暴露窗口 [120,424]s 完全脱节；
+# P0 前移至 11:00N：投放窗口 ~235-436s 与直升机窗口真实重叠，恢复"SEAD 掩护突入"次序。
+# 依据：调研/P0时间轴对齐_几何标定.md（v2）；纯几何改动，四格对称生效，策略/直升机/seed 不动。
+# track 给蓝方策略提供已知坐标目标；目标类型白名单由 tasker 的 MasterTrackList 提供
+platform blue_strike_1 AR_BLUE_STRIKE
+   side blue
+   commander SELF
+   creation_time 60 sec
+   position 11:00:00.0n 66:36:30.0w altitude 25000 ft msl
+
+   track
+      platform sam_bn_1
+      side red
+      position 10:26:49.9n 66:42:18.99w
+   end_track
+   track
+      platform sam_bn_1_acq
+      side red
+      position 10:26:49.9n 66:42:18.99w
+   end_track
+   track
+      platform buk_bn_1
+      side red
+      position 10:26:38.0n 66:47:43.4w
+   end_track
+   track
+      platform buk_bn_1_acq
+      side red
+      position 10:26:38.0n 66:47:43.4w
+   end_track
+   track
+      platform red_ew_radar
+      side red
+      position 10:33:00.0n 66:40:00.0w
+   end_track
+
+   route
+      navigation
+          position 11:00:00.0n 66:36:30.0w altitude 25000 ft msl
+            speed 460 kts
+          position 10:33:00.0n 66:40:30.0w altitude 25000 ft msl
+            speed 460 kts
+         position 10:27:00.0n 66:42:30.0w altitude 25000 ft msl
+            speed 460 kts
+         position 10:26:30.0n 66:47:30.0w altitude 25000 ft msl
+            speed 460 kts
+         position 13:00:00.0n 67:30:00.0w altitude 25000 ft msl
+            speed 460 kts
+      end_navigation
+   end_route
+   heading 180 deg
+end_platform
+
+platform blue_strike_2 AR_BLUE_STRIKE
+   side blue
+   commander SELF
+   creation_time 70 sec
+   position 11:00:30.0n 66:37:30.0w altitude 25000 ft msl
+
+   track
+      platform sam_bn_2
+      side red
+      position 10:19:04.0n 66:52:20.1w
+   end_track
+   track
+      platform sam_bn_2_acq
+      side red
+      position 10:19:04.0n 66:52:20.1w
+   end_track
+   track
+      platform buk_bn_2
+      side red
+      position 10:34:10.0n 66:55:02.0w
+   end_track
+   track
+      platform buk_bn_2_acq
+      side red
+      position 10:34:10.0n 66:55:02.0w
+   end_track
+
+   route
+      navigation
+          position 11:00:30.0n 66:37:30.0w altitude 25000 ft msl
+            speed 460 kts
+          position 10:34:10.0n 66:55:00.0w altitude 25000 ft msl
+            speed 460 kts
+         position 10:19:00.0n 66:52:30.0w altitude 25000 ft msl
+            speed 460 kts
+         position 13:00:00.0n 67:32:00.0w altitude 25000 ft msl
+            speed 460 kts
+      end_navigation
+   end_route
+   heading 180 deg
+end_platform
+
+# ---------------- 真实运输直升机 MH-47G "Extortion 1"（替换 helo_down 占位）----------------
+# 低空突入：从突入编队中途会合点出发，飞抵 HVT 坐标（活捉判据），
+# 再返航到安全会合点（安全返航判据）。里程碑由 AR_HELO_MILESTONE 脚本在 EVT 留痕，
+# 计分由 post_score.py 离线按标记 + 平台存活推断。
+# 高度语义（阶段 3 决策点 1 选 B）：1500 ft msl → 120 m agl 贴地跟随，适配真实 DEM。
+# 阶段 2 实测：120/150 m AGL 在目标区（地形 1207 m）离地正确，全程无负 AGL、无坠机。
+# B 案 D16：抵 LZ 由 422 s 后移至 ~600 s（creation_time 120→298 s，航程 ~302 s 不变），
+# 换取 S3 加油走廊+突入（08:00–10:00）与 S4 15 min 地面窗口（10:00–25:00）的相位分离。
+platform mh47_extortion_1 AR_MH47G
+   side blue
+   commander SELF
+   creation_time 298 sec
+   position 10:45:00.0n 66:52:00.0w altitude 120 m agl
+   # B 案 D16/D17：突入 → LZ 上空 120 m AGL 低空盘旋 ~900 s（守 LZ 15 分钟，
+   # 期间地面近程反扑可见）→ 抓到后可见向北返航至会合点 10:45N 66:51W（约 9 min 飞行）。
+   # 全程单条平台内 route（HELO_MOVER 原生语法），避免 stop 后 FollowRoute 的位置跳变。
+   route
+      position 10:45:00.0n 66:52:00.0w altitude 120 m agl
+      position 10:24:30.0n 66:53:00.0w altitude 120 m agl
+      # ---- LZ 守候盘旋（3 圈 ≈ 900 s，始终在 HVT 3–4 km 内）----
+      position 10:26:30.0n 66:53:30.0w altitude 120 m agl
+      position 10:24:30.0n 66:55:00.0w altitude 120 m agl
+      position 10:22:30.0n 66:53:30.0w altitude 120 m agl
+      position 10:24:30.0n 66:51:30.0w altitude 120 m agl
+      position 10:26:30.0n 66:53:30.0w altitude 120 m agl
+      position 10:24:30.0n 66:55:00.0w altitude 120 m agl
+      position 10:22:30.0n 66:53:30.0w altitude 120 m agl
+      position 10:24:30.0n 66:51:30.0w altitude 120 m agl
+      position 10:26:30.0n 66:53:30.0w altitude 120 m agl
+      position 10:24:30.0n 66:55:00.0w altitude 120 m agl
+      position 10:22:30.0n 66:53:30.0w altitude 120 m agl
+      position 10:24:30.0n 66:51:30.0w altitude 120 m agl
+      # ---- 撤离：可见向北返航至会合点 ----
+      position 10:35:00.0n 66:51:30.0w altitude 120 m agl
+      position 10:45:00.0n 66:51:00.0w altitude 120 m agl
+      stop
+   end_route
+end_platform
+
+# =============================================================================
+# P1 制空维度：战斗机编成（四格对称；交战处理器由策略宏选中 full/naked）
+# 叙事：蓝方舰载联队（F-35C×4 + F/A-18F×2）从加勒比方向护航突入；
+#       红方 Su-30MK2 CAP×4 常态空中巡逻 + Scramble×3 机场待命、雷达告警后升空拦截。
+# Scramble 用 creation_time 定时近似"雷达发现(蓝机 T≈60 进入、T≈108 被 ew_radar 发现)+准备延迟"，
+# 固定 seed 下为确定性触发，语义对应原剧本 E_Scramble Su30 事件（见注释）。
+# =============================================================================
+
+# ---------------- 蓝方舰载联队（AR_BLUE_FIGHTER，F-35C/F/A-18F 护航）----------------
+platform f35c_razer_1 AR_BLUE_FIGHTER
+   side blue
+   commander SELF
+   creation_time 60 sec
+   position 11:20:00.0n 66:25:00.0w altitude 30000 ft msl
+   heading 180 deg
+   route
+      navigation
+         position 11:20:00.0n 66:25:00.0w altitude 30000 ft msl
+            speed 450 kts
+         position 10:35:00.0n 66:35:00.0w altitude 30000 ft msl
+            speed 450 kts
+      end_navigation
+   end_route
+end_platform
+
+platform f35c_razer_2 AR_BLUE_FIGHTER
+   side blue
+   commander SELF
+   creation_time 62 sec
+   position 11:22:00.0n 66:28:00.0w altitude 30000 ft msl
+   heading 180 deg
+   route
+      navigation
+         position 11:22:00.0n 66:28:00.0w altitude 30000 ft msl
+            speed 450 kts
+         position 10:36:00.0n 66:37:00.0w altitude 30000 ft msl
+            speed 450 kts
+      end_navigation
+   end_route
+end_platform
+
+platform f35c_razer_3 AR_BLUE_FIGHTER
+   side blue
+   commander SELF
+   creation_time 64 sec
+   position 11:18:00.0n 66:32:00.0w altitude 30000 ft msl
+   heading 180 deg
+   route
+      navigation
+         position 11:18:00.0n 66:32:00.0w altitude 30000 ft msl
+            speed 450 kts
+         position 10:34:00.0n 66:40:00.0w altitude 30000 ft msl
+            speed 450 kts
+      end_navigation
+   end_route
+end_platform
+
+platform f35c_razer_4 AR_BLUE_FIGHTER
+   side blue
+   commander SELF
+   creation_time 66 sec
+   position 11:24:00.0n 66:35:00.0w altitude 30000 ft msl
+   heading 180 deg
+   route
+      navigation
+         position 11:24:00.0n 66:35:00.0w altitude 30000 ft msl
+            speed 450 kts
+         position 10:37:00.0n 66:42:00.0w altitude 30000 ft msl
+            speed 450 kts
+      end_navigation
+   end_route
+end_platform
+
+platform f18f_victory_1 AR_BLUE_FIGHTER
+   side blue
+   commander SELF
+   creation_time 61 sec
+   position 11:16:00.0n 66:22:00.0w altitude 30000 ft msl
+   heading 180 deg
+   route
+      navigation
+         position 11:16:00.0n 66:22:00.0w altitude 30000 ft msl
+            speed 450 kts
+         position 10:33:00.0n 66:33:00.0w altitude 30000 ft msl
+            speed 450 kts
+      end_navigation
+   end_route
+end_platform
+
+platform f18f_victory_2 AR_BLUE_FIGHTER
+   side blue
+   commander SELF
+   creation_time 68 sec
+   position 11:21:00.0n 66:38:00.0w altitude 30000 ft msl
+   heading 180 deg
+   route
+      navigation
+         position 11:21:00.0n 66:38:00.0w altitude 30000 ft msl
+            speed 450 kts
+         position 10:36:00.0n 66:45:00.0w altitude 30000 ft msl
+            speed 450 kts
+      end_navigation
+   end_route
+end_platform
+
+# =============================================================================
+# P1-c 伴随电子战：EA-18G（SOJ）×2 —— 蓝方舰载联队的电子战支援节点
+# -----------------------------------------------------------------------------
+# 叙事：原剧本 ZAPPER 呼号（EA-18G）。从航母方向前出，在目标区东北 ~70-105 km
+#       实施 standoff jamming，压制红方三类雷达：
+#         预警雷达 red_ew_radar  200 MHz（laydown 改 150）→ VHF 干扰机（30-300 MHz）
+#         搜索雷达 acq_radar ×4  2800/2900/3000/3100 MHz   → S 波段干扰机（2000-4000 MHz）
+#         火控雷达 ttr_radar ×4  9500 MHz                    → X 波段干扰机（8-12 GHz, 1.5 kW）
+# 战术意义：X 波段干扰机功率是 S 波段的 30 倍，打的恰恰是**火控雷达**——
+#       火控致盲 = S-300/Buk 无法制导。这是 P2（红方 EMCON 开关变量化）的天然对手：
+#       蓝方持续压制 + 红方遇压制关机 = 完整的 SEAD 电子战攻防循环。
+# 注意：SOJ 的干扰行为挂在 task_mgr 上、由策略宏选中 —— 裸态不干扰（AA），完整态干扰（AB/BB）。
+#       平台本身四格都在（编成对称施加）；干扰能力属策略，故随策略开关。
+# =============================================================================
+platform ea18g_zapper_1 AR_BLUE_SOJ
+   side blue
+   commander SELF
+   creation_time 90 sec
+   position 11:35:00.0n 66:12:00.0w altitude 30000 ft msl
+   heading 200 deg
+   route
+      navigation
+         label loiter
+            position 11:05:00.0n 66:15:00.0w altitude 30000 ft msl
+               speed 450 kts
+            position 11:08:00.0n 66:15:00.0w altitude 30000 ft msl
+               speed 450 kts
+            position 11:08:00.0n 66:22:00.0w altitude 30000 ft msl
+               speed 450 kts
+            position 11:05:00.0n 66:22:00.0w altitude 30000 ft msl
+               speed 450 kts
+            goto loiter
+      end_navigation
+   end_route
+end_platform
+
+platform ea18g_zapper_2 AR_BLUE_SOJ
+   side blue
+   commander SELF
+   creation_time 95 sec
+   position 11:36:00.0n 66:14:00.0w altitude 30000 ft msl
+   heading 200 deg
+   route
+      navigation
+         label loiter
+            position 11:10:00.0n 66:25:00.0w altitude 31000 ft msl
+               speed 450 kts
+            position 11:13:00.0n 66:25:00.0w altitude 31000 ft msl
+               speed 450 kts
+            position 11:13:00.0n 66:32:00.0w altitude 31000 ft msl
+               speed 450 kts
+            position 11:10:00.0n 66:32:00.0w altitude 31000 ft msl
+               speed 450 kts
+            goto loiter
+      end_navigation
+   end_route
+end_platform
+
+
+# =============================================================================
+# [P1-d S1 突袭增强] 红方 Su-30 的 7 个平台已移出 laydown：开局不在空，
+# 由 s1_alert_chain.txt 的 AR_S1_ALERT_MGR 在「警报 + 反应延迟」后动态创建
+# （4 架 CAP + 3 架 Scramble；航线见 s1_alert_chain.txt 的 s1_cap_*/s1_scramble_*）。
+# =============================================================================
+
+
+# =============================================================================
+# Tier A 关键平台静态占位（P1 编成对齐，坐标来自 AR_scenario_decoded.xml）
+# 只还原真实布阵，不挂策略/传感器/武器 -> 不参与交战与计分。
+# =============================================================================
+
+# 美军海上主力（蓝方）
+platform cvn78_ford TIER_A_SHIP
+   side blue
+   position 16:06:02.9n 66:52:35.4w altitude 0.0 m msl
+end_platform
+
+platform lph2_iwo_jima TIER_A_SHIP
+   side blue
+   position 13:28:00.8n 66:27:00.7w altitude 0.0 m msl
+end_platform
+
+platform rq170_sentinel TIER_A_AIRCRAFT
+   side blue
+   position 15:49:13.4n 68:33:18.0w altitude 25000 ft msl
+end_platform
+
+platform f16a_falcon TIER_A_AIRCRAFT
+   side blue
+   position 10:08:33.4n 67:12:38.5w altitude 20000 ft msl
+end_platform
+
+# 委方岸防/潜艇（红方）——Buk-M2E 已升级为交战单元（见上方 Buk 阵地），不再占位
+platform c802_battery_1 TIER_A_GROUND
+   side red
+   position 10:37:08.4n 66:43:28.2w altitude 0.0 m agl
+end_platform
+
+platform s32_caribe_sub TIER_A_SUB
+   side red
+   position 11:15:54.4n 66:41:19.0w altitude 0.0 m msl
+end_platform
+
+# =============================================================================
+# B 案分阶段时间轴 L1 编成增量（2026-12-23，D13–D17；不改七项 CMO 计分）
+# -----------------------------------------------------------------------------
+# 仅补三类可见载体：MC-130J 加油走廊×1、红方值班巡逻航迹×3、地面近程反扑×6。
+# 静态设施仍维持 TIER_A 占位，不回到 708 单位；全部平台/位置/装备属 L1 冻结，
+# 地面反扑的开火决策属 L2 策略件 strategies/red_ground_skirmish_tasker.txt。
+# =============================================================================
+
+# ---------------- S3 MC-130J 加油走廊（叙事补全：CMO 简报明文要求但 XML 无实体）----------------
+platform mc130j_tanker_1 AR_TANKER_MC130J
+   side blue
+   commander SELF
+   creation_time 180 sec
+   position 11:25:00.0n 66:05:00.0w altitude 22000 ft msl
+   route
+      navigation
+         label refuel_loop
+            position 11:25:00.0n 66:05:00.0w altitude 22000 ft msl
+               speed 280 kts
+            position 11:20:00.0n 66:18:00.0w altitude 22000 ft msl
+               speed 280 kts
+            position 11:15:00.0n 66:12:00.0w altitude 22000 ft msl
+               speed 280 kts
+            position 11:22:00.0n 66:02:00.0w altitude 22000 ft msl
+               speed 280 kts
+            goto refuel_loop
+      end_navigation
+   end_route
+end_platform
+
+# ---------------- S0 红方常驻值班巡逻（CMO 4 常驻巡逻任务压缩映射，可见、不交战）----------------
+# 刻意不挂武器/传感器，也不使用 AR_RED_FIGHTER —— 保证 D10=S1 突袭"Su-30 落地待命"不被破坏。
+platform red_patrol_sea_1 AR_PATROL_TRACK
+   side red
+   creation_time 0 sec
+   position 11:10:00.0n 67:10:00.0w altitude 20000 ft msl
+   route
+      navigation
+         label patrol_loop
+            position 11:10:00.0n 67:10:00.0w altitude 20000 ft msl
+               speed 260 kts
+            position 11:30:00.0n 67:20:00.0w altitude 20000 ft msl
+               speed 260 kts
+            position 11:25:00.0n 67:35:00.0w altitude 20000 ft msl
+               speed 260 kts
+            position 11:05:00.0n 67:20:00.0w altitude 20000 ft msl
+               speed 260 kts
+            goto patrol_loop
+      end_navigation
+   end_route
+end_platform
+
+platform red_patrol_tiuna_1 AR_PATROL_TRACK
+   side red
+   creation_time 0 sec
+   position 10:12:00.0n 66:40:00.0w altitude 15000 ft msl
+   route
+      navigation
+         label patrol_loop
+            position 10:12:00.0n 66:40:00.0w altitude 15000 ft msl
+               speed 240 kts
+            position 10:18:00.0n 67:05:00.0w altitude 15000 ft msl
+               speed 240 kts
+            position 10:08:00.0n 67:02:00.0w altitude 15000 ft msl
+               speed 240 kts
+            position 10:06:00.0n 66:42:00.0w altitude 15000 ft msl
+               speed 240 kts
+            goto patrol_loop
+      end_navigation
+   end_route
+end_platform
+
+platform red_patrol_cap_1 AR_PATROL_TRACK
+   side red
+   creation_time 0 sec
+   position 10:55:00.0n 66:55:00.0w altitude 18000 ft msl
+   route
+      navigation
+         label patrol_loop
+            position 10:55:00.0n 66:55:00.0w altitude 18000 ft msl
+               speed 250 kts
+            position 10:50:00.0n 67:15:00.0w altitude 18000 ft msl
+               speed 250 kts
+            position 10:42:00.0n 67:08:00.0w altitude 18000 ft msl
+               speed 250 kts
+            position 10:48:00.0n 66:50:00.0w altitude 18000 ft msl
+               speed 250 kts
+            goto patrol_loop
+      end_navigation
+   end_route
+end_platform
+
+# ---------------- S4/S5 委方地面近程反扑（D15 扩展层，低烈度，坐标环绕 HVT 3–6 km）----------------
+platform red_ground_btr_1 AR_RED_GROUND_SKIRMISH
+   side red
+   position 10:26:00.0n 66:54:30.0w altitude 0.0 m agl
+end_platform
+
+platform red_ground_bmp_1 AR_RED_GROUND_SKIRMISH
+   side red
+   position 10:22:30.0n 66:51:30.0w altitude 0.0 m agl
+end_platform
+
+platform red_ground_manpads_1 AR_RED_GROUND_AA
+   side red
+   position 10:25:30.0n 66:55:00.0w altitude 0.0 m agl
+end_platform
+
+platform red_ground_manpads_2 AR_RED_GROUND_AA
+   side red
+   position 10:23:00.0n 66:51:00.0w altitude 0.0 m agl
+end_platform
+
+platform red_ground_igla_1 AR_RED_GROUND_AA
+   side red
+   position 10:27:00.0n 66:52:00.0w altitude 0.0 m agl
+end_platform
+
+platform red_ground_igla_2 AR_RED_GROUND_AA
+   side red
+   position 10:21:30.0n 66:54:00.0w altitude 0.0 m agl
+end_platform
+
+# S5 撤离线伏击（史实"撤离中多次交火"；仅在直升机北向返航进入 9 km 圈后开火）
+platform red_ground_ambush_1 AR_RED_GROUND_SKIRMISH
+   side red
+   position 10:37:00.0n 66:50:30.0w altitude 0.0 m agl
+end_platform
+
+platform red_ground_ambush_2 AR_RED_GROUND_SKIRMISH
+   side red
+   position 10:43:00.0n 66:51:30.0w altitude 0.0 m agl
+end_platform

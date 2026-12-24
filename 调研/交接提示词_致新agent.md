@@ -30,21 +30,21 @@ for c in case_AA case_AB case_BA case_BB; do "E:/AFSIM/afsim-2.9.0-win64/bin/mis
 python post_score.py case_AA case_AB case_BA case_BB  # 计分
 ```
 
-## 三、当前基线（seed=6453，地形版，累加口径，硬事实；2026-12-21 P0 时间轴对齐后）
+## 三、当前基线（seed=6453，地形版，累加口径，硬事实；2026-12-21 P1 制空维度后）
 
 | 格 | TOTAL | blue_fired | radar_kills | site_kills | 说明 |
 |---|---|---|---|---|---|
 | AA | 0 | 0 | 0 | 0 | 无交战 |
-| AB | **+865** | 9 | 5 | 4 | 活捉+返航+SEAD 全灭红方防空（投放 02:48–06:40） |
+| AB | **+865** | 33 | 5 | 4 | 活捉+返航+SEAD 全灭红方防空（含舰载联队 24 发 fox3） |
 | BA | **−5075** | 0 | 0 | 0 | 直升机被 Buk 击落，defeat 主导 |
-| BB | **+365** | 3 | 1 | 0 | 双 UCAV 仍被击落；3 发防区外弹中 sam_bn_1_acq 致盲、buk_bn_2 弹库被耗尽 → **直升机首次存活** |
+| BB | **+315** | 24 | 0 | 0 | 红方 CAP+Scramble 在 SEAD 前击落蓝 UCAV（打击发射 0）；直升机仍存活 |
 
-净贡献：蓝 +865、红 −5075、交互 +4575（数值与 P0 前旧锚点巧合相同，机理已不同：BB 直升机存活+雷达致盲，非"事后打击"）。
+净贡献：蓝 +865、红 −5075、交互 +4525。
 
-EVT md5（P0.5 基线，两轮逐字节一致；锚点链：旧基线 output/P0_anchor/、P0 基线 output/pre_p05_anchor/）：
+EVT md5（P1 基线，两轮逐字节一致；锚点链：…/p0_anchor/ → pre_p05_anchor/）：
 ```
-AA b6ae58d3517f13de3a31bb44b14d75f9   AB a70172732bfb5af9a4e3c7e451a7bedb
-BA dafa29015e917a91e8edb9328a391766   BB 89a8854cc9067cdd263e9203e42823bc
+AA a880102ecb6d7b389564436762ee12cb   AB 782bbb543d73c479a457a0e1f1e31aed
+BA fdbeb0fba6487e59eb92cc90a354b13e   BB 8b1568d26f8c1acb4844010253d98c95
 ```
 
 ## 四、计分口径（Q1 已定：精确累加）

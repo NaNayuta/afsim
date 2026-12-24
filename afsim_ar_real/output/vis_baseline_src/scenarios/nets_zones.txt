@@ -1,0 +1,7 @@
+# 交战区（沿用 IADS 演示）
+# RED_DATALINK 已在 platforms/common.txt 定义，此处不重复
+zone 100_battalion_sector
+   circular
+      maximum_altitude 30 km
+      maximum_radius   30 nm
+   end_zone

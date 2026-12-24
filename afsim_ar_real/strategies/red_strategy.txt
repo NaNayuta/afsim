@@ -8,6 +8,16 @@
 $define RED_TASK_MGR AR_RED_ENGAGE_TASKER
 $define RED_MED_TASK_MGR AR_RED_ENGAGE_TASKER_MED
 $define RED_CATEGORY ENGAGEMENT
+$define RED_FIGHTER_TASK_MGR AR_RED_FIGHTER_TASKER
+$define RED_EMCON_MGR AR_RED_EMCON_TASKER
+$define RED_GROUND_TASK_MGR AR_GROUND_SKIRMISH_TASKER
+$define RED_P3_GROUND_TASK_MGR AR_P3_SKIRMISH_TASKER
+$define RED_STANDOFF_TASK_MGR AR_RED_STANDOFF_TASKER
 
 include_once strategies/red_engage_tasker.txt
 include_once strategies/red_engage_tasker_med.txt
+include_once strategies/red_fighter_tasker.txt
+include_once strategies/red_emcon_tasker.txt
+include_once strategies/red_ground_skirmish_tasker.txt
+include_once strategies/p3_skimish_tasker.txt
+include_once strategies/p3_standoff_tasker.txt

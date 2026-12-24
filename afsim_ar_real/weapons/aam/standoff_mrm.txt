@@ -1,0 +1,19 @@
+# =============================================================================
+# P3 低烈度持续对峙层专用弹（D18 选项 2，2026-12-24）
+# -----------------------------------------------------------------------------
+# 结构复用 MEDIUM_RANGE_RADAR_MISSILE（AIM-120 类中程雷达弹近似），
+# 仅把弹头杀伤概率从 0.50 压到 0.05，使蓝护航巡逻 vs 红值班巡逻的低烈度
+# 对峙"可观测、可计分、但不打崩关键编成与 900 s 地面窗口"。
+# 诚实标注：无主动雷达导引头建模（perfect tracker），与原 MRM 同口径。
+# =============================================================================
+
+weapon_effects STANDOFF_MRM_EFFECTS WSF_GRADUATED_LETHALITY
+   radius_and_pk 20.0 m 0.05
+end_weapon_effects
+
+weapon P3_STANDOFF_MISSILE WSF_EXPLICIT_WEAPON
+   launched_platform_type MEDIUM_RANGE_RADAR_MISSILE
+   weapon_effects STANDOFF_MRM_EFFECTS
+   firing_delay   0.5 sec
+   firing_interval 1 sec
+end_weapon

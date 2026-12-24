@@ -1,0 +1,93 @@
+# =============================================================================
+# P3 编成扩张：CMO 真实坐标地面排的【错峰低烈度】任务器（2026-12-24）
+# -----------------------------------------------------------------------------
+# L2 策略件，挂在 AR_RED_GROUND_P3 / AR_RED_GROUND_P3_AA 的 task_mgr。
+# 与 D15 既有 8 个反扑点的区别：
+#   - 只打固定翼（f35c / f18f / blue_strike），绝不瞄准 MH-47G，零风险破坏 900 s 窗口；
+#   - 每单位最多开 1 发（fired_once），冷却 900 s；
+#   - 按平台名末位数字分 3 个时间窗（25–33 / 33–40 / 40–45 min），
+#     把低烈度交战摊到 S4/S5 段，降低 PQI 事件集中度（不加密同一批火力）。
+#   19 个真实转录地面排中仅 6 个接入本任务器，其余 13 个为 L1 静态占位，
+#   避免低烈度火力过密；开火权归属 L2，平台数量/位置/装备属 L1 冻结。
+# 忠实边界：平台坐标/装备属 L1 真实转录；开火属 D15 扩展层，显式标注为改编。
+# =============================================================================
+
+processor AR_P3_SKIRMISH_TASKER WSF_SCRIPT_PROCESSOR
+   script_variables
+      string wpn          = "manpads";
+      double engage_range = 12000.0;   # 近程视距/便携式防空导弹交战圈
+      double cooldown_s   = 900.0;
+      double last_shot_t  = -1000.0;
+      bool   fired_once   = false;
+   end_script_variables
+
+   script bool isFixedWingTarget(string aName)
+      if (aName.StartsWith("f35c_"))        { return true; }
+      if (aName.StartsWith("f18f_"))        { return true; }
+      if (aName.StartsWith("blue_strike_")) { return true; }
+      return false;
+   end_script
+
+   update_interval 6 sec
+   on_update
+      if (fired_once) { return; }
+      if ((TIME_NOW - last_shot_t) < cooldown_s) { return; }
+
+      # P3 削峰：19 个地面排按编号各占一个 110 s 独立相位（600–2580 s），
+      # 每单位最多 1 发，避免同分钟齐射；时间窗覆盖 S4 地面窗口与 S5 撤离段。
+      string nm = PLATFORM.Name();
+      double phase_s = 0.0;
+      if (nm.EndsWith("01"))      { phase_s =    0.0; }
+      else if (nm.EndsWith("02")) { phase_s =  110.0; }
+      else if (nm.EndsWith("03")) { phase_s =  220.0; }
+      else if (nm.EndsWith("04")) { phase_s =  330.0; }
+      else if (nm.EndsWith("05")) { phase_s =  440.0; }
+      else if (nm.EndsWith("06")) { phase_s =  550.0; }
+      else if (nm.EndsWith("07")) { phase_s =  660.0; }
+      else if (nm.EndsWith("08")) { phase_s =  770.0; }
+      else if (nm.EndsWith("09")) { phase_s =  880.0; }
+      else if (nm.EndsWith("10")) { phase_s =  990.0; }
+      else if (nm.EndsWith("11")) { phase_s = 1100.0; }
+      else if (nm.EndsWith("12")) { phase_s = 1210.0; }
+      else if (nm.EndsWith("13")) { phase_s = 1320.0; }
+      else if (nm.EndsWith("14")) { phase_s = 1430.0; }
+      else if (nm.EndsWith("15")) { phase_s = 1540.0; }
+      else if (nm.EndsWith("16")) { phase_s = 1650.0; }
+      else if (nm.EndsWith("17")) { phase_s = 1760.0; }
+      else if (nm.EndsWith("18")) { phase_s = 1870.0; }
+      else if (nm.EndsWith("19")) { phase_s = 1980.0; }
+      if (TIME_NOW < 600.0 + phase_s) { return; }
+      if (TIME_NOW > 2700.0) { return; }
+
+      WsfWeapon weapon = PLATFORM.Weapon(wpn);
+      if (!weapon.IsValid() || weapon.QuantityRemaining() <= 0) { return; }
+
+      int n = PLATFORM.MasterTrackList().Count();
+      int best = -1;
+      double best_r = 1000000.0;
+      for (int i = 0; i < n; i = i + 1)
+      {
+         WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (!t.IsValid()) { continue; }
+         if (t.SideValid() && (t.Side() == PLATFORM.Side())) { continue; }
+         if (!isFixedWingTarget(t.TargetName())) { continue; }
+         double r = PLATFORM.GroundRangeTo(t);
+         if (r > engage_range) { continue; }
+         if (r < best_r)
+         {
+            best_r = r;
+            best = i;
+         }
+      }
+      if (best < 0) { return; }
+
+      WsfTrack tgt = PLATFORM.MasterTrackList().TrackEntry(best);
+      if (weapon.FireSalvo(tgt, 1))
+      {
+         last_shot_t = TIME_NOW;
+         fired_once  = true;
+         writeln(PLATFORM.Name(), " P3_SKIRMISH fired at ", tgt.TargetName(),
+                 " range=", Format.Fixed(best_r, 0), " t=", TIME_NOW);
+      }
+   end_on_update
+end_processor

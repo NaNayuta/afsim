@@ -30,6 +30,15 @@ include_once platforms/ucav.txt
 include_once platforms/helo_mover.txt
 include_once platforms/mh47_helo.txt
 include_once platforms/tier_a_static.txt
+include_once platforms/fighter.txt
+# B 案分阶段时间轴 L1 骨架（MC-130J 加油走廊 / 值班巡逻 / 地面反扑单位）
+include_once platforms/phase_bases.txt
+# D18 选项 2：P3 低烈度持续对峙层平台类型（派生自 FIGHTER）
+include_once platforms/p3_standoff_patrol.txt
+# 方案 B：RQ-170 Sentinel 独立 ISR 侦察巡逻平台类型（取代静态占位）
+include_once platforms/rq170_isr.txt
+# 方案 A：HVT 活捉瞬间可见判据标记平台类型
+include_once platforms/hvt_capture_marker.txt
 
 # ---- 派生平台类型：公共裸态基线 ----
 # 必须在所有基类之后 include（派生自 UCAV / LARGE_SAM_BATTALION / MH47G_BASE）。
@@ -39,3 +48,5 @@ include_once strategies/base_naked.txt
 
 # ---- 通信网与交战区 ----
 include_once scenarios/nets_zones.txt
+# 方案 A：Mystic 回放可见判据层（预定义标注，显示层生效、零 RNG 影响）
+include_once scenarios/visual_elements.txt

@@ -21,4 +21,4 @@ include scenarios/laydown.txt
 
 event_output file output/$(CASE).evt end_event_output
 event_pipe file output/$(CASE).aer end_event_pipe
-end_time 30 min
+end_time 45 min

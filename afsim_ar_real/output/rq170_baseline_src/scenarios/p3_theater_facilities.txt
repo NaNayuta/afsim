@@ -1,0 +1,219 @@
+# =============================================================================
+# P3 编成扩张：CMO 原剧本战区真实战斗设施坐标转录（2026-12-24）
+# -----------------------------------------------------------------------------
+# 数据来源：extracted/AR_scenario_decoded.xml（VENEZUELA / Facility，战区内 39 个，
+# 剔除与现有 SAM/C-802 阵地重合 4 个，实增 35 个）。
+# 分类：6 个近程地面/防空排用 AR_RED_GROUND_P3*（L1 编成、L2 错峰低烈度策略），
+#       其余 13 个地面排 + 16 个雷达/岸防/导弹营用 TIER_A_GROUND（静态占位，不接交战链，保真布阵）。
+# 忠实边界：全部坐标真实转录；地面排的开火属 D15 扩展层，保持低烈度、错峰单发。
+# =============================================================================
+
+# Radar (Mys-M1E)
+platform p3_ven_fac_01 TIER_A_GROUND
+   side red
+   position 10:30:59.13n 67:27:33.25w altitude 0.0 m agl
+end_platform
+
+# SSM Sec (C-802)
+platform p3_ven_fac_02 TIER_A_GROUND
+   side red
+   position 10:31:12.42n 67:25:54.35w altitude 0.0 m agl
+end_platform
+
+# SSM Sec (C-802)
+platform p3_ven_fac_03 TIER_A_GROUND
+   side red
+   position 10:32:49.66n 67:11:56.33w altitude 0.0 m agl
+end_platform
+
+# SSM Plt (AT-14 Spriggan [9M133 Kornet])
+platform p3_ven_fac_04 TIER_A_GROUND
+   side red
+   position 10:33:33.49n 67:08:53.36w altitude 0.0 m agl
+end_platform
+
+# SAM Bn (SA-3c Goa [S-125M Pechora-2M])
+platform p3_ven_fac_05 TIER_A_GROUND
+   side red
+   position 10:33:25.11n 67:07:10.10w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80 APC x 3)
+platform p3_ven_grd_01 AR_RED_GROUND_P3
+   side red
+   position 10:34:33.85n 67:04:19.43w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80 APC x 3)
+platform p3_ven_grd_02 TIER_A_GROUND
+   side red
+   position 10:34:59.86n 67:03:24.81w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80A APC x 3)
+platform p3_ven_grd_03 TIER_A_GROUND
+   side red
+   position 10:22:43.17n 67:02:26.41w altitude 0.0 m agl
+end_platform
+
+# SSM Sec (C-802)
+platform p3_ven_fac_06 TIER_A_GROUND
+   side red
+   position 10:36:07.67n 67:02:18.14w altitude 0.0 m agl
+end_platform
+
+# AAA Plt/3 (23mm ZU-23-2 + SA-24 Grinch [ZOM-1-4] x 2)
+platform p3_ven_grd_04 AR_RED_GROUND_P3_AA
+   side red
+   position 10:36:11.70n 67:01:36.26w altitude 0.0 m agl
+end_platform
+
+# SAM Plt (SA-17 Grizzly [9K317E Buk-M2E])
+platform p3_ven_fac_07 TIER_A_GROUND
+   side red
+   position 10:26:18.48n 67:00:50.90w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80 APC x 3)
+platform p3_ven_grd_05 TIER_A_GROUND
+   side red
+   position 10:35:45.32n 66:59:22.28w altitude 0.0 m agl
+end_platform
+
+# AAA Plt/3 (23mm ZU-23-2 + SA-24 Grinch [ZOM-1-4] x 2)
+platform p3_ven_grd_06 TIER_A_GROUND
+   side red
+   position 10:28:15.91n 66:59:03.61w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80A APC x 3)
+platform p3_ven_grd_07 AR_RED_GROUND_P3
+   side red
+   position 10:28:00.82n 66:58:55.91w altitude 0.0 m agl
+end_platform
+
+# Radar (China JYL-1)
+platform p3_ven_fac_08 TIER_A_GROUND
+   side red
+   position 10:33:40.63n 66:58:49.69w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80A APC x 3)
+platform p3_ven_grd_08 TIER_A_GROUND
+   side red
+   position 10:30:01.78n 66:57:18.19w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80A APC x 3)
+platform p3_ven_grd_09 TIER_A_GROUND
+   side red
+   position 10:24:43.16n 66:56:51.03w altitude 0.0 m agl
+end_platform
+
+# Mech Inf Plt (BMP-3 IFV x 3)
+platform p3_ven_grd_10 AR_RED_GROUND_P3
+   side red
+   position 10:31:59.35n 66:54:46.82w altitude 0.0 m agl
+end_platform
+
+# Radar (Snow Drift [9S18M1])
+platform p3_ven_fac_09 TIER_A_GROUND
+   side red
+   position 10:33:35.00n 66:54:41.88w altitude 0.0 m agl
+end_platform
+
+# AAA Sec (40mm/70 Bofors x 2, Flycatcher FCR)
+platform p3_ven_grd_11 TIER_A_GROUND
+   side red
+   position 10:27:04.32n 66:54:14.25w altitude 0.0 m agl
+end_platform
+
+# SAM Sec (SA-24 Grinch [9K338 Igla-S] MANPADS x 3)
+platform p3_ven_grd_12 TIER_A_GROUND
+   side red
+   position 10:26:59.66n 66:53:53.97w altitude 0.0 m agl
+end_platform
+
+# AAA Plt/3 (23mm ZU-23-2 + SA-24 Grinch [ZOM-1-4] x 2)
+platform p3_ven_grd_13 AR_RED_GROUND_P3_AA
+   side red
+   position 10:28:54.43n 66:53:45.18w altitude 0.0 m agl
+end_platform
+
+# Radar (Bill Board B [9S15M Obzor])
+platform p3_ven_fac_10 TIER_A_GROUND
+   side red
+   position 10:19:38.10n 66:53:39.39w altitude 0.0 m agl
+end_platform
+
+# Radar (High Screen B [9S19M2 Imbir])
+platform p3_ven_fac_11 TIER_A_GROUND
+   side red
+   position 10:18:56.28n 66:53:33.78w altitude 0.0 m agl
+end_platform
+
+# SAM Sec (SA-24 Grinch [9K338 Igla-S] MANPADS x 3)
+platform p3_ven_grd_14 TIER_A_GROUND
+   side red
+   position 10:30:51.14n 66:53:19.85w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80A APC x 3)
+platform p3_ven_grd_15 TIER_A_GROUND
+   side red
+   position 10:24:37.16n 66:53:06.03w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80A APC x 3)
+platform p3_ven_grd_16 AR_RED_GROUND_P3
+   side red
+   position 10:28:11.08n 66:53:03.49w altitude 0.0 m agl
+end_platform
+
+# SSM Sec (C-802)
+platform p3_ven_fac_12 TIER_A_GROUND
+   side red
+   position 10:36:35.62n 66:51:46.15w altitude 0.0 m agl
+end_platform
+
+# SSM Plt (AT-14 Spriggan [9M133 Kornet])
+platform p3_ven_fac_13 TIER_A_GROUND
+   side red
+   position 10:36:43.80n 66:50:34.31w altitude 0.0 m agl
+end_platform
+
+# Radar (Snow Drift [9S18M1])
+platform p3_ven_fac_14 TIER_A_GROUND
+   side red
+   position 10:26:55.56n 66:48:03.21w altitude 0.0 m agl
+end_platform
+
+# Radar (China JY-27A)
+platform p3_ven_fac_15 TIER_A_GROUND
+   side red
+   position 10:32:41.92n 66:46:52.18w altitude 0.0 m agl
+end_platform
+
+# Arty Bty (152mm/48 2S19 MSTA-S Self-Propelled Howitzer x 6)
+platform p3_ven_grd_17 TIER_A_GROUND
+   side red
+   position 10:36:51.39n 66:46:49.51w altitude 0.0 m agl
+end_platform
+
+# Motor Rifle Plt (BTR-80A APC x 3)
+platform p3_ven_grd_18 TIER_A_GROUND
+   side red
+   position 10:37:29.61n 66:44:32.34w altitude 0.0 m agl
+end_platform
+
+# Radar (Bill Board B [9S15M Obzor])
+platform p3_ven_fac_16 TIER_A_GROUND
+   side red
+   position 10:28:09.52n 66:42:12.41w altitude 0.0 m agl
+end_platform
+
+# Mech Inf Plt (BMP-3 IFV x 3)
+platform p3_ven_grd_19 TIER_A_GROUND
+   side red
+   position 10:28:16.71n 66:35:01.71w altitude 0.0 m agl
+end_platform

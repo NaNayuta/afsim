@@ -1,0 +1,63 @@
+# =============================================================================
+# 便携式防空导弹（Igla / MANPADS = Man-Portable Air-Defense System）近似弹
+# 用途：D15 地面窗口低烈度近程反扑（扩展层，史实有"目标区近程地面火力、来源未定"依据）
+# -----------------------------------------------------------------------------
+# 设计约束（与 S-300/Buk 中远程 SAM 明确区分）：
+#   - 弹速慢（mach 1.6 ≈ 540 kts）、有效飞行 10 s（≈ 2.8 km 量级），
+#     配合策略层 6 km 发射门限，形成"近距离、低烈度、可观测但不一击必杀"的对抗；
+#   - 弹头杀伤半径 30 m、pk 0.15：单发难以直接击落 MH-47G，
+#     避免把 900 s 地面窗口打崩（CMO 硬不变量：直升机被击落即终局失败）。
+# =============================================================================
+
+infrared_signature MANPADS_INFRARED_SIGNATURE
+   constant 0.3 watts/steradian
+end_infrared_signature
+
+optical_signature  MANPADS_OPTICAL_SIGNATURE
+   constant 0.1 m^2
+end_optical_signature
+
+radar_signature    MANPADS_RADAR_SIGNATURE
+   constant 0.1 m^2
+end_radar_signature
+
+platform_type MANPADS_MISSILE WSF_PLATFORM
+   icon SA-10_Missile
+
+   infrared_signature MANPADS_INFRARED_SIGNATURE
+   optical_signature  MANPADS_OPTICAL_SIGNATURE
+   radar_signature    MANPADS_RADAR_SIGNATURE
+
+   mover WSF_STRAIGHT_LINE_MOVER
+      average_speed                 540.0 kts
+      maximum_lateral_acceleration  12.0 g
+      guidance_mode                 lead_pursuit
+   end_mover
+
+   processor fuse WSF_AIR_TARGET_FUSE
+      max_time_of_flight_to_detonate  10.0 sec
+   end_processor
+
+   processor seeker WSF_PERFECT_TRACKER
+      update_interval  0.5 s
+   end_processor
+end_platform_type
+
+weapon_effects MANPADS_EFFECT WSF_GRADUATED_LETHALITY
+   radius_and_pk  30.0 m  0.02   # P3 扩编后重新标定：RNG 漂移下须把单发致命概率压低，确保 900 s 窗口不被一击打崩
+end_weapon_effects
+
+weapon MANPADS WSF_EXPLICIT_WEAPON
+   launched_platform_type MANPADS_MISSILE
+
+   weapon_effects MANPADS_EFFECT
+
+   quantity               2
+
+   firing_delay           0.5 sec
+   salvo_interval         3.0 sec
+
+   slew_mode              azimuth_and_elevation
+   azimuth_slew_limits    -180.0 deg 180.0 deg
+   elevation_slew_limits   5.0 deg  70.0 deg
+end_weapon

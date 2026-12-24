@@ -20,16 +20,55 @@ end_platform_type
 
 # 固定翼飞机（F-16A / RQ-170）
 platform_type TIER_A_AIRCRAFT WSF_PLATFORM
-   icon Generic_Fighter
+   icon f16
    category TIER_A_STATIC
    infrared_signature FIGHTER_INFRARED_SIG
    optical_signature  FIGHTER_OPTICAL_SIG
    radar_signature    FIGHTER_RADAR_SIG
 end_platform_type
 
-# 地面雷达站 / 岸防导弹 / 防空排（Buk-M2E / C-802）
+# 地面雷达站（Mys-M1E / JYL-1 / Snow Drift / Bill Board B / High Screen B / JY-27A）
+# 2026-12-24 显示层拆分：原 TIER_A_GROUND 同时承载雷达/C-802/步兵/高炮/火炮，
+# 导致 30 个静态地面单位在 Mystic 中全部画成雷达图标；现按兵种拆分为 5 个类型，
+# 均只换 icon、物理签名完全一致、不挂传感器/武器/处理器/策略，零 RNG 影响。
 platform_type TIER_A_GROUND WSF_PLATFORM
-   icon Ground_Vehicle
+   icon ground_radar
+   category TIER_A_STATIC
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+end_platform_type
+
+# 岸防/反坦克导弹排（C-802 SSM Sec、AT-14 Spriggan SSM Plt）
+platform_type TIER_A_SSM WSF_PLATFORM
+   icon sa-10_launcher
+   category TIER_A_STATIC
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+end_platform_type
+
+# 摩托化/机械化步兵排（BTR-80 / BTR-80A / BMP-3）
+platform_type TIER_A_INFANTRY WSF_PLATFORM
+   icon infantry
+   category TIER_A_STATIC
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+end_platform_type
+
+# 高炮排 / 防空导弹排（ZU-23-2、Bofors、SA-3、SA-17、Igla-S MANPADS）
+platform_type TIER_A_AAA WSF_PLATFORM
+   icon aaa
+   category TIER_A_STATIC
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+end_platform_type
+
+# 自行火炮营（152mm/48 2S19 MSTA-S）
+platform_type TIER_A_ARTY WSF_PLATFORM
+   icon tank
    category TIER_A_STATIC
    infrared_signature VEHICLE_INFRARED_SIGNATURE
    optical_signature  VEHICLE_OPTICAL_SIGNATURE

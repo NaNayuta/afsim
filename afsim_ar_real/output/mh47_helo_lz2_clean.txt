@@ -1,0 +1,166 @@
+# =============================================================================
+# 真实运输直升机类型（对应 CMO 想定 MH-47G "Extortion 1" / Chinook）
+# mover 用本机 hellfire 演示真实 HELO_MOVER（旋翼机运动模型），特征用 fighter 通用值。
+# 挂两个默认 off 的"里程碑标记传感器"：不用于探测，仅由脚本在飞抵目标区/返航点时
+# TurnOn，在 EVT 里留下 SENSOR_TURNED_ON 痕迹，供离线计分判定活捉/返航。
+# 这是 L1 骨架新增的真实平台，替换原先"用蓝机损失占位 helo_down"的做法。
+# =============================================================================
+
+include_once platforms/helo_mover.txt
+include_once signatures/fighter_sigs.txt
+
+# 里程碑标记传感器：极短作用距离、默认关闭，只作状态标记，不参与任何交战/探测判定。
+sensor HVT_MARKER WSF_ESM_SENSOR
+   maximum_range 1 m
+   frame_time 3600 sec
+   frequency_band 1 ghz 2 ghz
+   receiver
+      detection_threshold 100 db
+      noise_power -200 dbw
+   end_receiver
+end_sensor
+
+sensor RETURN_MARKER WSF_ESM_SENSOR
+   maximum_range 1 m
+   frame_time 3600 sec
+   frequency_band 1 ghz 2 ghz
+   receiver
+      detection_threshold 100 db
+      noise_power -200 dbw
+   end_receiver
+end_sensor
+
+# 里程碑脚本处理器（状态机）：会合点突入 → 抵 LZ → 守 15 分钟 → 抓到 → 撤离。
+# 忠实层对齐 CMO 原剧本：hvt_marker 不再"飞抵即触发"，而是"抵 LZ + 守 900s 仍存活"才触发；
+# return_marker 在抓到后经撤离抽象时间触发。只在状态翻转瞬间 TurnOn，计分全部离线完成。
+processor AR_HELO_MILESTONE WSF_SCRIPT_PROCESSOR
+   script_variables
+      # CMO 原版 LZ Fuerte Tiuna 四边形（RP-763~766）中心：
+      # 10:26:58.30n 66:54:04.56w；原版判据为 EXTORTION #1 在 LZ 区域内停留 900s
+      double hvt_lat = 10.449529;    # LZ 中心 10:26:58.30n
+      double hvt_lon = -66.901266;   # 66:54:04.56w
+      double hvt_arrive_m = 2000.0;  # 抵 LZ 判定（2km 圈，对齐 CMO LZ 尺度）
+      bool hvt_marked = false;
+      bool ret_marked = false;
+      double arrive_time = -1.0;      # 抵 LZ 时刻
+      double hold_duration = 900.0;   # 守 15 分钟（原剧本 "Hold the LZ for 15 minutes"）
+      # D17：可见返航至会合点（取代 300 s 纯时间抽象）；会合点为硫磺岛号方向的空间抽象交接点
+      double return_lat = 10.7500;    # 10:45:00n（突入出发会合点方向）
+      double return_lon = -66.8500;   # 66:51:00w
+      double return_arrive_m = 3000.0;  # 抵会合点判定（3 km）
+      double return_fallback_s = 750.0; # 航线异常兜底：抓到后最长 12.5 min 触发返航里程碑
+      double last_pos_log = -100.0;     # 返航航迹留痕
+      bool   secured_spawned = false;   # 方案 A：活捉瞬间可见标记是否已创建
+   end_script_variables
+
+   # Haversine 地面距离（米）。实测 PLATFORM.Latitude()/Longitude() 返回【度】，
+   # 故先统一转弧度再计算。使用已验证 API：Latitude()/Longitude()/Math.DEG_PER_RAD()/Math.Sin/Cos/ATan2/Sqrt
+   script double groundM(double tLatDeg, double tLonDeg)
+      double r = 6371000.0;
+      double p1 = PLATFORM.Latitude() / Math.DEG_PER_RAD();
+      double p2 = tLatDeg / Math.DEG_PER_RAD();
+      double dp = p2 - p1;
+      double dl = (tLonDeg - PLATFORM.Longitude()) / Math.DEG_PER_RAD();
+      double a = Math.Sin(dp/2.0)*Math.Sin(dp/2.0) +
+                 Math.Cos(p1)*Math.Cos(p2)*Math.Sin(dl/2.0)*Math.Sin(dl/2.0);
+      double c = 2.0*Math.ATan2(Math.Sqrt(a), Math.Sqrt(1.0-a));
+      return r*c;
+   end_script
+
+   # 方案 A：活捉成立瞬间在 HVT 坐标动态创建蓝方 marker 实体，
+   # 让 Mystic 回放肉眼可见"Kingmaker 已控制"（无传感器/武器/运动，不参与交战）。
+   script void spawnSecuredMarker()
+      if (secured_spawned) { return; }
+      WsfPlatform p = WsfSimulation.CreatePlatform("AR_HVT_CAPTURED");
+      p.ProcessInput("side blue");
+      p.ProcessInput("position 10:26:58.3n 66:54:04.6w altitude 0.0 m agl");
+      WsfPlatform pa = WsfSimulation.AddPlatform(p, "kingmaker_secured");
+      if (pa.IsValid())
+      {
+         secured_spawned = true;
+         writeln("CMO_VISIBLE kingmaker_secured ADDED (blue marker at HVT) t=", TIME_NOW);
+      }
+      else
+      {
+         writeln("CMO_VISIBLE ERROR kingmaker_secured add failed t=", TIME_NOW);
+      }
+   end_script
+
+   update_interval 2 sec
+   on_update
+      # 阶段1：抵 LZ（首次进入 15km 圈）
+      if (arrive_time < 0.0)
+      {
+         if (groundM(hvt_lat, hvt_lon) < hvt_arrive_m)
+         {
+            arrive_time = TIME_NOW;
+            writeln(PLATFORM.Name(), " MILESTONE arrived LZ t=", TIME_NOW);
+            # 方案 A：映射 CMO 原版 A_Mensaje entrada Area 通报
+            writeln("CMO_MSG LZ_TOUCHDOWN: Extortion 1, touchdown confirmed at LZ Fuerte Tiuna. The clock is running. Hold position for 15 mikes. Out. t=", TIME_NOW);
+         }
+      }
+      # 阶段2：守 15 分钟，守满且存活 → 抓到 Kingmaker（+250）
+      if (!hvt_marked && arrive_time >= 0.0)
+      {
+         if (TIME_NOW - arrive_time >= hold_duration)
+         {
+            PLATFORM.Sensor("hvt_marker").TurnOn();
+            writeln(PLATFORM.Name(), " MILESTONE hvt_marker ON (secured after 900s) t=", TIME_NOW);
+            hvt_marked = true;
+            # 方案 A：映射 CMO 原版 A_Give_Points Troops on ground 通报 + 可见标记
+            writeln("CMO_MSG KINGMAKER_SECURED (+250): This is Extortion 1. We have Kingmaker. Repeat: Package secured. Initiating extraction to the Iwo Jima. t=", TIME_NOW);
+            spawnSecuredMarker();
+            # D17：平台内 route 在 ~900 s 盘旋后自动转为北向返航，这里记录门控时刻
+            writeln(PLATFORM.Name(), " MILESTONE return_phase engaged t=", TIME_NOW);
+         }
+      }
+      # 阶段3：可见返航到会合点才触发 return_marker（+65）；航线异常有 750 s 兜底
+      if (hvt_marked && !ret_marked)
+      {
+         if (TIME_NOW - last_pos_log >= 120.0)
+         {
+            last_pos_log = TIME_NOW;
+            writeln(PLATFORM.Name(), " RETURN_POS lat=", PLATFORM.Latitude(),
+                    " lon=", PLATFORM.Longitude(), " rv_dist=",
+                    Format.Fixed(groundM(return_lat, return_lon), 0), " t=", TIME_NOW);
+         }
+         bool at_rv = (groundM(return_lat, return_lon) < return_arrive_m);
+         bool timed_out = (TIME_NOW - (arrive_time + hold_duration) >= return_fallback_s);
+         if (at_rv || timed_out)
+         {
+            PLATFORM.Sensor("return_marker").TurnOn();
+            writeln(PLATFORM.Name(), " MILESTONE return_marker ON t=", TIME_NOW);
+            ret_marked = true;
+            # 方案 A：映射 CMO 原版 A_Puntos_Regreso 通报
+            writeln("CMO_MSG SAFE_RETURN (+65): Touchdown confirmed. Welcome back to the boat, Extortion 1. The package is being transferred to the SCIF for immediate processing. Outstanding work today, gentlemen. Mission Accomplished. t=", TIME_NOW);
+         }
+      }
+   end_on_update
+end_processor
+
+# 基础类型（L1 骨架，物理层）：不含任何策略逻辑。
+# 里程碑 processor 由策略文件里的 AR_MH47G 派生类型决定挂载与否。
+platform_type MH47G_BASE WSF_PLATFORM
+   icon chinook
+   side blue
+   infrared_signature FIGHTER_INFRARED_SIG
+   optical_signature  FIGHTER_OPTICAL_SIG
+   radar_signature    FIGHTER_RADAR_SIG
+
+   sensor hvt_marker HVT_MARKER
+      off
+   end_sensor
+   sensor return_marker RETURN_MARKER
+      off
+   end_sensor
+
+   # P1.5 旋翼机运动模型（HELO_MOVER）——历史卡死根因已查明：rotorcraft 需用
+   # 原生 route 语法（无 navigation 子块、waypoint 带 altitude agl、终点 stop），
+   # 不能沿用 AIR_MOVER 的 route navigation + speed kts。验证见 p1.5_helo_smoke.txt。
+   mover HELO_MOVER
+      start_mode CRUISE
+   end_mover
+
+   processor task_mgr WSF_TASK_PROCESSOR
+   end_processor
+end_platform_type

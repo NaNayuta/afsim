@@ -1,0 +1,48 @@
+# =============================================================================
+# P1.5 旋翼机运动 + 真实突入 route 最小验证（不污染四格）
+# 验证：HELO_MOVER（WSF_ROTORCRAFT_MOVER）用 rotorcraft 原生 route 语法
+#       （无 navigation 子块、waypoint 带 altitude agl）能否从会合点飞到 HVT。
+# 历史问题：沿用 AIR_MOVER 的 "route navigation ... speed kts" 语法给 rotorcraft，
+#           只漂移 1.8km 即停。本 smoke 用 hellfire demo 的正确语法。
+# =============================================================================
+file_path .
+
+terrain
+   geotiff terrain/theater_dem_s16.tif
+end_terrain
+
+include_once platforms/helo_mover.txt
+include_once signatures/fighter_sigs.txt
+
+platform_type TEST_HELO WSF_PLATFORM
+   icon HELO
+   infrared_signature FIGHTER_INFRARED_SIG
+   optical_signature FIGHTER_OPTICAL_SIG
+   radar_signature FIGHTER_RADAR_SIG
+
+   mover HELO_MOVER
+      start_mode CRUISE
+   end_mover
+
+   execute at_interval_of 30 s
+      writeln("HELO t=", TIME_NOW, " lat=", PLATFORM.Latitude(),
+              " lon=", PLATFORM.Longitude(), " alt=", PLATFORM.Altitude());
+   end_execute
+end_platform_type
+
+platform mh47 TEST_HELO
+   side blue
+   position 10:45:00.0n 66:52:00.0w altitude 120 m agl
+   route
+      position 10:45:00.0n 66:52:00.0w altitude 120 m agl
+      position 10:24:30.0n 66:53:00.0w altitude 120 m agl
+      stop
+   end_route
+end_platform
+
+event_pipe
+   file output/p1.5_helo_smoke.aer
+end_event_pipe
+
+end_time 20 min
+random_seed 6453

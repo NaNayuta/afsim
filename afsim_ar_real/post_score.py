@@ -65,9 +65,10 @@ def analyze(case):
         if "WEAPON_FIRED" in ln:
             parts = ln.split()
             shooter = parts[2] if len(parts) > 2 else ""
-            if shooter.startswith("blue_strike"):
+            # P1 制空维度：蓝方计入打击机(UCAV)+舰载联队战机；红方计入 SAM 营+战斗机
+            if shooter.startswith(("blue_strike", "f35c", "f18f")):
                 blue_fired += 1
-            elif "sam_bn" in shooter or "buk_bn" in shooter:
+            elif "sam_bn" in shooter or "buk_bn" in shooter or shooter.startswith("su30"):
                 red_fired += 1
         if "PLATFORM_BROKEN" in ln:
             parts = ln.split()

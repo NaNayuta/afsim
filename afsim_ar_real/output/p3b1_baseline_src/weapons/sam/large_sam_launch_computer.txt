@@ -1,0 +1,49 @@
+# ****************************************************************************
+# CUI
+#
+# The Advanced Framework for Simulation, Integration, and Modeling (AFSIM)
+#
+# The use, dissemination or disclosure of data in this file is subject to
+# limitation or restriction. See accompanying README and LICENSE for details.
+# ****************************************************************************
+# * * ************************************** * *
+# *   ****** Demonstration input file ******   *
+# *   ******      UNCLASSIFIED        ******   *
+# * * ************************************** * *
+
+# Launch/engagement computer for the Large SAM
+
+script bool Large_SAM_LaunchComputer(WsfTrack aTrack,
+                                     WsfPlatform aLauncher,
+                                     string aEnvelopeName,
+                                     double aLaunchDelay)
+
+   bool canIntercept = false;
+
+   # 拦截点高度用目标真实 MSL 海拔（地形版发射车被抬到 ~900 m，相对高度不再等于 MSL）。
+   # 原 TODO：相对高度仅在发射车 0 高度时等于绝对 MSL。改为 发射车MSL + 相对高度 = 目标MSL。
+   double tgtAlt = aLauncher.Altitude() + aLauncher.RelativeAltitudeOf(aTrack);
+
+   double maxTOF = 0.0;
+   double avgSpd = 0.0;
+   double maxRng = 0.0;
+   double shootDelay = 0.0;
+
+   # simple wpn-spd data for now
+   maxRng = 25.0 * 1852.0;   # 25 nautical miles
+   maxTOF = 27.0;
+   avgSpd = 2643.0 * 1852.0 / 3600.0; # kts -> m/sec
+
+   WsfWaypoint intercept = WsfWaypoint();
+   double tti = aLauncher.InterceptLocation2D(aTrack, intercept, avgSpd, aLaunchDelay + shootDelay);
+   if ((tti > 0.0) && (tti < maxTOF))
+   {
+      double lat = intercept.Latitude();
+      double lon = intercept.Longitude();
+      WsfGeoPoint point;
+      point = point.Construct(lat, lon, tgtAlt);
+      canIntercept = point.WithinZoneOf(aLauncher, aEnvelopeName);
+   }
+
+   return canIntercept;
+end_script

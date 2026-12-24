@@ -1,0 +1,21 @@
+# =============================================================================
+# 红方【完整策略增量包】- 仅 full 格 include（BA、BB）
+# 与裸态的唯一区别：本文件只 $define 宏 + 注入真实任务器定义；
+# platform_type 公共定义（base_naked.txt）里用宏选中这些处理器。
+# 必须在本 case 的 include setup.txt 之前 include，宏才能生效。
+# =============================================================================
+
+$define RED_TASK_MGR AR_RED_ENGAGE_TASKER
+$define RED_MED_TASK_MGR AR_RED_ENGAGE_TASKER_MED
+$define RED_CATEGORY ENGAGEMENT
+$define RED_FIGHTER_TASK_MGR AR_RED_FIGHTER_TASKER
+$define RED_EMCON_MGR AR_RED_EMCON_TASKER
+$define RED_GROUND_TASK_MGR AR_GROUND_SKIRMISH_TASKER
+$define RED_P3_GROUND_TASK_MGR AR_P3_SKIRMISH_TASKER
+
+include_once strategies/red_engage_tasker.txt
+include_once strategies/red_engage_tasker_med.txt
+include_once strategies/red_fighter_tasker.txt
+include_once strategies/red_emcon_tasker.txt
+include_once strategies/red_ground_skirmish_tasker.txt
+include_once strategies/p3_skimish_tasker.txt

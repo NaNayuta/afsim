@@ -7,5 +7,10 @@
 
 $define BLUE_TASK_MGR AR_BLUE_STRIKE_TASKER
 $define HELO_MILESTONE AR_HELO_MILESTONE
+$define BLUE_FIGHTER_TASK_MGR AR_BLUE_FIGHTER_TASKER
+$define BLUE_SOJ_TASK_MGR SOJ_TASK_MGR
+$define BLUE_STANDOFF_TASK_MGR AR_BLUE_STANDOFF_TASKER
 
 include_once strategies/blue_strike_tasker.txt
+include_once strategies/blue_fighter_tasker.txt
+include_once strategies/p3_standoff_tasker.txt

@@ -111,6 +111,12 @@ platform_type LARGE_SAM_BATTALION WSF_PLATFORM
 
    processor data_mgr WSF_TRACK_PROCESSOR
       purge_interval 60 seconds
+      # P2.5 IADS 网络化（2026-12-23）：本营（ACQ 雷达）航迹上报 IADS 指挥所
+      # （指挥所的接收 comm 叫 sub_net；经本营 cmdr_net 发）
+      report_to commander via cmdr_net to sub_net
+      report_interval 5 seconds
+      fused_track_reporting on
+      raw_track_reporting   off
    end_processor
 
    processor task_mgr LARGE_SAM_BATTALION_TASK_MGR

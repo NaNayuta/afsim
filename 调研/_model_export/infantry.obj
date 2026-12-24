@@ -1,0 +1,42 @@
+# file written by OpenSceneGraph
+
+mtllib infantry.mtl
+
+
+g E:/AFSIM/afsim-2.9.0-win64/resources/models/simple/infantry.osgb_0
+
+g E:/AFSIM/afsim-2.9.0-win64/resources/models/simple/infantry.osgb_infantry.ogl_0
+
+o E:/AFSIM/afsim-2.9.0-win64/resources/models/simple/infantry.osgb_infantry.ogl__Geometry_0
+usemtl material_1
+
+v -12 -8 -6.9938221258780686e-07
+v 12 -8 -6.9938221258780686e-07
+v 12 8 6.9938221258780686e-07
+v -12 8 6.9938221258780686e-07
+# 4 elements written
+f 1/ 2/ 3/ 
+f 1/ 3/ 4/ 
+
+o E:/AFSIM/afsim-2.9.0-win64/resources/models/simple/infantry.osgb_infantry.ogl__Geometry_1
+usemtl material_2
+
+v -12 -8 -6.9938221258780686e-07
+v 12 -8 -6.9938221258780686e-07
+v 12 8 6.9938221258780686e-07
+v -12 8 6.9938221258780686e-07
+# 4 elements written
+l 5/ 6/ 
+l 7/ 8/ 
+l 5/ 5/ 
+
+o E:/AFSIM/afsim-2.9.0-win64/resources/models/simple/infantry.osgb_infantry.ogl__Geometry_2
+usemtl material_2
+
+v -12 -8 -0.5000007152557373
+v 12 8 -0.49999931454658508
+v -12 8 -0.49999931454658508
+v 12 -8 -0.5000007152557373
+# 4 elements written
+l 9/ 10/ 
+l 11/ 12/ 

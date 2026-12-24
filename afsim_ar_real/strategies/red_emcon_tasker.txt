@@ -1,0 +1,91 @@
+# =============================================================================
+# 红方【完整策略】EMCON 处理器（P2 / Q2 落地，2026-12-23）
+# 挂在每个 SAM 营（AR_RED_SAM_BN / AR_RED_MED_SAM_BN）的 emcon_mgr 上。
+# 控制本营下属 ACQ 搜索雷达（sensor acq_radar）的「主动 ↔ 被动」切换：
+#   - 威胁触发关机：本营 MasterTrackList 出现敌方航迹、且距离 ≤ threat_range_m
+#     → TurnOff（转被动，规避被 ESM 定位/SEAD 打击）
+#   - 被动持续 passive_time_s 后重新 TurnOn（再开机）
+#   - 开机后至少 min_active_s 才允许再次关机（防抖）
+# 对应 CMO 原剧本 A_Apaga Radar de S300 / A_Radar_ON_S300 的「雷达主动↔被动」。
+#
+# ★ 本文件是「优化红方」时允许改动的 L2 策略件 —— 下面的参数就是 EMCON 的抓手。
+# ★ 裸态（naked）走 AR_EMCON_NOOP 空壳，不执行本逻辑（EMCON 属策略）。
+# ★ P2 让 EMCON 有意义的前置：蓝方 strike 只打「正在发射（有 ESM 动态航迹）」的雷达
+#   （见 strategies/blue_strike_tasker.txt 的 radarEmitting()）。
+# =============================================================================
+
+processor AR_RED_EMCON_TASKER WSF_SCRIPT_PROCESSOR
+   script_variables
+      # ---- EMCON 变量（进化抓手）----
+      bool   emcon_enabled      = true;     # false = 不启用 EMCON（雷达常开）
+      double threat_range_m     = 60000.0;  # 敌航迹进入此距离 → 转被动
+      double passive_time_s     = 30.0;     # 被动（关机）持续时间
+      double min_active_s       = 20.0;     # 最短开机时间（防抖）
+      double threat_fresh_s     = 30.0;     # 只把「最近更新」的航迹当威胁（陈旧航迹不算）
+
+      # ---- 状态 ----
+      bool   passive = false;
+      double passive_until = 0.0;
+      double active_since = -1.0;
+   end_script_variables
+
+   # 只把「SEAD 威胁」当关机触发：来袭弹药（滑翔弹/GPS 弹等，名字含 "_bomb_"）。
+   # 不把直升机/运输机等普通航迹当威胁 —— 否则 EMCON 会变成"自盲放走直升机"。
+   script bool isSeadThreat(WsfTrack t)
+      string nm = t.TargetName();
+      if (nm.Contains("_bomb_")) { return true; }
+      return false;
+   end_script
+
+   update_interval 2 sec
+   on_update
+      if (!emcon_enabled) { return; }
+
+      # --- 找到本营的 ACQ 雷达传感器（在 subordinate 平台上）---
+      WsfSensor acq;
+      foreach (WsfPlatform sub in PLATFORM.Subordinates())
+      {
+         WsfSensor s = sub.Sensor("acq_radar");
+         if (s.IsValid()) { acq = s; }
+      }
+      if (!acq.IsValid()) { return; }
+
+      # --- 被动态：计时到期再开机 ---
+      if (passive)
+      {
+         if (TIME_NOW >= passive_until)
+         {
+            acq.TurnOn();
+            passive = false;
+            active_since = TIME_NOW;
+            writeln("EMCON_ON ", PLATFORM.Name(), " t=", TIME_NOW);
+         }
+         return;
+      }
+
+      # --- 主动态 ---
+      if (active_since < 0.0) { active_since = TIME_NOW; }
+      if (TIME_NOW - active_since < min_active_s) { return; }
+
+      # --- 威胁判定：MasterTrackList 里「新鲜」的敌方航迹进入 threat_range_m ---
+      bool threat = false;
+      int n = PLATFORM.MasterTrackList().Count();
+      for (int i = 0; i < n; i = i + 1)
+      {
+         WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (!t.IsValid()) { continue; }
+         if (t.SideValid() && (t.Side() == PLATFORM.Side())) { continue; }
+         if (t.TimeSinceUpdated() > threat_fresh_s) { continue; }
+         if (!isSeadThreat(t)) { continue; }
+         if (PLATFORM.GroundRangeTo(t) <= threat_range_m) { threat = true; }
+      }
+
+      if (threat)
+      {
+         acq.TurnOff();
+         passive = true;
+         passive_until = TIME_NOW + passive_time_s;
+         writeln("EMCON_OFF ", PLATFORM.Name(), " t=", TIME_NOW);
+      }
+   end_on_update
+end_processor

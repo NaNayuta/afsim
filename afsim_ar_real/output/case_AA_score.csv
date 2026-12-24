@@ -3,8 +3,8 @@ weapon_fired,0
 weapon_hit,0
 weapon_missed,0
 platform_broken,0
-task_assigned,8
-local_track_initiated,43
+task_assigned,26
+local_track_initiated,228
 operating_level_changed,0
 blue_fired,0
 red_sam_fired,0

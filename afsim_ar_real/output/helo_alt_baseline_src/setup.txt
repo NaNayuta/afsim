@@ -1,0 +1,52 @@
+# =============================================================================
+# 绝对决心真实场景 - 公共设置
+# 类型定义全部来自本机 AFSIM 2.9.0 demos/iads（真实可用，非杜撰）
+# 策略解耦：task_mgr 由 strategies/ 下的独立 platform_type 覆盖
+# =============================================================================
+
+file_path .
+
+# ucav.txt 里 include 用到 $(BLUE_GLIDE_BOMB_1_MODEL)；不定义即展开为空，
+# 指向 blue_glide_bomb_1.txt。注意：定义为空值会破坏后续 include 解析，故不定义。
+
+# 地形：挂载 CMO 同源 30 弧秒 DEM（阶段 1 转换成品，int16/无压缩/EPSG:4326/416 条带）。
+# 地形版基线（阶段 3）：地面平台被抬到真实海拔，雷达视距与低空遮蔽生效。
+# 平坦对照版永久保留于 afsim_ar_flat/，其 setup.txt 仍无 terrain 块。
+terrain
+   geotiff terrain/theater_dem_s16.tif
+end_terrain
+
+# 事件输出 enable 列表（照抄本机 IADS 演示，已验证可跑）
+include event_output.txt
+include event_pipe.txt
+
+# ---- 公共类型定义（物理层，不含策略） ----
+include_once platforms/common.txt
+include_once platforms/cmdr_players.txt
+include_once platforms/radar_players.txt
+include_once platforms/sam_players.txt
+include_once platforms/blue_players.txt
+include_once platforms/ucav.txt
+include_once platforms/helo_mover.txt
+include_once platforms/mh47_helo.txt
+include_once platforms/tier_a_static.txt
+include_once platforms/fighter.txt
+# B 案分阶段时间轴 L1 骨架（MC-130J 加油走廊 / 值班巡逻 / 地面反扑单位）
+include_once platforms/phase_bases.txt
+# D18 选项 2：P3 低烈度持续对峙层平台类型（派生自 FIGHTER）
+include_once platforms/p3_standoff_patrol.txt
+# 方案 B：RQ-170 Sentinel 独立 ISR 侦察巡逻平台类型（取代静态占位）
+include_once platforms/rq170_isr.txt
+# 方案 A：HVT 活捉瞬间可见判据标记平台类型
+include_once platforms/hvt_capture_marker.txt
+
+# ---- 派生平台类型：公共裸态基线 ----
+# 必须在所有基类之后 include（派生自 UCAV / LARGE_SAM_BATTALION / MH47G_BASE）。
+# 完整策略格在 case 文件里额外 include_once strategies/blue_strategy.txt /
+# red_strategy.txt，重定义同名 platform_type 覆盖为可交战态。
+include_once strategies/base_naked.txt
+
+# ---- 通信网与交战区 ----
+include_once scenarios/nets_zones.txt
+# 方案 A：Mystic 回放可见判据层（预定义标注，显示层生效、零 RNG 影响）
+include_once scenarios/visual_elements.txt

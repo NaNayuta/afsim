@@ -25,6 +25,12 @@ processor AR_BLUE_STRIKE_TASKER WSF_SCRIPT_PROCESSOR
       double drop_range = 9000.0;
       # P0.5 防区外 SEAD：雷达类滑翔弹（比例导引，LAR 74 km）25 km 投放（最远可靠射程）。
       double drop_range_radar = 25000.0;
+      # B 案精修：S1 SEAD 节流（对应规划「限制单周期发射数，不一次倾泻」）。
+      # 每机每 45 s 最多投 1 发，把 9 发从 168–400 s 摊到 168–~530 s（S1 02:30–10:00 内）。
+      double first_drop_t = 150.0;
+      double last_drop_t = 600.0;
+      double salvo_interval_s = 45.0;
+      double last_shot_t = -1000.0;
    end_script_variables
 
    on_initialize2
@@ -35,14 +41,32 @@ processor AR_BLUE_STRIKE_TASKER WSF_SCRIPT_PROCESSOR
    end_on_initialize2
 
    # 雷达类：采集雷达 + 常开预警雷达（对应 radar_neutralized +50）
+   # P2 EMCON 变量化（2026-12-23）：**只有雷达正在发射（被蓝方 ESM 探测到 → 产生
+   # 非预置动态航迹）才可被瞄准**。红方把雷达转被动 → ESM 航迹消失 → 蓝方不再投弹。
+   # 这样"雷达开机↔被定位↔关机规避↔再开机"的 SEAD 攻防循环才成立。
+   script bool radarEmitting(string aName)
+      int n = PLATFORM.MasterTrackList().Count();
+      for (int i = 0; i < n; i = i + 1)
+      {
+         WsfTrack e = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (e.IsValid() && !e.IsPredefined() && e.TargetName() == aName)
+         {
+            if (e.TimeSinceUpdated() < 30.0) { return true; }
+         }
+      }
+      return false;
+   end_script
+
    script bool isRadarTarget(WsfTrack t)
       if (!t.IsValid()) return false;
       if (!t.IsPredefined()) return false;
       string nm = t.TargetName();
-      if (nm == "sam_bn_1_acq" || nm == "sam_bn_2_acq" ||
-          nm == "buk_bn_1_acq" || nm == "buk_bn_2_acq" ||
-          nm == "red_ew_radar") return true;
-      return false;
+      bool isRadarName = (nm == "sam_bn_1_acq" || nm == "sam_bn_2_acq" ||
+                          nm == "buk_bn_1_acq" || nm == "buk_bn_2_acq" ||
+                          nm == "red_ew_radar");
+      if (!isRadarName) return false;
+      if (!radarEmitting(nm)) return false;
+      return true;
    end_script
 
    # 阵地类：SAM 营本体（对应 s300_destroyed +75）
@@ -72,6 +96,7 @@ processor AR_BLUE_STRIKE_TASKER WSF_SCRIPT_PROCESSOR
       }
       if (shot)
       {
+         last_shot_t = TIME_NOW;
          writeln(PLATFORM.Name(), " STRIKE fired ", wpn, " at ", tTrack.TargetName(), " t=", TIME_NOW);
       }
       return shot;
@@ -85,6 +110,8 @@ processor AR_BLUE_STRIKE_TASKER WSF_SCRIPT_PROCESSOR
 
    update_interval 3 sec
    on_update
+      if (TIME_NOW < first_drop_t || TIME_NOW > last_drop_t) { return; }
+      if ((TIME_NOW - last_shot_t) < salvo_interval_s) { return; }
       int n = PLATFORM.MasterTrackList().Count();
       # 数组随航迹数增长（PushBack 是本版本支持的追加方法）
       while (tgt_engaged.Size() < n)

@@ -1,0 +1,143 @@
+# =============================================================================
+# P3 低烈度持续对峙层任务器（D18 选项 2，L2 策略件，2026-12-24）
+# -----------------------------------------------------------------------------
+# 目的：用红蓝护航/值班巡逻的多回合低致命交战贯穿 0–45 min，
+#       把 S1→S2 真实爆发峰值摊平，同时抬升 coverage_ratio。
+# 硬约束：
+#   - 只打固定翼军机（f35c / f18f / blue_strike / su30 / *_standoff），
+#     绝不瞄准 MH-47G、MC-130J、值班巡逻占位实体，零风险破坏 900 s 窗口；
+#   - 每 210 s 最多 1 发，按平台名末位数字错峰，避免与峰值分钟重叠；
+#   - 使用 P3_STANDOFF_MISSILE（pk 0.05），不靠加兵力翻盘（§一·六 R1）。
+# =============================================================================
+
+processor AR_BLUE_STANDOFF_TASKER WSF_SCRIPT_PROCESSOR
+   script_variables
+      string wpn          = "standoff";
+      double engage_range = 150000.0;
+      double interval_s   = 210.0;
+      double first_t      = 60.0;
+      double last_shot_t  = -1000.0;
+      bool   hold_fire    = false;
+   end_script_variables
+
+   script bool isStandoffTarget(string aName)
+      if (aName.StartsWith("f35c_"))            { return true; }
+      if (aName.StartsWith("f18f_"))            { return true; }
+      if (aName.StartsWith("blue_strike_"))     { return true; }
+      if (aName.StartsWith("su30_"))            { return true; }
+      if (aName.StartsWith("red_standoff_"))    { return true; }
+      return false;
+   end_script
+
+   update_interval 6 sec
+   on_update
+      if (hold_fire) { return; }
+      if (TIME_NOW < first_t) { return; }
+      if ((TIME_NOW - last_shot_t) < interval_s) { return; }
+
+      string nm = PLATFORM.Name();
+      double phase_s = 0.0;
+      if (nm.EndsWith("1"))      { phase_s =   0.0; }
+      else if (nm.EndsWith("2")) { phase_s = 105.0; }
+      else if (nm.EndsWith("3")) { phase_s =  70.0; }
+      else if (nm.EndsWith("4")) { phase_s = 175.0; }
+      else if (nm.EndsWith("5")) { phase_s =  35.0; }
+      else if (nm.EndsWith("6")) { phase_s = 140.0; }
+      if (TIME_NOW < first_t + phase_s) { return; }
+
+      WsfWeapon weapon = PLATFORM.Weapon(wpn);
+      if (!weapon.IsValid() || weapon.QuantityRemaining() <= 0) { return; }
+
+      int n = PLATFORM.MasterTrackList().Count();
+      int best = -1;
+      double best_r = 1000000.0;
+      for (int i = 0; i < n; i = i + 1)
+      {
+         WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (!t.IsValid()) { continue; }
+         if (t.SideValid() && (t.Side() == PLATFORM.Side())) { continue; }
+         if (!isStandoffTarget(t.TargetName())) { continue; }
+         double r = PLATFORM.GroundRangeTo(t);
+         if (r > engage_range) { continue; }
+         if (r < best_r)
+         {
+            best_r = r;
+            best = i;
+         }
+      }
+      if (best < 0) { return; }
+
+      WsfTrack tgt = PLATFORM.MasterTrackList().TrackEntry(best);
+      if (weapon.FireSalvo(tgt, 1))
+      {
+         last_shot_t = TIME_NOW;
+         writeln(PLATFORM.Name(), " STANDOFF fired at ", tgt.TargetName(),
+                 " range=", Format.Fixed(best_r, 0), " t=", TIME_NOW);
+      }
+   end_on_update
+end_processor
+
+processor AR_RED_STANDOFF_TASKER WSF_SCRIPT_PROCESSOR
+   script_variables
+      string wpn          = "standoff";
+      double engage_range = 150000.0;
+      double interval_s   = 210.0;
+      double first_t      = 60.0;
+      double last_shot_t  = -1000.0;
+   end_script_variables
+
+   script bool isStandoffTarget(string aName)
+      if (aName.StartsWith("f35c_"))            { return true; }
+      if (aName.StartsWith("f18f_"))            { return true; }
+      if (aName.StartsWith("blue_strike_"))     { return true; }
+      if (aName.StartsWith("su30_"))            { return true; }
+      if (aName.StartsWith("blue_standoff_"))   { return true; }
+      return false;
+   end_script
+
+   update_interval 6 sec
+   on_update
+      if (TIME_NOW < first_t) { return; }
+      if ((TIME_NOW - last_shot_t) < interval_s) { return; }
+
+      string nm = PLATFORM.Name();
+      double phase_s = 0.0;
+      if (nm.EndsWith("1"))      { phase_s =  35.0; }
+      else if (nm.EndsWith("2")) { phase_s = 140.0; }
+      else if (nm.EndsWith("3")) { phase_s =  70.0; }
+      else if (nm.EndsWith("4")) { phase_s = 175.0; }
+      else if (nm.EndsWith("5")) { phase_s =   0.0; }
+      else if (nm.EndsWith("6")) { phase_s = 105.0; }
+      if (TIME_NOW < first_t + phase_s) { return; }
+
+      WsfWeapon weapon = PLATFORM.Weapon(wpn);
+      if (!weapon.IsValid() || weapon.QuantityRemaining() <= 0) { return; }
+
+      int n = PLATFORM.MasterTrackList().Count();
+      int best = -1;
+      double best_r = 1000000.0;
+      for (int i = 0; i < n; i = i + 1)
+      {
+         WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (!t.IsValid()) { continue; }
+         if (t.SideValid() && (t.Side() == PLATFORM.Side())) { continue; }
+         if (!isStandoffTarget(t.TargetName())) { continue; }
+         double r = PLATFORM.GroundRangeTo(t);
+         if (r > engage_range) { continue; }
+         if (r < best_r)
+         {
+            best_r = r;
+            best = i;
+         }
+      }
+      if (best < 0) { return; }
+
+      WsfTrack tgt = PLATFORM.MasterTrackList().TrackEntry(best);
+      if (weapon.FireSalvo(tgt, 1))
+      {
+         last_shot_t = TIME_NOW;
+         writeln(PLATFORM.Name(), " STANDOFF fired at ", tgt.TargetName(),
+                 " range=", Format.Fixed(best_r, 0), " t=", TIME_NOW);
+      }
+   end_on_update
+end_processor

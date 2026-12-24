@@ -11,11 +11,12 @@
 **状态**：✅ 四格全部跑通（2026-12-14），策略切换生效，计分闭环成立。
 ✅ 战区底图已合成并接入 Mystic（2026-12-16，纯视觉层，不改四格结果；详见 `basemap/` 与 `../底图合成/README_底图合成说明.md`）。
 ✅ 底图已叠加 CMO 原生高程晕渲（2026-12-16）：由 `w100n40.bgd`（int32 解码）导出的 z=2 晕渲按经纬度重采样后 Multiply 到地表色层；复跑四格 EVT 逐字节一致、分数不变。详见 `../调研/高程晕渲包v1_验收报告.md`。
-✅ **地形物理层已接入（2026-12-17，阶段 0/1/2/3 完成）**：`setup.txt` 挂载 CMO 同源 30 弧秒 DEM（`terrain/theater_dem_s16.tif`），直升机高度语义改 120 m AGL 贴地跟随，SAM 发射解算改用目标真实 MSL。地形版四格两轮 EVT 逐字节一致（确定性成立）。**平坦版永久保留为对照分支 `afsim_ar_flat/`，本目录为地形版主分支。** 详见 `terrain/README_阶段1数据准备.md`、`terrain/README_阶段2实测结论.md` 与 `../调研/阶段4_地形版因果归因报告.md`。
+✅ **地形物理层已接入（2026-12-17，阶段 0/1/2/3 完成）**：`setup.txt` 挂载 CMO 同源 30 弧秒 DEM（`terrain/theater_dem_s16.tif`），直升机高度按 DEM 显式 MSL 逐点定高（2026-12-24 修复旋翼机穿山，见台账 §13.7；此前 120 m AGL 方案因 AFSIM 只在 waypoint 换算 MSL 且 `WsfRotorcraftMover` 无地形下限钳位，导致进近/返航钻地最深 1151.6 m），SAM 发射解算改用目标真实 MSL。地形版四格两轮 EVT 逐字节一致（确定性成立）。**平坦版永久保留为对照分支 `afsim_ar_flat/`，本目录为地形版主分支。** 详见 `terrain/README_阶段1数据准备.md`、`terrain/README_阶段2实测结论.md` 与 `../调研/阶段4_地形版因果归因报告.md`。
 ✅ **火力扩编（2026-12-17，阶段 5，Q5 最小充分）**：红方加 Buk-M2E 中近程 SAM（长/中分层），蓝方打击改「目标区分语义」（先雷达后阵地、武器适配）。扩编后四格两轮 EVT 逐字节一致。详见 `../调研/阶段5_火力扩编归因报告.md`。
 ✅ **问题 1/2 修复（2026-12-17）**：蓝方航线对齐自身 track，`blue_strike_tasker` 加 `IsPredefined()` 过滤 ESM 动态航迹、杜绝跨机/重复打击（AB blue_fired 11→7 全干净，red_ew_radar/sam_bn_1 营/buk_bn_2 营等此前漏打目标全部被毁）。BB 因蓝方在对抗格也能摧毁 Buk 从 +240 升到 +365。详见 `../调研/阶段5_火力扩编归因报告.md` 第七节。
  ✅ **P0 时间轴对齐（2026-12-21）**：蓝打击机起点 13:28N→11:00N（`laydown.txt` 纯几何），投放窗口 ~03:57–06:40 与直升机窗口 [120,424]s 重叠，中段 15 分钟空窗消除。四格×两轮 EVT 逐字节一致、零 ERROR。**BB 现象**：红方 IADS 抢先于 SEAD，双 UCAV 在首投前 11.0/1.1s 被击落（蓝零投放），BB +365→+240；结构性发现——SEAD 竞速裕度对起点距离不变，保护性耦合需防区外 SEAD（P0.5 候选）。旧基线锚点 `output/P0_anchor/`。详见 `../调研/P0时间轴对齐实施报告.md`。
  ✅ **P0.5 防区外 SEAD（2026-12-21）**：雷达类滑翔弹投放窗 9→25 km（射程标定：40/30 km 全脱靶、25 km 4/5、≤20 km 5/5；28 km 环外防区外在当前气动模型下不可实现）。BB **直升机首次存活**（+240→+365）：防区外弹药饱和耗尽 buk_bn_2 弹库（红方拦截来袭弹 2 发）+ sam_bn_1_acq 致盲——对应原剧本 LUCAS"饱和"教义；AB 恢复 +865。四格×两轮 EVT md5 一致、零 ERROR。旧锚点 `output/pre_p05_anchor/`。详见 `../调研/P0时间轴对齐实施报告.md` §八。
+ ✅ **P1 制空维度（2026-12-21 第一版）**：新增战斗机编成（蓝 F-35C×4 + F/A-18F×2 舰载护航；红 Su-30 CAP×4 + Scramble×3 快速升空），13 架战机 + 完整 BVR 空空交战链路。全部**自写**（`platforms/fighter.txt`、`weapons/aam/mrm.txt`、`strategies/blue+red_fighter_tasker.txt`），摆脱 CUI brawler 栈。四格×两轮 EVT md5 一致、零 ERROR。**制空效果**：BB 里红方 CAP+Scramble 在蓝打击机完成 SEAD 前将其击落（打击机发射 0、radar_kills 0），BB +365→+315、交互 +4575→+4525——「制空是强制前提」首次成为实验变量。旧锚点 `output/pre_p05_anchor/`。
 
 ## 怎么跑
 
@@ -87,17 +88,22 @@ L1 裸策略口径：去掉编队级指挥（task_mgr 空壳 / 不挂里程碑�
 | S-300VM 营 #1 | 10.447N / -66.705W | `sam_bn_1` + ACQ/TTR/发射车 | 真实交战 |
 | S-300VM 营 #2 | 10.318N / -66.872W | `sam_bn_2` + ACQ/TTR/发射车 | 真实交战 |
 | Buk-M2E 排 #1/#2 | 10.444N / -66.795W、10.570N / -66.917W | `buk_bn_1/2` + ACQ/TTR/发射车 | **真实交战（阶段 5）** |
-| C-802 岸防 | 10.619N / -66.725W | `c802_battery_1` | 静态占位 |
+| C-802 岸防 | 10.619N / -66.725W | `c802_battery_1` | 静态占位（`TIER_A_SSM`，图标 `sa-10_launcher`） |
 | S-32 潜艇 | 11.265N / -66.689W | `s32_caribe_sub` | 静态占位 |
-| HVT (Kingmaker/Fuerte Tiuna) | 加拉加斯外围 | `hvt_kingmaker` | 活捉判据 |
+| HVT (Kingmaker/Fuerte Tiuna) | 10.4495N / -66.9013W（CMO LZ 四边形中心 `10:26:58.3n 66:54:04.6w`） | `hvt_kingmaker` | 活捉判据（`mh47_extortion_1` 在 2 km 圈内持续 900 s） |
 | 平民 | 加拉加斯外围 | `civilian_1` | 计分占位 |
 | CVN-78 福特号 | 16.101N / -66.877W | `cvn78_ford` | 静态占位 |
 | LPH-2 硫磺岛号 | 13.467N / -66.450W | `lph2_iwo_jima`（`blue_strike_1/2` 原从此突入，P0 后起点前移 11:00N） | 静态占位 |
-| RQ-170 / F-16A | 15.820N / -68.555W、10.143N / -67.211W | `rq170_sentinel` / `f16a_falcon` | 静态占位 |
+| RQ-170 / F-16A | 15.820N / -68.555W、10.143N / -67.211W | `rq170_sentinel` / `f16a_falcon` | RQ-170：纯 ISR 侦察巡逻（`AR_RQ170_ISR`，图标 `ucav`，不打击）；F-16A：静态占位 |
 | MH-47G 运输直升机 | 突入航线 | `mh47_extortion_1` | 活捉/返航/损失判据 |
 
-**P1 静态占位说明**：上表"静态占位"8 个平台（`tier_a_static.txt` 定义的 `TIER_A_SHIP/AIRCRAFT/GROUND/SUB`）
+**P1 静态占位说明**：上表"静态占位"5 个平台（`tier_a_static.txt` 定义的 `TIER_A_SHIP/AIRCRAFT/GROUND/SUB`；原 6 个含 RQ-170）
 只按解包真实坐标还原布阵，**不挂传感器/武器/策略/处理器**，不参与探测链与交战，因此不改变四格计分。
+2026-12-24 起地面静态占位由单一 `TIER_A_GROUND` 拆为 5 类兵种专用类型（`TIER_A_GROUND` 真雷达 8、`TIER_A_SSM` 导弹排 7、`TIER_A_INFANTRY` 步兵排 8、`TIER_A_AAA` 高炮/防空 6、`TIER_A_ARTY` 自行火炮 1，含 P3 转录 29 个），仅换图标不改物理与行为，详见台账 §13.6。
+`rq170_sentinel` 已于 2026-12-24 方案 B 升级为 `AR_RQ170_ISR`（`platforms/rq170_isr.txt`）：200 km 几何 ISR 传感器 +
+战区西缘闭环巡逻、`icon ucav`，不挂武器/任务器，仍不参与交战与计分；详见 `调研/复刻保真缺口台账.md` §十二。
+方案 A 可见判据层（§十三）：`scenarios/visual_elements.txt` 预定义 Mystic 文本标注与 LZ 兴趣点，`platforms/hvt_capture_marker.txt`
+在 `mh47_extortion_1`（MH-47G）守满 900 s 活捉瞬间动态创建蓝方 `kingmaker_secured` 标记（`icon infantry`，2D 可见），并把 CMO 原版 5 条无线电通报输出到 `case_BB_stdout.txt`（仅 stdout，Mystic 不显示文本）。详见台账 §十三、§13.4。2026-12-24 已按 CMO 原版 LZ 四边形中心修正坐标、判定圈由 15 km 收紧为 2 km，盘旋 9 圈覆盖完整 900 s（实测守候全程最大偏离 1871.2 m），详见台账 §13.5；同日按 DEM 加密 52 个显式 MSL 航点修复进近/返航穿山（实测最小 AGL +68.8 m、零负值），详见台账 §13.7。
 加入后四格两轮 EVT 逐字节一致，TOTAL 与净贡献不变（底层发射/命中计数因平台实体改变随机数
 消耗顺序而有微差，属预期）。这些占位是为 Mystic 回放与后续"带行为平台"扩展提供骨架。
 
@@ -108,14 +114,14 @@ L1 裸策略口径：去掉编队级指挥（task_mgr 空壳 / 不挂里程碑�
 
 ## 四格结果（地形版主基线，四格均显式 `random_seed 6453`）
 
-| 格 | 蓝发射 | 蓝命中 | 红SAM发射 | 里程碑 | 计分项（scored_items） | TOTAL |
+| 格 | 蓝发射 | 蓝命中 | 红发射 | 里程碑 | 计分项（scored_items） | TOTAL |
 |---|---|---|---|---|---|---|
 | AA 裸/裸 | 0 | 0 | 0 | 无 | 无 | 0 |
-| AB 蓝全/红裸 | 9 | 13 | 0 | 活捉+返航 | hvt_secured + safe_return + radar×5 + site×4 | +865 |
-| BA 蓝裸/红全 | 0 | 0 | 10 | 无（直升机被 Buk 击落） | defeat + helo_down | −5075 |
-| BB 双方全 | 3 | 5 | 16 | 活捉+返航（直升机存活） | hvt_secured + radar_neutralized + safe_return | +365 |
+| AB 蓝全/红裸 | 33 | 17 | 0 | 活捉+返航 | hvt_secured + safe_return + radar×5 + site×4 | +865 |
+| BA 蓝裸/红全 | 0 | 0 | 27 | 无（直升机被 Buk 击落） | defeat + helo_down | −5075 |
+| BB 双方全 | 24 | 11 | 40 | 活捉+返航（直升机存活） | hvt_secured + safe_return | +315 |
 
-2×2 净贡献（地形版，基于 TOTAL）：蓝方 +865、红方 −5075、交互项 +4575。
+2×2 净贡献（地形版，基于 TOTAL）：蓝方 +865、红方 −5075、交互项 +4525。
 
 > **P0 时间轴对齐后（2026-12-21）**：起点 13:28N→11:00N。AA/AB/BA 计分不变（AB 投放时刻
 > 23:09–25:37 → 03:57–06:40）；BB 中红方 IADS 在双 UCAV 首投前 11.0/1.1s 将其击落
@@ -128,6 +134,11 @@ L1 裸策略口径：去掉编队级指挥（task_mgr 空壳 / 不挂里程碑�
 > 命中 + GPS 附带）；BB 双 UCAV 仍被击落，但 3 发防区外弹使 buk_bn_2 的 4 发弹库耗尽
 > （红方拦截来袭弹 2 发）且 sam_bn_1_acq 致盲 → 直升机 397.4s 被探测却无弹可射、
 > **首次存活**，BB +240→+365，3.9s 返航竞速消失。旧锚点 `output/pre_p05_anchor/`。
+>
+> **P1 制空维度后（2026-12-21）**：`blue_fired`/`red_fired` 口径扩为含战机发射（此前只统计打击机
+> /SAM）。新增 13 架战机，BB 里红方制空在蓝打击机完成 SEAD 前击落蓝 UCAV（blue_strike 发射 0、
+> radar_kills 0），BB +365→+315、交互 +4575→+4525；空战链路自写（fighter/mrm/fighter_tasker），
+> 空战传感器为几何传感器简化（诚实标注，后续可换真实 AESA）。旧锚点 `output/pre_p05_anchor/`。
 
 > **计分口径（2026-12-18，Q1 已定：精确累加）**：`radar_neutralized`（每雷达 +50）与
 > `s300_destroyed`（每营 +75）改为按数量累加，还原 CMO 原剧本可重复计分语义（`E_Radar_Kill`

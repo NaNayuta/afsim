@@ -1,0 +1,55 @@
+# =============================================================================
+# 战斗机平台类型（P1 制空维度，简化自写版）
+# - 摆脱 CUI brawler 栈：mover 用标准 WSF_AIR_MOVER，交战由策略脚本驱动
+# - 空对空探测：P1 冒烟先用几何传感器（150km 全向直报航迹）→ 后续可升级真实 AESA
+# - 与 blue_strike_tasker / red_engage_tasker 同一范式：策略解耦用 task_mgr 宏
+# - 签名复用现有 fighter_sigs（本机 IADS/hellfire 演示的通用战斗机特征）
+# =============================================================================
+include_once signatures/fighter_sigs.txt
+include_once weapons/aam/mrm.txt
+
+platform_type FIGHTER WSF_PLATFORM
+   icon f15c
+   category AIRCRAFT
+
+   infrared_signature FIGHTER_INFRARED_SIG
+   optical_signature  FIGHTER_OPTICAL_SIG
+   radar_signature    FIGHTER_RADAR_SIG
+
+   # 空对空探测（简化：几何传感器；诚实标注，正式 P1 可换 AESA）
+   sensor air_radar WSF_GEOMETRIC_SENSOR
+      on
+      azimuth_field_of_view   -180 deg 180 deg
+      elevation_field_of_view -90 deg 90 deg
+      maximum_range           150 km
+      frame_time              2 sec
+      reports_location
+      reports_velocity
+      reports_range
+      reports_iff
+      track_quality           1.0
+      internal_link data_mgr
+      ignore missile
+      ignore_domain subsurface
+      ignore_domain land
+      ignore_same_side
+   end_sensor
+
+   weapon fox3 MEDIUM_RANGE_RADAR_MISSILE
+      quantity 4
+   end_weapon
+
+   mover WSF_AIR_MOVER
+      default_radial_acceleration 3.0 g
+      at_end_of_path remove
+   end_mover
+
+   processor data_mgr WSF_TRACK_PROCESSOR
+      master_track_processor
+      purge_interval 60 sec
+      report_interval 2 sec
+   end_processor
+
+   processor task_mgr WSF_TASK_PROCESSOR
+   end_processor
+end_platform_type
