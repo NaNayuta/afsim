@@ -15,6 +15,23 @@ CMOScenTool/
 # 冗余备份
 *.bak_geokey_fix
 
+# ============ 本地实验/快照产物（不入推送树） ============
+afsim_ar_real/mission.log
+afsim_ar_real/output/mystic-exception.log
+afsim_ar_real/output/s3_helo_insert_new.txt
+afsim_ar_real/output/anchor_*/
+afsim_ar_real/output/d19d20_anchor/
+afsim_ar_real/output/exp_*/
+
+# ============ Mystic 调试过程截图（不入推送树；最终成图保留） ============
+# 调研/军标核对图/ 只保留：SAM圈注_*.png、SEAD圈注_*.png、*.miora、100*.png、核对 HTML
+调研/军标核对图/mystic_*.png
+调研/军标核对图/sead_*.png
+调研/军标核对图/crop_*.png
+调研/军标核对图/probe*.png
+调研/军标核对图/timeline_crop.png
+调研/军标核对图/sead_bs*.png
+
 # ============ 通用噪音 ============
 Thumbs.db
 desktop.ini

@@ -1,0 +1,19 @@
+# =============================================================================
+# CMO 无线电通报可见标记平台（D19=A 消息层进回放，2026-12-24）
+# -----------------------------------------------------------------------------
+# CMO 原版 10 个 SimEvent 中有 5 条面向玩家的无线电文字通报；此前 AFSIM 复刻
+# 仅 writeln 到 stdout，Mystic 回放看不到。本类型由对应事件触发时动态创建
+# （纯显示层：无传感器、无武器、无 mover，不参与探测/交战/计分），配合
+# scenarios/visual_elements.txt 的 decoration 把阶段语义写进 AER 回放画面。
+# =============================================================================
+
+include_once platforms/common.txt
+include_once signatures/fighter_sigs.txt
+
+platform_type AR_CMO_MSG_MARKER WSF_PLATFORM
+   icon C4I
+   category CMO_MSG_MARKER
+   infrared_signature FIGHTER_INFRARED_SIG
+   optical_signature  FIGHTER_OPTICAL_SIG
+   radar_signature    FIGHTER_RADAR_SIG
+end_platform_type

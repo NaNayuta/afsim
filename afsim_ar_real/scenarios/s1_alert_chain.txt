@@ -43,6 +43,18 @@ processor AR_S1_ALERT_MGR WSF_SCRIPT_PROCESSOR
       return false;
    end_script
 
+   # D19=A：CMO 无线电通报回放可见标记（纯显示层，无传感器/武器/运动）
+   script void spawnMsg(string aName, string aPos)
+      WsfPlatform p = WsfSimulation.CreatePlatform("AR_CMO_MSG_MARKER");
+      p.ProcessInput("side blue");
+      p.ProcessInput(aPos);
+      WsfPlatform pa = WsfSimulation.AddPlatform(p, aName);
+      if (!pa.IsValid())
+      {
+         writeln("CMO_VISIBLE ERROR add msg marker failed: ", aName, " t=", TIME_NOW);
+      }
+   end_script
+
    # 警报：4 部 ACQ 搜索雷达开机（平台默认 off）
    script void turnOnAcq()
       int pc = WsfSimulation.PlatformCount();
@@ -92,6 +104,8 @@ processor AR_S1_ALERT_MGR WSF_SCRIPT_PROCESSOR
       {
          intro_sent = true;
          writeln("CMO_MSG START_AUTH: FLASH TRAFFIC // TOP SECRET. FROM: COMUSNAVSO TO: ADMIRAL, CSG-12. SUBJ: ACTIVATION ORDER - OPERATION ABSOLUTE RESOLVE. REMINDER: HVT KINGMAKER MUST BE SECURED ALIVE. COLLATERAL DAMAGE MUST BE MINIMIZED. t=", TIME_NOW);
+         # D19=A：改为 scenarios/p3_theater_background.txt 预置标记（零运行时扰动）
+         # spawnMsg("msg_start_auth", "position 16:06:02.8n 66:52:34.7w altitude 0.0 m agl");
       }
 
       # ---- 1) 未告警：等指挥所收到第一条敌方航迹 ----
@@ -104,6 +118,8 @@ processor AR_S1_ALERT_MGR WSF_SCRIPT_PROCESSOR
             writeln("S1_ALERT TRIGGER t=", TIME_NOW, " -> ACQ ON, launch in ", reaction_delay_s, " s");
             # 方案 A：映射 CMO 原版 A_Activate_Scramble 无线电告警
             writeln("CMO_MSG SCRAMBLE_DETECTED: INTEL ALERT: High energy radar spikes detected! Enemy fighters are taxiing at El Libertador Air Base. SCRAMBLE DETECTED! t=", TIME_NOW);
+            # D19=A：改为 scenarios/p3_theater_background.txt 预置标记（零运行时扰动）
+            # spawnMsg("msg_scramble_detected", "position 10:34:00.0n 66:38:00.0w altitude 0.0 m agl");
             turnOnAcq();
          }
          return;
@@ -267,7 +283,8 @@ processor AR_S3_GATE_MGR WSF_SCRIPT_PROCESSOR
    end_on_update
 end_processor
 
-# MH-47G 全局原生 route（HELO_MOVER 语法：无 navigation 子块、终点 stop）。
+# MH-47G 全局原生 route（HELO_MOVER 语法：无 navigation 子块、终点 stop；
+# D23-A 后 stop 位于 78 km 外撤离航段末端，45 min 场景内不触发停飞）。
 # 由 AR_S3_GATE_MGR 在门控满足、新建平台后一次性 FollowRoute，避免对已停平台重建航线。
 # LZ 坐标对齐 CMO 原版四边形中心 10:26:58.3n 66:54:04.6w，判定圈 2 km；
 # 盘旋菱形半径 ~1.2–1.4 km、9 圈水平飞行（MSL 1257.9 m，全程留在 2 km 圈内）。
@@ -328,5 +345,9 @@ route s3_helo_insert
    position 10:33:02.00n 66:51:56.00w altitude 2347.1 m msl
    position 10:35:00.00n 66:51:30.00w altitude 1973.6 m msl
    position 10:45:00.00n 66:51:00.00w altitude 120.0 m msl
+   # D23-A：删除原终点 stop，追加沿硫磺岛号方位（北偏东 8.19°）的持续撤离航段，
+   # 使 MH-47G 在 45 min 场景结束前持续北向飞行；按 theater_dem_s16.tif 显式 MSL 采样，
+   # 最小插值 AGL 332.2 m、坡度 0%；终点 78 km 需 ~1013 s @77 m/s，覆盖 t=2014..2700 s。
+   position 11:26:37.00n 66:44:54.00w altitude 120.0 m msl
    stop
 end_route

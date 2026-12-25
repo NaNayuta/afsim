@@ -10,10 +10,11 @@
 visual_elements
 
    # 2026-12-24 方案 A 去叠字：同一坐标（HVT/LZ）只保留 POI 短名 + t=1520 活捉标注，
-   # 删去原 hvt_kingmaker 标注；"HOLD 15 MIKES" 移至执行坚守的 MH-47G 随行标注。
-   # 运输直升机：明确标出 15 分钟地面窗口与撤离任务
+   # 删去原 hvt_kingmaker 标注；"HOLD 15 MIKES" 原挂 MH-47G 随行标注，
+   # D23-A 改为随阶段切换：随行标注仅留机名，阶段语义由 msg_lz_touchdown(t=732)、
+   # msg_extraction_rtb(t=1632)、msg_safe_return(t=2014) 三个预置标记接力。
    decoration mh47_extortion_1
-      text "EXTORTION 1 (MH-47G) | HOLD 15 MIKES -> EXTRACTION"
+      text "EXTORTION 1 (MH-47G)"
    end_decoration
 
    # 活捉瞬间动态创建的蓝方标记（AR_HVT_CAPTURED，t=1520 出现）
@@ -37,6 +38,33 @@ visual_elements
 
    decoration red_iads_cmdr
       text "RED IADS | S1 ALERT -> ACQ ON -> SU-30 SCRAMBLE"
+   end_decoration
+
+   # D19=A：CMO 原版 5 条无线电通报的回放可见层（纯显示，动态创建于对应时刻）
+   # 1) t=0 开场授权（E_Intro_Message）
+   decoration msg_start_auth
+      text "FLASH TRAFFIC // ABSOLUTE RESOLVE: KINGMAKER SECURED ALIVE, MINIMIZE COLLATERAL"
+   end_decoration
+
+   # 2) t≈42 告警（A_Activate_Scramble）
+   decoration msg_scramble_detected
+      text "SCRAMBLE DETECTED! HIGH ENERGY RADAR SPIKES AT EL LIBERTADOR"
+   end_decoration
+
+   # 3) t=732 抵 LZ（A_Mensaje entrada Area）
+   decoration msg_lz_touchdown
+      text "EXTORTION 1 AT LZ FUERTE TIUNA: HOLD POSITION 15 MIKES"
+   end_decoration
+
+   # 4) t=1632 活捉成立、转入撤离阶段（D23-A，随阶段切换）
+   decoration msg_extraction_rtb
+      text "EXTORTION 1 | KINGMAKER SECURED, EXTRACTION EN ROUTE (RTB)"
+   end_decoration
+
+   # 5) t≈2014 安全脱离 LZ（D23-A A1：AER 显示层改为撤离途中语义，
+   #    与「飞往硫磺岛号」画面一致；CMO 原版「欢迎回舰」台词仍保留在 stdout）
+   decoration msg_safe_return
+      text "EXTORTION 1 CLEAR OF LZ, EXTRACTION EN ROUTE TO IWO JIMA"
    end_decoration
 
 end_visual_elements

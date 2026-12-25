@@ -472,10 +472,11 @@ platform lph2_iwo_jima TIER_A_SHIP
    position 13:28:00.8n 66:27:00.7w altitude 0.0 m msl
 end_platform
 
-platform f16a_falcon TIER_A_AIRCRAFT
-   side blue
-   position 10:08:33.4n 67:12:38.5w altitude 20000 ft msl
-end_platform
+# [2026-12-25 删除] f16a_falcon（原 TIER_A_AIRCRAFT 静态占位）：
+#   CMO XML 中 2 架 F-16A Falcon 均属 VENEZUELA（红方）CAP 任务
+#   TPY6LG-0HNIBDVRBHEI8（Lion86 / Viper63），原编排误写 side blue 且无 mover/航线，
+#   在 Mystic 回放中表现为 20000 ft 悬停、0 m/s 的蓝色死点。红方 CAP 已由
+#   7 架 Su-30 + 2 架红方对峙巡逻承担，故删除该重复错位占位（机型简化纳入压缩声明）。
 
 # 委方岸防/潜艇（红方）——Buk-M2E 已升级为交战单元（见上方 Buk 阵地），不再占位
 platform c802_battery_1 TIER_A_SSM
@@ -630,23 +631,31 @@ include_once scenarios/p3_standoff_patrols.txt
 
 # 方案 B：RQ-170 从静态占位升级为纯 ISR 侦察巡逻（不挂武器/任务器，战区西缘闭环）
 # 放在所有既有平台之后，尽量不改变同时间戳下既有平台事件顺序。
+# D20=A：P3 LUCAS 蜂群 24 架（蓝方 3 波 × 8 架，饱和敌方雷达/耗弹）
+# 同样置于末尾以最小化同时间戳事件顺序扰动。
+include_once scenarios/p3_lucas_swarm.txt
+
+# D19=A + D20=A：战区值班/背景存在层（17 个，真实坐标、零交战链）
+include_once scenarios/p3_theater_background.txt
 # 起点坐标沿用 CMO 解包 XML 真实值；周长约 488 km、200 kts 下 45 min 飞约 278 km，
 # 不触发终点；与红方 SAM 核心区相距 >500 km，不进入既有探测/交战链。
+# [2026-12-25 高度对齐] CMO XML 高度单位为米：CA 10972.8 m ÷ 0.3048 = 36000 ft，
+#   原 25000 ft 为手工低估 11000 ft；本块起点与 5 个航点统一抬至 36000 ft msl。
 platform rq170_sentinel AR_RQ170_ISR
    side blue
-   position 15:49:13.4n 68:33:18.0w altitude 25000 ft msl
+   position 15:49:13.4n 68:33:18.0w altitude 36000 ft msl
    route
       navigation
          label rq170_isr_loop
-            position 15:49:13.4n 68:33:18.0w altitude 25000 ft msl
+            position 15:49:13.4n 68:33:18.0w altitude 36000 ft msl
                speed 200 kts
-            position 14:30:00.0n 68:33:18.0w altitude 25000 ft msl
+            position 14:30:00.0n 68:33:18.0w altitude 36000 ft msl
                speed 200 kts
-            position 14:30:00.0n 69:30:00.0w altitude 25000 ft msl
+            position 14:30:00.0n 69:30:00.0w altitude 36000 ft msl
                speed 200 kts
-            position 15:49:13.4n 69:30:00.0w altitude 25000 ft msl
+            position 15:49:13.4n 69:30:00.0w altitude 36000 ft msl
                speed 200 kts
-            position 15:49:13.4n 68:33:18.0w altitude 25000 ft msl
+            position 15:49:13.4n 68:33:18.0w altitude 36000 ft msl
                speed 200 kts
       end_navigation
    end_route

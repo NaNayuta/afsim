@@ -39,6 +39,12 @@ include_once platforms/p3_standoff_patrol.txt
 include_once platforms/rq170_isr.txt
 # 方案 A：HVT 活捉瞬间可见判据标记平台类型
 include_once platforms/hvt_capture_marker.txt
+# D20=A：P3 LUCAS 蜂群（蓝方低成本单向攻击无人机饱和载体）
+include_once platforms/ar_lucas_swarm.txt
+# D19=A + D20=A：战区值班/背景存在层（海军占位舰+舰载雷达、委导弹艇、民航/民用船）
+include_once platforms/p3_theater_background.txt
+# D19=A：CMO 无线电通报可见标记平台（纯显示层，零 RNG 影响）
+include_once platforms/cmo_msg_marker.txt
 
 # ---- 派生平台类型：公共裸态基线 ----
 # 必须在所有基类之后 include（派生自 UCAV / LARGE_SAM_BATTALION / MH47G_BASE）。

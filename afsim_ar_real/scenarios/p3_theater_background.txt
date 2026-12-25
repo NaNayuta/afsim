@@ -1,0 +1,144 @@
+# =============================================================================
+# P3 战区值班/背景存在层（D19=A + D20=A，2026-12-24）
+# ----------------------------------------------------------------------------
+# 坐标来自 extracted/AR_scenario_decoded.xml 的真实经纬度：
+#   美航母打击群护航舰 ×6（CG-62/DDG-72/DDG-81/T-AOE-6/DDG-87/LPD-28），
+#     其中 CG-62 与 DDG-72 挂纯探测舰载几何雷达（可见、不交战）；
+#   委海军导弹艇/护卫舰静默待命 ×5（Peykaap III ×3 / F-21 / PO-11）；
+#   民航与民用船背景 ×6（仅取距 SAM 交战圈 > 40 km 的载体，避免当前
+#     AFSIM 红方 tasker 无 IFF 过滤导致误伤、改变既有计分）。
+# D13 已定史实零海军交战：全层不挂武器、不接交战链、零 RNG 消耗。
+# =============================================================================
+
+platform cg62_robert_smalls AR_NAVAL_RADAR_PRESENCE
+   side blue
+   position 16:01:32.0N 67:01:00.8W altitude 0.0 m agl
+end_platform
+
+platform ddg72_mahan AR_NAVAL_RADAR_PRESENCE
+   side blue
+   position 16:14:36.9N 66:52:57.8W altitude 0.0 m agl
+end_platform
+
+platform ddg81_churchill AR_NAVAL_STATIC
+   side blue
+   position 16:01:17.1N 66:42:43.7W altitude 0.0 m agl
+end_platform
+
+platform taoe6_supply AR_NAVAL_STATIC
+   side blue
+   position 16:10:14.1N 66:54:08.2W altitude 0.0 m agl
+end_platform
+
+platform ddg87_mason AR_NAVAL_STATIC
+   side blue
+   position 13:22:20.8N 66:33:12.3W altitude 0.0 m agl
+end_platform
+
+platform lpd28_fort_lauderdale AR_NAVAL_STATIC
+   side blue
+   position 13:33:52.7N 66:27:19.8W altitude 0.0 m agl
+end_platform
+
+platform peykaap_1 AR_NAVAL_STATIC
+   side red
+   position 10:36:48.6N 67:46:26.8W altitude 0.0 m agl
+end_platform
+
+platform peykaap_2 AR_NAVAL_STATIC
+   side red
+   position 10:36:58.7N 66:58:59.6W altitude 0.0 m agl
+end_platform
+
+platform peykaap_3 AR_NAVAL_STATIC
+   side red
+   position 10:35:35.6N 67:44:40.2W altitude 0.0 m agl
+end_platform
+
+platform f21_mariscal_sucre AR_NAVAL_STATIC
+   side red
+   position 10:53:45.2N 67:52:46.4W altitude 0.0 m agl
+end_platform
+
+platform po11_guaiqueri AR_NAVAL_STATIC
+   side red
+   position 10:50:57.4N 67:49:28.3W altitude 0.0 m agl
+end_platform
+
+platform civil_container_panamax AR_CIVIL_MARITIME
+   side civil
+   position 12:18:14.4N 67:35:35.0W altitude 0.0 m agl
+end_platform
+
+platform civil_container_feeder AR_CIVIL_MARITIME
+   side civil
+   position 12:35:09.6N 65:48:31.1W altitude 0.0 m agl
+end_platform
+
+platform civil_yacht_viento_norte AR_CIVIL_MARITIME
+   side civil
+   position 12:34:58.9N 69:29:30.3W altitude 0.0 m agl
+end_platform
+
+platform civil_sportfisher_sin_deudas AR_CIVIL_MARITIME
+   side civil
+   position 12:51:04.1N 70:45:36.2W altitude 0.0 m agl
+end_platform
+
+platform civil_gofast_cartel AR_CIVIL_MARITIME
+   side civil
+   position 12:09:28.1N 70:21:55.2W altitude 0.0 m agl
+end_platform
+
+# 民航背景航迹：Cessna 172 Skyhawk（XML 真实起点，战区西缘低空过境，不进 SAM 交战圈）
+platform civil_cessna_172 AR_CIVIL_AIRCRAFT
+   side civil
+   creation_time 0 sec
+   position 10:17:45.8N 67:58:05.5W altitude 8000 ft msl
+   route
+      navigation
+         label civil_cessna_route
+            position 10:17:45.8N 67:58:05.5W altitude 8000 ft msl
+               speed 110 kts
+            position 10:39:00.0N 68:18:00.0W altitude 8000 ft msl
+               speed 110 kts
+            position 10:57:00.0N 68:39:00.0W altitude 8000 ft msl
+               speed 110 kts
+      end_navigation
+   end_route
+end_platform
+# -----------------------------------------------------------------------------
+# D19=A：CMO 5 条无线电通报的回放可见标记（预置 creation_time，纯显示层）
+# -----------------------------------------------------------------------------
+platform msg_start_auth AR_CMO_MSG_MARKER
+   side blue
+   creation_time 0 sec
+   position 16:06:02.8n 66:52:34.7w altitude 0.0 m agl
+end_platform
+
+platform msg_scramble_detected AR_CMO_MSG_MARKER
+   side blue
+   creation_time 42 sec
+   position 10:34:00.0n 66:38:00.0w altitude 0.0 m agl
+end_platform
+
+platform msg_lz_touchdown AR_CMO_MSG_MARKER
+   side blue
+   creation_time 732 sec
+   position 10:23:00.0n 66:54:00.0w altitude 0.0 m agl
+end_platform
+
+# D23-A：撤离阶段标注（t=1632 活捉成立瞬间出现于 LZ->会合点撤离段）
+platform msg_extraction_rtb AR_CMO_MSG_MARKER
+   side blue
+   creation_time 1632 sec
+   position 10:36:00.0n 66:52:30.0w altitude 0.0 m agl
+end_platform
+
+# D23-A：SAFE_RETURN 标记由 13:20N（硫磺岛号 LZ，距飞机 305 km）移至撤离航段旁，
+# 消除「欢迎回舰」台词与画面位置的空间错位
+platform msg_safe_return AR_CMO_MSG_MARKER
+   side blue
+   creation_time 2014 sec
+   position 10:48:00.0n 66:50:00.0w altitude 0.0 m agl
+end_platform

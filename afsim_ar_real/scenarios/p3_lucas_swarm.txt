@@ -1,0 +1,467 @@
+# =============================================================================
+# P3 LUCAS 蜂群编成（蓝方 24 架 / 3 波 × 8 架，D20=A，2026-12-24）
+# ----------------------------------------------------------------------------
+# 对应 CMO 简报明文：部署实验性 LUCAS 蜂群以饱和敌方雷达；美军归属蓝方。
+# 3 波错峰 t=0/120/240 s，从西北/北侧向 S-300VM 与 Buk-M2E 阵地突入，
+# 终端距 LZ Fuerte Tiuna（10:26:58.3n 66:54:04.6w）> 7 km，绝不干扰 MH-47G 900 s 窗口。
+# 第一版只作饱和耗弹载体（无自身传感器/武器，不改变蓝方打击计分项）。
+# =============================================================================
+
+# ---------------- 波次 ALPHA（t=0 s，8 架）----------------
+platform lucas_alpha_1 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:09:52.2N 67:26:28.5W altitude 10510 ft msl
+   route
+      navigation
+         label lucas_alpha_1_route
+            position 11:09:52.2N 67:26:28.5W altitude 10510 ft msl
+               speed 181 kts
+            position 10:56:34.8N 67:00:27.0W altitude 10510 ft msl
+               speed 181 kts
+            position 10:28:59.0N 66:43:10.6W altitude 10510 ft msl
+               speed 181 kts
+            position 10:24:11.0N 66:39:34.7W altitude 10510 ft msl
+               speed 181 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_alpha_2 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:11:51.0N 67:29:37.5W altitude 10650 ft msl
+   route
+      navigation
+         label lucas_alpha_2_route
+            position 11:11:51.0N 67:29:37.5W altitude 10650 ft msl
+               speed 184 kts
+            position 10:57:54.0N 67:02:33.0W altitude 10650 ft msl
+               speed 184 kts
+            position 10:29:26.7N 66:43:54.7W altitude 10650 ft msl
+               speed 184 kts
+            position 10:24:38.7N 66:40:18.8W altitude 10650 ft msl
+               speed 184 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_alpha_3 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:13:49.8N 67:23:46.5W altitude 10790 ft msl
+   route
+      navigation
+         label lucas_alpha_3_route
+            position 11:13:49.8N 67:23:46.5W altitude 10790 ft msl
+               speed 186 kts
+            position 10:59:13.2N 66:58:39.0W altitude 10790 ft msl
+               speed 186 kts
+            position 10:29:54.4N 66:42:32.9W altitude 10790 ft msl
+               speed 186 kts
+            position 10:25:06.4N 66:38:56.9W altitude 10790 ft msl
+               speed 186 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_alpha_4 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:15:48.6N 67:26:55.5W altitude 10930 ft msl
+   route
+      navigation
+         label lucas_alpha_4_route
+            position 11:15:48.6N 67:26:55.5W altitude 10930 ft msl
+               speed 189 kts
+            position 11:00:32.4N 67:00:45.0W altitude 10930 ft msl
+               speed 189 kts
+            position 10:30:22.1N 66:43:16.9W altitude 10930 ft msl
+               speed 189 kts
+            position 10:25:34.1N 66:39:41.0W altitude 10930 ft msl
+               speed 189 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_alpha_5 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:17:47.4N 67:21:04.5W altitude 11070 ft msl
+   route
+      navigation
+         label lucas_alpha_5_route
+            position 11:17:47.4N 67:21:04.5W altitude 11070 ft msl
+               speed 191 kts
+            position 11:01:51.6N 66:56:51.0W altitude 11070 ft msl
+               speed 191 kts
+            position 10:30:49.9N 66:41:55.0W altitude 11070 ft msl
+               speed 191 kts
+            position 10:26:01.9N 66:38:19.1W altitude 11070 ft msl
+               speed 191 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_alpha_6 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:19:46.2N 67:24:13.5W altitude 11210 ft msl
+   route
+      navigation
+         label lucas_alpha_6_route
+            position 11:19:46.2N 67:24:13.5W altitude 11210 ft msl
+               speed 194 kts
+            position 11:03:10.8N 66:58:57.0W altitude 11210 ft msl
+               speed 194 kts
+            position 10:31:17.6N 66:42:39.1W altitude 11210 ft msl
+               speed 194 kts
+            position 10:26:29.6N 66:39:03.1W altitude 11210 ft msl
+               speed 194 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_alpha_7 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:21:45.0N 67:18:22.5W altitude 11350 ft msl
+   route
+      navigation
+         label lucas_alpha_7_route
+            position 11:21:45.0N 67:18:22.5W altitude 11350 ft msl
+               speed 196 kts
+            position 11:04:30.0N 66:55:03.0W altitude 11350 ft msl
+               speed 196 kts
+            position 10:31:45.3N 66:41:17.2W altitude 11350 ft msl
+               speed 196 kts
+            position 10:26:57.3N 66:37:41.3W altitude 11350 ft msl
+               speed 196 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_alpha_8 AR_LUCAS_SWARM
+   side blue
+   creation_time 0 sec
+   position 11:23:43.8N 67:21:31.5W altitude 11490 ft msl
+   route
+      navigation
+         label lucas_alpha_8_route
+            position 11:23:43.8N 67:21:31.5W altitude 11490 ft msl
+               speed 199 kts
+            position 11:05:49.2N 66:57:09.0W altitude 11490 ft msl
+               speed 199 kts
+            position 10:32:13.0N 66:42:01.3W altitude 11490 ft msl
+               speed 199 kts
+            position 10:27:25.0N 66:38:25.4W altitude 11490 ft msl
+               speed 199 kts
+      end_navigation
+   end_route
+end_platform
+
+# ---------------- 波次 BRAVO（t=120 s，8 架）----------------
+platform lucas_bravo_1 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:18:16.2N 67:12:04.5W altitude 11010 ft msl
+   route
+      navigation
+         label lucas_bravo_1_route
+            position 11:18:16.2N 67:12:04.5W altitude 11010 ft msl
+               speed 186 kts
+            position 10:58:58.8N 66:51:27.0W altitude 11010 ft msl
+               speed 186 kts
+            position 10:34:23.0N 66:55:46.7W altitude 11010 ft msl
+               speed 186 kts
+            position 10:31:23.0N 66:53:22.6W altitude 11010 ft msl
+               speed 186 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_bravo_2 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:20:15.0N 67:15:13.5W altitude 11150 ft msl
+   route
+      navigation
+         label lucas_bravo_2_route
+            position 11:20:15.0N 67:15:13.5W altitude 11150 ft msl
+               speed 189 kts
+            position 11:00:18.0N 66:53:33.0W altitude 11150 ft msl
+               speed 189 kts
+            position 10:34:50.7N 66:56:30.7W altitude 11150 ft msl
+               speed 189 kts
+            position 10:31:50.7N 66:54:06.7W altitude 11150 ft msl
+               speed 189 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_bravo_3 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:22:13.8N 67:09:22.5W altitude 11290 ft msl
+   route
+      navigation
+         label lucas_bravo_3_route
+            position 11:22:13.8N 67:09:22.5W altitude 11290 ft msl
+               speed 191 kts
+            position 11:01:37.2N 66:49:39.0W altitude 11290 ft msl
+               speed 191 kts
+            position 10:35:18.4N 66:55:08.9W altitude 11290 ft msl
+               speed 191 kts
+            position 10:32:18.4N 66:52:44.9W altitude 11290 ft msl
+               speed 191 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_bravo_4 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:24:12.6N 67:12:31.5W altitude 11430 ft msl
+   route
+      navigation
+         label lucas_bravo_4_route
+            position 11:24:12.6N 67:12:31.5W altitude 11430 ft msl
+               speed 194 kts
+            position 11:02:56.4N 66:51:45.0W altitude 11430 ft msl
+               speed 194 kts
+            position 10:35:46.1N 66:55:53.0W altitude 11430 ft msl
+               speed 194 kts
+            position 10:32:46.1N 66:53:28.9W altitude 11430 ft msl
+               speed 194 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_bravo_5 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:26:11.4N 67:06:40.5W altitude 11570 ft msl
+   route
+      navigation
+         label lucas_bravo_5_route
+            position 11:26:11.4N 67:06:40.5W altitude 11570 ft msl
+               speed 196 kts
+            position 11:04:15.6N 66:47:51.0W altitude 11570 ft msl
+               speed 196 kts
+            position 10:36:13.9N 66:54:31.1W altitude 11570 ft msl
+               speed 196 kts
+            position 10:33:13.9N 66:52:07.0W altitude 11570 ft msl
+               speed 196 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_bravo_6 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:28:10.2N 67:09:49.5W altitude 11710 ft msl
+   route
+      navigation
+         label lucas_bravo_6_route
+            position 11:28:10.2N 67:09:49.5W altitude 11710 ft msl
+               speed 199 kts
+            position 11:05:34.8N 66:49:57.0W altitude 11710 ft msl
+               speed 199 kts
+            position 10:36:41.6N 66:55:15.1W altitude 11710 ft msl
+               speed 199 kts
+            position 10:33:41.6N 66:52:51.1W altitude 11710 ft msl
+               speed 199 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_bravo_7 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:30:09.0N 67:03:58.5W altitude 11850 ft msl
+   route
+      navigation
+         label lucas_bravo_7_route
+            position 11:30:09.0N 67:03:58.5W altitude 11850 ft msl
+               speed 201 kts
+            position 11:06:54.0N 66:46:03.0W altitude 11850 ft msl
+               speed 201 kts
+            position 10:37:09.3N 66:53:53.3W altitude 11850 ft msl
+               speed 201 kts
+            position 10:34:09.3N 66:51:29.3W altitude 11850 ft msl
+               speed 201 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_bravo_8 AR_LUCAS_SWARM
+   side blue
+   creation_time 120 sec
+   position 11:32:07.8N 67:07:07.5W altitude 11990 ft msl
+   route
+      navigation
+         label lucas_bravo_8_route
+            position 11:32:07.8N 67:07:07.5W altitude 11990 ft msl
+               speed 204 kts
+            position 11:08:13.2N 66:48:09.0W altitude 11990 ft msl
+               speed 204 kts
+            position 10:37:37.0N 66:54:37.4W altitude 11990 ft msl
+               speed 204 kts
+            position 10:34:37.0N 66:52:13.3W altitude 11990 ft msl
+               speed 204 kts
+      end_navigation
+   end_route
+end_platform
+
+# ---------------- 波次 CHARLIE（t=240 s，8 架）----------------
+platform lucas_charlie_1 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:27:52.2N 67:32:28.5W altitude 10010 ft msl
+   route
+      navigation
+         label lucas_charlie_1_route
+            position 10:27:52.2N 67:32:28.5W altitude 10010 ft msl
+               speed 176 kts
+            position 10:19:22.8N 67:07:39.0W altitude 10010 ft msl
+               speed 176 kts
+            position 10:19:23.0N 66:52:46.7W altitude 10010 ft msl
+               speed 176 kts
+            position 10:16:23.0N 66:50:22.6W altitude 10010 ft msl
+               speed 176 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_charlie_2 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:29:51.0N 67:35:37.5W altitude 10150 ft msl
+   route
+      navigation
+         label lucas_charlie_2_route
+            position 10:29:51.0N 67:35:37.5W altitude 10150 ft msl
+               speed 179 kts
+            position 10:20:42.0N 67:09:45.0W altitude 10150 ft msl
+               speed 179 kts
+            position 10:19:50.7N 66:53:30.7W altitude 10150 ft msl
+               speed 179 kts
+            position 10:16:50.7N 66:51:06.7W altitude 10150 ft msl
+               speed 179 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_charlie_3 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:31:49.8N 67:29:46.5W altitude 10290 ft msl
+   route
+      navigation
+         label lucas_charlie_3_route
+            position 10:31:49.8N 67:29:46.5W altitude 10290 ft msl
+               speed 181 kts
+            position 10:22:01.2N 67:05:51.0W altitude 10290 ft msl
+               speed 181 kts
+            position 10:20:18.4N 66:52:08.9W altitude 10290 ft msl
+               speed 181 kts
+            position 10:17:18.4N 66:49:44.9W altitude 10290 ft msl
+               speed 181 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_charlie_4 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:33:48.6N 67:32:55.5W altitude 10430 ft msl
+   route
+      navigation
+         label lucas_charlie_4_route
+            position 10:33:48.6N 67:32:55.5W altitude 10430 ft msl
+               speed 184 kts
+            position 10:23:20.4N 67:07:57.0W altitude 10430 ft msl
+               speed 184 kts
+            position 10:20:46.1N 66:52:53.0W altitude 10430 ft msl
+               speed 184 kts
+            position 10:17:46.1N 66:50:28.9W altitude 10430 ft msl
+               speed 184 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_charlie_5 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:35:47.4N 67:27:04.5W altitude 10570 ft msl
+   route
+      navigation
+         label lucas_charlie_5_route
+            position 10:35:47.4N 67:27:04.5W altitude 10570 ft msl
+               speed 186 kts
+            position 10:24:39.6N 67:04:03.0W altitude 10570 ft msl
+               speed 186 kts
+            position 10:21:13.9N 66:51:31.1W altitude 10570 ft msl
+               speed 186 kts
+            position 10:18:13.9N 66:49:07.0W altitude 10570 ft msl
+               speed 186 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_charlie_6 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:37:46.2N 67:30:13.5W altitude 10710 ft msl
+   route
+      navigation
+         label lucas_charlie_6_route
+            position 10:37:46.2N 67:30:13.5W altitude 10710 ft msl
+               speed 189 kts
+            position 10:25:58.8N 67:06:09.0W altitude 10710 ft msl
+               speed 189 kts
+            position 10:21:41.6N 66:52:15.1W altitude 10710 ft msl
+               speed 189 kts
+            position 10:18:41.6N 66:49:51.1W altitude 10710 ft msl
+               speed 189 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_charlie_7 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:39:45.0N 67:24:22.5W altitude 10850 ft msl
+   route
+      navigation
+         label lucas_charlie_7_route
+            position 10:39:45.0N 67:24:22.5W altitude 10850 ft msl
+               speed 191 kts
+            position 10:27:18.0N 67:02:15.0W altitude 10850 ft msl
+               speed 191 kts
+            position 10:22:09.3N 66:50:53.3W altitude 10850 ft msl
+               speed 191 kts
+            position 10:19:09.3N 66:48:29.3W altitude 10850 ft msl
+               speed 191 kts
+      end_navigation
+   end_route
+end_platform
+
+platform lucas_charlie_8 AR_LUCAS_SWARM
+   side blue
+   creation_time 240 sec
+   position 10:41:43.8N 67:27:31.5W altitude 10990 ft msl
+   route
+      navigation
+         label lucas_charlie_8_route
+            position 10:41:43.8N 67:27:31.5W altitude 10990 ft msl
+               speed 194 kts
+            position 10:28:37.2N 67:04:21.0W altitude 10990 ft msl
+               speed 194 kts
+            position 10:22:37.0N 66:51:37.4W altitude 10990 ft msl
+               speed 194 kts
+            position 10:19:37.0N 66:49:13.3W altitude 10990 ft msl
+               speed 194 kts
+      end_navigation
+   end_route
+end_platform

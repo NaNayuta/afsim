@@ -19,8 +19,8 @@ processor AR_RED_EMCON_TASKER WSF_SCRIPT_PROCESSOR
       # ---- EMCON 变量（进化抓手）----
       bool   emcon_enabled      = true;     # false = 不启用 EMCON（雷达常开）
       double threat_range_m     = 60000.0;  # 敌航迹进入此距离 → 转被动
-      double passive_time_s     = 30.0;     # 被动（关机）持续时间
-      double min_active_s       = 20.0;     # 最短开机时间（防抖）
+      double passive_time_s     = 45.0;     # 被动（关机）持续时间
+      double min_active_s       = 50.0;     # 最短开机时间（防抖）
       double threat_fresh_s     = 30.0;     # 只把「最近更新」的航迹当威胁（陈旧航迹不算）
 
       # ---- 状态 ----

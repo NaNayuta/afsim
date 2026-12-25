@@ -1,0 +1,18 @@
+# =============================================================================
+# LUCAS 蜂群（低成本单向攻击无人机，OWA = One-Way Attack，一次性攻击无人机）
+# 小雷达截面（RCS = Radar Cross Section，雷达散射截面积）特征：
+#   0.1 m^2 相对 FIGHTER_RADAR_SIG 低一个量级，使红方预警/捕现雷达探测距离
+#   由 100 nm 降到约 67 nm，仍能在进入 SAM 交战圈前被稳定跟踪，形成饱和耗弹。
+# =============================================================================
+
+radar_signature LUCAS_RADAR_SIG
+   constant 0.1 m^2
+end_radar_signature
+
+infrared_signature LUCAS_INFRARED_SIG
+   constant 0.5 watts/steradian
+end_infrared_signature
+
+optical_signature LUCAS_OPTICAL_SIG
+   constant 0.3 m^2
+end_optical_signature

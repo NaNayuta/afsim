@@ -10,17 +10,18 @@
 # -----------------------------------------------------------------------------
 # 强度约束（低烈度）：
 #   - 只在 S4/S5（t ∈ [600, 2400] s）开火，绝不触碰 D10=S1 突袭开局结构；
-#   - 单发、6 km 近程门限、每车冷却 240 s、弹量 2 发、MANPADS 弹头 pk=0.15；
+#   - 单发、2700 m 近程门限（D22 ③a，对齐 540 kts × 10 s = 2778 m 物理射程）、
+#     每车冷却 180 s、弹量 2 发、MANPADS 弹头 pk=0.05；
 #   - 不以"加兵力翻盘"为目的，翻盘仍须由既有 L2 策略产生（目标规划 §一·七 §5）。
 # =============================================================================
 
 processor AR_GROUND_SKIRMISH_TASKER WSF_SCRIPT_PROCESSOR
    script_variables
       string wpn          = "manpads";
-      double engage_range = 9000.0;   # 近程视距/便携式防空导弹交战圈
+      double engage_range = 2700.0;   # 近程视距/便携式防空导弹交战圈
       double min_engage_t = 600.0;    # S4 抵 LZ 后才开始（不破坏开局突袭）
       double max_engage_t = 2550.0;   # S5 撤离段末停止
-      double cooldown_s   = 180.0;    # 低烈度：每车 3 min 最多发射 1 发（致命率由 MANPADS pk=0.02 兜底）
+      double cooldown_s   = 180.0;    # 低烈度：每车 3 min 最多发射 1 发（致命率由 MANPADS pk=0.05 兜底）
       double last_shot_t  = -1000.0;
    end_script_variables
 

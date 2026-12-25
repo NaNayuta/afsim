@@ -18,6 +18,16 @@
  ✅ **P0.5 防区外 SEAD（2026-12-21）**：雷达类滑翔弹投放窗 9→25 km（射程标定：40/30 km 全脱靶、25 km 4/5、≤20 km 5/5；28 km 环外防区外在当前气动模型下不可实现）。BB **直升机首次存活**（+240→+365）：防区外弹药饱和耗尽 buk_bn_2 弹库（红方拦截来袭弹 2 发）+ sam_bn_1_acq 致盲——对应原剧本 LUCAS"饱和"教义；AB 恢复 +865。四格×两轮 EVT md5 一致、零 ERROR。旧锚点 `output/pre_p05_anchor（2026-12-24 已从交付树移除，可从 Git 历史恢复）/`。详见 `../调研/P0时间轴对齐实施报告.md` §八。
  ✅ **P1 制空维度（2026-12-21 第一版）**：新增战斗机编成（蓝 F-35C×4 + F/A-18F×2 舰载护航；红 Su-30 CAP×4 + Scramble×3 快速升空），13 架战机 + 完整 BVR 空空交战链路。全部**自写**（`platforms/fighter.txt`、`weapons/aam/mrm.txt`、`strategies/blue+red_fighter_tasker.txt`），摆脱 CUI brawler 栈。四格×两轮 EVT md5 一致、零 ERROR。**制空效果**：BB 里红方 CAP+Scramble 在蓝打击机完成 SEAD 前将其击落（打击机发射 0、radar_kills 0），BB +365→+315、交互 +4575→+4525——「制空是强制前提」首次成为实验变量。旧锚点 `output/pre_p05_anchor（2026-12-24 已从交付树移除，可从 Git 历史恢复）/`。
 
+## 当前最新锚点（2026-12-25，D19=A + D20=A + F-16A 误编清除 + RQ-170 高度对齐 + D22=G5 红方 L2 博弈优化 + D23-A 撤离航段与显示层语义对齐）
+
+当前最新锚点为顶层 `output/case_BB.evt`（EVT md5 `2a638bad37e229adaa5f020be1b9c0ac`，两轮逐字节一致；原快照目录 `output/d19d20_anchor/` 已于 2026-12-25 交付树清理移除，未入库，本地备份于仓库外）：
+BB 单格墙钟 15.5 / 23.5 s（两轮日志，环境波动）、EVT 2.30 MB、AER 6.1 MB；PQI 85.39、coverage 0.983、active_min 1.000、longest_gap 60.5 s、concentration 0.520、alternation 1.0、red_engagement_share 0.688、TOTAL 865、hard_error 1（H2 59）。
+编成 141 个布阵块（+24 蓝方 LUCAS 蜂群 +17 真实坐标海军/民航背景 +5 CMO 通报/阶段可见标记；已删除误编为蓝方静态占位的 `f16a_falcon`）；维持 45 min、不追 708 单位。
+5 条 CMO 无线电通报文本与阶段标注已核实进入 AER 回放；任务链 S3 t=318 → LZ t=732 → hvt_marker t=1632（严格 900 s）→ return_marker t=2006。
+**D22 红方 L2 博弈优化（G5，2026-12-25 用户拍板落地）**：① SAM 目标过滤与优先级（排除 `msg_`/`civil_`/`mh47`，来袭弹药 > 蓝方平台 > LUCAS 蜂群；`strategies/red_engage_tasker*.txt`）；② EMCON 去抖 `min_active_s 20→50`、`passive_time_s 30→45`（`strategies/red_emcon_tasker.txt`，对应 CMO 原版雷达主动↔被动条令）；③a MANPADS 射程门限 `9000→2700 m` 对齐 540 kts×10 s = 2778 m 物理射程、pk `0.02→0.05`（`strategies/red_ground_skirmish_tasker.txt`、`weapons/sam/manpads.txt`）。实测 SAM 误打消息标记 2→0、EMCON 开关 21→14、MANPADS 有效射击 1/15→11/11，史实结局不变（TOTAL 865、四项计分全达成）。7 组参数扫描与权衡曲线见 `../调研/复刻保真缺口台账.md` §十六；原始实验脚本与逐组复验数据 `output/exp_red_game/`、G0 基线备份 `output/anchor_20261225_pre_g5/` 已于 2026-12-25 交付树清理移除（未入库，本地备份于仓库外）。
+**D23-A 撤离观感与语义对齐（2026-12-25 用户拍板 A1）**：删去 `scenarios/s1_alert_chain.txt` 中 `s3_helo_insert` 原终点 `stop`，追加沿硫磺岛号方位（北偏东 8.19°）78 km 持续撤离航段（DEM 显式 MSL 120 m、最小插值 AGL 332.2 m、坡度 0%，终点需 ~1013 s @77 m/s 覆盖 t=2014..2700 s，45 min 场景内不再停飞）；`visual_elements.txt` 中随行标注改为纯机名，阶段语义由 `msg_lz_touchdown`(t=732) → `msg_extraction_rtb`(t=1632) → `msg_safe_return`(t=2014) 接力；`msg_safe_return` 预置标记由 13:20N（距飞机 305 km 的硫磺岛号 LZ）移至撤离航段旁 10:48N 66:50W，AER 显示层文本改为「EXTORTION 1 CLEAR OF LZ, EXTRACTION EN ROUTE TO IWO JIMA」，CMO 原版「欢迎回舰」台词仍保留在 `case_BB_stdout.txt`。详见 `../调研/复刻保真缺口台账.md` §十七。
+**注意**：新增或删除任何平台（哪怕纯显示、零传感器/武器）都会改变同时间戳事件队列并引发全局 PRNG 漂移，必须重锚定并两轮 EVT md5 验证；详见 `../调研/复刻保真缺口台账.md` §十四、§十五。改前锚点备份 `output/anchor_20261224_pre_d19d20/`、`output/anchor_20261225_pre_f16_cleanup/`、`output/anchor_20261225_pre_alt_units/`、`output/anchor_20261225_pre_g5/` 与 `output/anchor_20261225_pre_d23a/` 已于 2026-12-25 交付树清理移除（未入库，本地备份于仓库外），D24 两档强度带宽实测见 `../调研/复刻保真缺口台账.md` §十八。
+
 ## 怎么跑
 
 ```bash
@@ -94,16 +104,16 @@ L1 裸策略口径：去掉编队级指挥（task_mgr 空壳 / 不挂里程碑�
 | 平民 | 加拉加斯外围 | `civilian_1` | 计分占位 |
 | CVN-78 福特号 | 16.101N / -66.877W | `cvn78_ford` | 静态占位 |
 | LPH-2 硫磺岛号 | 13.467N / -66.450W | `lph2_iwo_jima`（`blue_strike_1/2` 原从此突入，P0 后起点前移 11:00N） | 静态占位 |
-| RQ-170 / F-16A | 15.820N / -68.555W、10.143N / -67.211W | `rq170_sentinel` / `f16a_falcon` | RQ-170：纯 ISR 侦察巡逻（`AR_RQ170_ISR`，图标 `ucav`，不打击）；F-16A：静态占位 |
+| RQ-170（原与 F-16A 同列） | 15.820N / -68.555W | `rq170_sentinel` | 纯 ISR 侦察巡逻（`AR_RQ170_ISR`，图标 `ucav`，36000 ft msl，不打击）；F-16A 误编静态占位已于 2026-12-25 删除 |
 | MH-47G 运输直升机 | 突入航线 | `mh47_extortion_1` | 活捉/返航/损失判据 |
 
 **P1 静态占位说明**：上表"静态占位"5 个平台（`tier_a_static.txt` 定义的 `TIER_A_SHIP/AIRCRAFT/GROUND/SUB`；原 6 个含 RQ-170）
 只按解包真实坐标还原布阵，**不挂传感器/武器/策略/处理器**，不参与探测链与交战，因此不改变四格计分。
 2026-12-24 起地面静态占位由单一 `TIER_A_GROUND` 拆为 5 类兵种专用类型（`TIER_A_GROUND` 真雷达 8、`TIER_A_SSM` 导弹排 7、`TIER_A_INFANTRY` 步兵排 8、`TIER_A_AAA` 高炮/防空 6、`TIER_A_ARTY` 自行火炮 1，含 P3 转录 29 个），仅换图标不改物理与行为，详见台账 §13.6。
 `rq170_sentinel` 已于 2026-12-24 方案 B 升级为 `AR_RQ170_ISR`（`platforms/rq170_isr.txt`）：200 km 几何 ISR 传感器 +
-战区西缘闭环巡逻、`icon ucav`，不挂武器/任务器，仍不参与交战与计分；详见 `调研/复刻保真缺口台账.md` §十二。
+战区西缘闭环巡逻、`icon ucav`，不挂武器/任务器，仍不参与交战与计分；2026-12-25 按 CMO XML `CA 10972.8 m = 36000 ft` 由 25000 ft 对齐至 36000 ft；详见 `调研/复刻保真缺口台账.md` §十二、§十五。
 方案 A 可见判据层（§十三）：`scenarios/visual_elements.txt` 预定义 Mystic 文本标注与 LZ 兴趣点，`platforms/hvt_capture_marker.txt`
-在 `mh47_extortion_1`（MH-47G）守满 900 s 活捉瞬间动态创建蓝方 `kingmaker_secured` 标记（`icon infantry`，2D 可见），并把 CMO 原版 5 条无线电通报输出到 `case_BB_stdout.txt`（仅 stdout，Mystic 不显示文本）。详见台账 §十三、§13.4。2026-12-24 已按 CMO 原版 LZ 四边形中心修正坐标、判定圈由 15 km 收紧为 2 km，盘旋 9 圈覆盖完整 900 s（实测守候全程最大偏离 1871.2 m），详见台账 §13.5；同日按 DEM 加密 52 个显式 MSL 航点修复进近/返航穿山（实测最小 AGL +68.8 m、零负值），详见台账 §13.7。
+在 `mh47_extortion_1`（MH-47G）守满 900 s 活捉瞬间动态创建蓝方 `kingmaker_secured` 标记（`icon infantry`，2D 可见），并把 CMO 原版 5 条无线电通报输出到 `case_BB_stdout.txt`（2026-12-24 起另经 `AR_CMO_MSG_MARKER` 与 `scenarios/visual_elements.txt` 写入 AER，Mystic 回放文本可见）。详见台账 §十三、§13.4。2026-12-24 已按 CMO 原版 LZ 四边形中心修正坐标、判定圈由 15 km 收紧为 2 km，盘旋 9 圈覆盖完整 900 s（实测守候全程最大偏离 1871.2 m），详见台账 §13.5；同日按 DEM 加密 52 个显式 MSL 航点修复进近/返航穿山（实测最小 AGL +68.8 m、零负值），详见台账 §13.7。
 加入后四格两轮 EVT 逐字节一致，TOTAL 与净贡献不变（底层发射/命中计数因平台实体改变随机数
 消耗顺序而有微差，属预期）。这些占位是为 Mystic 回放与后续"带行为平台"扩展提供骨架。
 

@@ -1,26 +1,37 @@
 # =============================================================================
-# 红方【完整策略】中近程 SAM 交战处理器（脚本版）
+# D22 ① Buk 营（2026-12-25，D22 ①：排除纯显示/民用目标 + 目标优先级，不改射程/齐射数）
 # 挂在 Buk 中近程 SAM 营（AR_RED_MED_SAM_BN）的 task_mgr 上。
 # 逻辑与 red_engage_tasker 一致，仅交战距离缩短为 12 km（~6.5 nm），
-# 体现 Buk 的"中近程补盲"定位（S-300 负责 15 nm 内远程拦截）。
+# 体现 Buk 的"中近程补盲"定位（S-300 负责 28 km 内远程拦截）。
+# 与 G5 实验配置的唯一差异：保留 "MED_SAM ENGAGE" 日志标签，便于区分 S-300/Buk。
 # =============================================================================
-
 processor AR_RED_ENGAGE_TASKER_MED WSF_SCRIPT_PROCESSOR
    script_variables
       string wpn = "sam";
-      # Buk 中近程：仅在目标进入 12 km 内才发射（S-300 为 28 km）。
       double engage_range = 12000.0;
       int salvo = 2;
       Array<bool> tgt_engaged = Array<bool>();
    end_script_variables
 
+   # 0 = 排除（纯显示标记/民航/民用船/直升机由近程处置）
+   # 3 = 来袭精确制导弹药；2 = 蓝方打击/护航/对峙平台；1 = LUCAS 蜂群
+   script int targetPriority(string aName)
+      if (aName.StartsWith("msg_"))        { return 0; }
+      if (aName.StartsWith("civil_"))      { return 0; }
+      if (aName.StartsWith("mh47"))        { return 0; }
+      if (aName.Contains("_bomb_"))        { return 3; }
+      if (aName.StartsWith("blue_strike_"))   { return 2; }
+      if (aName.StartsWith("blue_standoff_")) { return 2; }
+      if (aName.StartsWith("f35c_"))       { return 2; }
+      if (aName.StartsWith("f18f_"))       { return 2; }
+      if (aName.StartsWith("lucas_"))      { return 1; }
+      return 0;
+   end_script
+
    script bool fireAtTrack(WsfTrack aTrack)
       bool shot = false;
       double rng = PLATFORM.GroundRangeTo(aTrack);
-      if (rng > engage_range)
-      {
-         return false;
-      }
+      if (rng > engage_range) { return false; }
       foreach (WsfPlatform sub in PLATFORM.Subordinates())
       {
          WsfWeapon weapon = sub.Weapon(wpn);
@@ -42,23 +53,29 @@ processor AR_RED_ENGAGE_TASKER_MED WSF_SCRIPT_PROCESSOR
    update_interval 4 sec
    on_update
       int n = PLATFORM.MasterTrackList().Count();
-      while (tgt_engaged.Size() < n)
-      {
-         tgt_engaged.PushBack(false);
-      }
+      while (tgt_engaged.Size() < n) { tgt_engaged.PushBack(false); }
+      int best = -1;
+      int best_prio = 0;
+      double best_r = 10000000.0;
       for (int i = 0; i < n; i = i + 1)
       {
-         if (!tgt_engaged[i])
+         if (tgt_engaged[i]) { continue; }
+         WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
+         if (!t.IsValid()) { continue; }
+         if (t.SideValid() && (t.Side() == PLATFORM.Side())) { continue; }
+         int prio = targetPriority(t.TargetName());
+         if (prio <= 0) { continue; }
+         double r = PLATFORM.GroundRangeTo(t);
+         if (r > engage_range) { continue; }
+         if ((prio > best_prio) || ((prio == best_prio) && (r < best_r)))
          {
-            WsfTrack t = PLATFORM.MasterTrackList().TrackEntry(i);
-            if (t.IsValid() && (!t.SideValid() || t.Side() != PLATFORM.Side()))
-            {
-               if (fireAtTrack(t))
-               {
-                  tgt_engaged[i] = true;
-               }
-            }
+            best_prio = prio; best_r = r; best = i;
          }
+      }
+      if (best >= 0)
+      {
+         WsfTrack bt = PLATFORM.MasterTrackList().TrackEntry(best);
+         if (fireAtTrack(bt)) { tgt_engaged[best] = true; }
       }
    end_on_update
 end_processor

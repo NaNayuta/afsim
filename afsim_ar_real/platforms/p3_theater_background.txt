@@ -1,0 +1,68 @@
+# =============================================================================
+# P3 战区值班/背景存在层平台类型（D19=A + D20=A，2026-12-24）
+# -----------------------------------------------------------------------------
+# 忠实边界：对应 CMO 原版 16 h 战区值班窗口中的航母打击群护航舰、委方导弹艇
+#           静默待命、民航与民用船背景航迹；坐标全部取自 CMO 解包 XML。
+# 约束：D13 已定海军史实零交战，故本层全部不挂武器、不接红方/蓝方交战链；
+#       仅 2 艘美舰挂纯探测几何雷达（舰载雷达可见性），零 RNG 消耗、零计分影响。
+# =============================================================================
+
+include_once platforms/common.txt
+include_once platforms/tier_a_static.txt
+include_once signatures/fighter_sigs.txt
+
+# ---------------- 美舰护航：占位 + 舰载雷达可见性（纯探测，不交战）----------------
+platform_type AR_NAVAL_RADAR_PRESENCE WSF_PLATFORM
+   icon Ship
+   category NAVAL_PRESENCE
+   infrared_signature VEHICLE_INFRARED_SIGNATURE
+   optical_signature  VEHICLE_OPTICAL_SIGNATURE
+   radar_signature    VEHICLE_RADAR_SIGNATURE
+
+   sensor naval_radar WSF_GEOMETRIC_SENSOR
+      on
+      azimuth_field_of_view   -180 deg 180 deg
+      elevation_field_of_view -5 deg 30 deg
+      maximum_range           120 km
+      frame_time              20 sec
+      reports_location
+      reports_iff
+      track_quality           0.5
+      internal_link data_mgr
+      ignore missile
+      ignore_domain subsurface
+      ignore_domain land
+      ignore_same_side
+   end_sensor
+
+   processor data_mgr WSF_TRACK_PROCESSOR
+      master_track_processor
+      purge_interval 60 sec
+      report_interval 20 sec
+   end_processor
+end_platform_type
+
+# ---------------- 其余舰艇（美舰/委导弹艇/民用船）静态占位 ----------------
+platform_type AR_NAVAL_STATIC TIER_A_SHIP
+   icon Ship
+   category NAVAL_PRESENCE
+end_platform_type
+
+platform_type AR_CIVIL_MARITIME TIER_A_SHIP
+   icon Ship
+   category CIVIL_PRESENCE
+end_platform_type
+
+# ---------------- 民航背景航迹（纯视觉移动，不挂传感器/武器）----------------
+platform_type AR_CIVIL_AIRCRAFT WSF_PLATFORM
+   icon c130
+   category CIVIL_PRESENCE
+   infrared_signature FIGHTER_INFRARED_SIG
+   optical_signature  FIGHTER_OPTICAL_SIG
+   radar_signature    FIGHTER_RADAR_SIG
+
+   mover WSF_AIR_MOVER
+      default_radial_acceleration 2.0 g
+      at_end_of_path remove
+   end_mover
+end_platform_type

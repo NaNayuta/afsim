@@ -1,0 +1,28 @@
+# =============================================================================
+# P3 LUCAS 蜂群平台类型（蓝方，D20=A，2026-12-24）
+# -----------------------------------------------------------------------------
+# 史实依据：CMO 原版简报 "Deploy the experimental LUCAS Swarm (Combat Eval)
+#           to saturate enemy radars"（中文翻译：部署实验性 LUCAS 蜂群（作战评估）
+#           以饱和敌方雷达）；LUCAS 为美方低成本单向攻击无人机，归属蓝方。
+# 物理层：小 RCS 签名 + 标准 WSF_AIR_MOVER，无自身传感器/武器（第一版只映射
+#         "饱和诱饵 → 消耗红方 SAM 弹药 / 压制雷达航迹"机制，OWA 战斗部毁伤
+#         暂不建模，诚实标注）；task_mgr 由 L2 宏选中，默认空壳。
+# =============================================================================
+
+include_once signatures/lucas_sigs.txt
+
+platform_type AR_LUCAS_SWARM WSF_PLATFORM
+   icon ucav
+   category LUCAS_SWARM
+   infrared_signature LUCAS_INFRARED_SIG
+   optical_signature  LUCAS_OPTICAL_SIG
+   radar_signature    LUCAS_RADAR_SIG
+
+   mover WSF_AIR_MOVER
+      default_radial_acceleration 2.0 g
+      at_end_of_path remove
+   end_mover
+
+   processor task_mgr $<LUCAS_TASK_MGR:WSF_TASK_PROCESSOR>$
+   end_processor
+end_platform_type

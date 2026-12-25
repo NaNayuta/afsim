@@ -86,6 +86,18 @@ processor AR_HELO_MILESTONE WSF_SCRIPT_PROCESSOR
       }
    end_script
 
+   # D19=A：CMO 无线电通报回放可见标记（纯显示层，无传感器/武器/运动）
+   script void spawnMsg(string aName, string aPos)
+      WsfPlatform p = WsfSimulation.CreatePlatform("AR_CMO_MSG_MARKER");
+      p.ProcessInput("side blue");
+      p.ProcessInput(aPos);
+      WsfPlatform pa = WsfSimulation.AddPlatform(p, aName);
+      if (!pa.IsValid())
+      {
+         writeln("CMO_VISIBLE ERROR add msg marker failed: ", aName, " t=", TIME_NOW);
+      }
+   end_script
+
    update_interval 2 sec
    on_update
       # 阶段1：抵 LZ（首次进入 15km 圈）
@@ -97,6 +109,8 @@ processor AR_HELO_MILESTONE WSF_SCRIPT_PROCESSOR
             writeln(PLATFORM.Name(), " MILESTONE arrived LZ t=", TIME_NOW);
             # 方案 A：映射 CMO 原版 A_Mensaje entrada Area 通报
             writeln("CMO_MSG LZ_TOUCHDOWN: Extortion 1, touchdown confirmed at LZ Fuerte Tiuna. The clock is running. Hold position for 15 mikes. Out. t=", TIME_NOW);
+            # D19=A：改为 scenarios/p3_theater_background.txt 预置标记（零运行时扰动）
+            # spawnMsg("msg_lz_touchdown", "position 10:23:00.0n 66:54:00.0w altitude 0.0 m agl");
          }
       }
       # 阶段2：守 15 分钟，守满且存活 → 抓到 Kingmaker（+250）
@@ -133,6 +147,8 @@ processor AR_HELO_MILESTONE WSF_SCRIPT_PROCESSOR
             ret_marked = true;
             # 方案 A：映射 CMO 原版 A_Puntos_Regreso 通报
             writeln("CMO_MSG SAFE_RETURN (+65): Touchdown confirmed. Welcome back to the boat, Extortion 1. The package is being transferred to the SCIF for immediate processing. Outstanding work today, gentlemen. Mission Accomplished. t=", TIME_NOW);
+            # D19=A：改为 scenarios/p3_theater_background.txt 预置标记（零运行时扰动）
+            # spawnMsg("msg_safe_return", "position 13:20:00.0n 66:27:00.0w altitude 0.0 m agl");
          }
       }
    end_on_update
