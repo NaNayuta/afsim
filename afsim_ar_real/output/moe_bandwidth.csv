@@ -1,0 +1,17 @@
+﻿case,evt_md5,TOTAL_ref,hvt_secured,safe_return,helo_down,civilian_killed,history_guard,red_blue_entity_kills,red_blue_nonhelo_kills,blue_ammo_lost,red_ammo_fired,red_hits,red_sites_survived,red_radar_assets_survived,manpads_close_shots,manpads_min_range_m,manpads_first_t,manpads_last_t,lz_denial_s,red_pressure_proxy,blue_entity_kills,blue_ammo_fired,blue_hits_on_red,blue_red_sites_destroyed,blue_time_to_lz_s,blue_hvt_window_excess_s,lucas_broken,blue_efficiency_proxy
+A02,3cba9e4ed59d434dd19db91927b9db04,865,True,True,False,0,True,1,1,39,58,4,0,0,11,1312,748,1964,0,61.25,14,41,14,4,732,0,0,87.91
+A03,6b01dbd0025d6d12fa186971204320f9,865,True,True,False,0,True,1,1,39,58,4,0,0,11,1312,748,1964,0,61.25,14,41,14,4,732,0,0,87.91
+A04,5a78583eb245ed74381514adb1bbf0ae,865,True,True,False,0,True,1,1,39,58,4,0,0,11,1312,748,1964,0,61.25,14,41,14,4,732,0,0,87.91
+A08,69bd07f3a618b9ce530f610422ac0784,865,True,True,False,0,True,1,1,39,58,4,0,0,11,1312,748,1964,0,61.25,14,41,14,4,732,0,0,87.91
+A12,6ce3ce5d7cacad93ef31fee0c028759d,865,True,True,False,0,True,1,1,39,58,4,0,0,11,1312,748,1964,0,61.25,14,41,14,4,732,0,0,87.91
+A20,4aef32575c762b48341d602cf70dd073,865,True,True,False,0,True,1,1,39,58,4,0,0,11,1312,748,1964,0,61.25,14,41,14,4,732,0,0,87.91
+A35,4c5105cedf23e40a99ce25f0e46895ac,-4525,False,False,True,0,False,2,1,39,56,5,0,0,9,1312,748,1220,1968,57.62,14,41,14,4,732,-1,0,41.24
+A60,ab75edb5788e3efc66181aa81e77a1f9,-4525,False,False,True,0,False,2,1,39,47,5,0,0,6,2022,748,1032,1968,47.43,15,41,15,4,732,-1,0,41.24
+B0,2a638bad37e229adaa5f020be1b9c0ac,865,True,True,False,0,True,1,1,39,58,4,0,0,11,1312,748,1964,0,61.25,14,41,14,4,732,0,0,87.91
+B120,4a8a38f0a76b8eca554d54de0e7dded9,865,True,True,False,0,True,0,0,39,54,1,0,0,11,1254,748,1968,0,51.64,14,41,14,4,732,0,0,94.58
+B180,9b9eabd13d2e7a0542f6043b9c3e7088,865,True,True,False,0,True,0,0,39,52,1,0,0,11,1230,748,1968,0,51.8,14,41,14,4,732,0,0,94.58
+B20,a131e9e4ab5e9bd97390ddbee690d93f,-4650,False,False,True,0,False,2,1,38,38,6,1,2,6,1988,772,1056,1944,52.14,13,38,13,3,756,-1,0,36.07
+B30,918812658ba3af8bde14457ebef73b4b,865,True,True,False,0,True,1,1,39,58,5,0,0,11,1221,748,1968,0,61.86,14,41,14,4,732,0,0,87.91
+B40,7035fd9c3aebee90f89a0ff698783de8,865,True,True,False,0,True,2,2,30,56,6,0,0,11,1225,748,1968,0,67.22,15,31,15,4,732,0,0,81.24
+B65,caec59e311d207372185f8b85832bcbc,740,True,True,False,0,True,1,1,39,60,6,1,2,11,1256,772,1992,0,66.63,11,41,11,3,756,0,0,82.73
+B85,6baa5981bba800f19b8ce0923e3567d4,-4525,False,False,True,0,False,2,1,39,47,6,0,0,6,2100,748,1036,1968,46.91,15,41,15,4,732,-1,0,41.24
