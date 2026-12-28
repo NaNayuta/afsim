@@ -3,8 +3,9 @@
 """双方对称 MOE（Measure of Effectiveness，效能度量）离线后处理。
 
 口径声明
-  - MOE 属于「实验扩展指标」，CMO 原剧本无此项；与 TOTAL（原剧本七项任务分）、
-    PQI（Process Quality Index，过程质量指标）分开列示，不得混入验收分。
+  - MOE 属于「实验扩展指标」，CMO 原剧本无此项；与 TOTAL（原剧本任务分，2026-12-28
+    起平民误伤降级为诊断量、不扣分）、PQI（Process Quality Index，过程质量指标）
+    分开列示，不得混入验收分。
   - 只读 EVT（Event stream file，事件流文件）与 stdout，不写任何仿真输入、
     不调用 mission.exe、不触碰 PRNG（伪随机数发生器）序列。
   - TOTAL_ref 列仅按 post_score.py 的累加口径从 EVT 复算作对照，不参与 MOE 计算。
@@ -119,10 +120,11 @@ def analyze(evt_path, stdout_path=None, label=None):
     radar_kills = sum(1 for n, typ, _ in broken if ("acq" in n or "radar" in n))
     site_kills = sum(1 for n, typ, _ in broken
                      if (n in RED_SITE_NAMES) and not any(x in n for x in ("_acq", "_lnch", "_ttr")))
-    civilian_killed = sum(1 for n, typ, _ in broken if "civilian" in n)
+    # 平民误伤数：仅作 MOE 诊断列，不扣分、不参与权重与排名（2026-12-28 拍板，方案 A）
+    civilian_killed = sum(1 for n, typ, _ in broken if ("civilian" in n or n.startswith("civil_")))
     total_ref = (250 if hvt_secured else 0) + (65 if safe_return else 0) \
                 + 50 * radar_kills + 75 * site_kills \
-                + (-75 if helo_down else 0) + (-50 * civilian_killed) \
+                + (-75 if helo_down else 0) \
                 + (-5000 if (helo_down and not hvt_secured) else 0)
 
     # MANPADS 近距迫近（从 stdout 的 GROUND_SKIRMISH 行读取，射程 <= 2778 m 为有效迫近）
@@ -162,7 +164,7 @@ def analyze(evt_path, stdout_path=None, label=None):
         evt_md5=hashlib.md5(data).hexdigest(),
         TOTAL_ref=total_ref, hvt_secured=hvt_secured, safe_return=safe_return,
         helo_down=helo_down, civilian_killed=civilian_killed,
-        history_guard=(hvt_secured and safe_return and civilian_killed == 0),
+        history_guard=(hvt_secured and safe_return),
         # 红方 MOE（实验扩展量，CMO 原剧本无）
         red_blue_entity_kills=len(blue_ent), red_blue_nonhelo_kills=blue_nonhelo_kills,
         blue_ammo_lost=len(blue_ammo), red_ammo_fired=red_fired, red_hits=red_hits,

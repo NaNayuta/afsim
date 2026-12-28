@@ -7,7 +7,7 @@
 
 计分语义（照抄 CMO 原剧本七项，全记美方 EEUU 名下）：
   radar_neutralized +50 / s300_destroyed +75 / hvt_secured +250 /
-  helo_down -75 / safe_return +65 / civilian_killed -50 / defeat -5000
+  helo_down -75 / safe_return +65 / defeat -5000
 
 P0-3 真实事件链：
   - hvt_secured：真实运输直升机 mh47_extortion_1 触发 hvt_marker 里程碑（飞抵目标区）
@@ -29,7 +29,6 @@ POINTS = {
     "hvt_secured": 250,
     "helo_down": -75,
     "safe_return": 65,
-    "civilian_killed": -50,
     "defeat": -5000,
 }
 
@@ -95,8 +94,7 @@ def analyze(case):
             if "acq" not in n and "lnch" not in n and "ttr" not in n:
                 destroyed.add("s300_destroyed")
                 site_kills += 1
-        if "civilian" in n:
-            destroyed.add("civilian_killed")
+        # 平民误伤（civilian_1）不计入 TOTAL（2026-12-28 拍板：降级为 MOE 诊断量、不扣分）
     # HVT 不再由"炸毁"推断：地面目标被炸不记活捉分（活捉必须活着）
 
     def t_sec(t):
